@@ -1,0 +1,354 @@
+HOSPITAL DATA ANALYTICS REPORT
+=============================================
+Total Admitted Patients: 1000
+
+--- 1. DISEASE DEMOGRAPHICS ---
+- COVID-19: 128 patients (Avg Age: 46)
+- Hypertension: 130 patients (Avg Age: 48)
+- Kidney Disease: 123 patients (Avg Age: 43)
+- Diabetes: 127 patients (Avg Age: 47)
+- Flu: 119 patients (Avg Age: 41)
+- Heart Disease: 137 patients (Avg Age: 41)
+- Cancer: 115 patients (Avg Age: 48)
+- Asthma: 121 patients (Avg Age: 48)
+
+--- 2. PATIENT DISTRIBUTION BY CITY ---
+- Visakhapatnam: 209 patients
+- Guntur: 203 patients
+- Nellore: 200 patients
+- Vijayawada: 194 patients
+- Hyderabad: 194 patients
+
+--- 3. CRITICAL PATIENTS ---
+! URGENT: Patient ID: 6 | Name: Sita Patel | HR: 117 | Sugar: 147 | Disease: Kidney Disease
+! URGENT: Patient ID: 11 | Name: Anita Sharma | HR: 109 | Sugar: 168 | Disease: Kidney Disease
+! URGENT: Patient ID: 13 | Name: Amit Das | HR: 111 | Sugar: 109 | Disease: Hypertension
+! URGENT: Patient ID: 14 | Name: Rahul Naidu | HR: 115 | Sugar: 190 | Disease: Hypertension
+! URGENT: Patient ID: 17 | Name: Priya Gupta | HR: 120 | Sugar: 184 | Disease: Kidney Disease
+! URGENT: Patient ID: 18 | Name: Ravi Reddy | HR: 116 | Sugar: 196 | Disease: Flu
+! URGENT: Patient ID: 20 | Name: Neha Das | HR: 120 | Sugar: 112 | Disease: Cancer
+! URGENT: Patient ID: 21 | Name: Vijay Reddy | HR: 111 | Sugar: 159 | Disease: Asthma
+! URGENT: Patient ID: 26 | Name: Lakshmi Rao | HR: 109 | Sugar: 160 | Disease: COVID-19
+! URGENT: Patient ID: 27 | Name: Sita Rao | HR: 119 | Sugar: 182 | Disease: Kidney Disease
+! URGENT: Patient ID: 39 | Name: Sita Rao | HR: 109 | Sugar: 163 | Disease: Hypertension
+! URGENT: Patient ID: 44 | Name: Vijay Sharma | HR: 120 | Sugar: 137 | Disease: COVID-19
+! URGENT: Patient ID: 50 | Name: Rahul Das | HR: 112 | Sugar: 153 | Disease: Hypertension
+! URGENT: Patient ID: 52 | Name: Ravi Gupta | HR: 118 | Sugar: 156 | Disease: Heart Disease
+! URGENT: Patient ID: 53 | Name: Priya Patel | HR: 104 | Sugar: 166 | Disease: Flu
+! URGENT: Patient ID: 59 | Name: Kiran Kumar | HR: 120 | Sugar: 172 | Disease: Hypertension
+! URGENT: Patient ID: 61 | Name: Neha Das | HR: 113 | Sugar: 175 | Disease: Diabetes
+! URGENT: Patient ID: 62 | Name: Priya Das | HR: 112 | Sugar: 91 | Disease: Flu
+! URGENT: Patient ID: 64 | Name: Sita Sharma | HR: 103 | Sugar: 178 | Disease: Kidney Disease
+! URGENT: Patient ID: 69 | Name: Anita Iyer | HR: 118 | Sugar: 143 | Disease: COVID-19
+! URGENT: Patient ID: 71 | Name: Priya Naidu | HR: 103 | Sugar: 155 | Disease: Heart Disease
+! URGENT: Patient ID: 75 | Name: Sita Kumar | HR: 105 | Sugar: 173 | Disease: Diabetes
+! URGENT: Patient ID: 83 | Name: Sita Reddy | HR: 112 | Sugar: 83 | Disease: Hypertension
+! URGENT: Patient ID: 84 | Name: Anita Gupta | HR: 108 | Sugar: 131 | Disease: Heart Disease
+! URGENT: Patient ID: 87 | Name: Priya Singh | HR: 120 | Sugar: 156 | Disease: Asthma
+! URGENT: Patient ID: 89 | Name: Amit Kumar | HR: 115 | Sugar: 114 | Disease: Flu
+! URGENT: Patient ID: 91 | Name: Amit Patel | HR: 104 | Sugar: 200 | Disease: Hypertension
+! URGENT: Patient ID: 92 | Name: Rahul Gupta | HR: 118 | Sugar: 181 | Disease: Kidney Disease
+! URGENT: Patient ID: 93 | Name: Priya Naidu | HR: 115 | Sugar: 134 | Disease: Hypertension
+! URGENT: Patient ID: 94 | Name: Ravi Gupta | HR: 109 | Sugar: 100 | Disease: Kidney Disease
+! URGENT: Patient ID: 99 | Name: Priya Singh | HR: 116 | Sugar: 88 | Disease: Diabetes
+! URGENT: Patient ID: 102 | Name: Ravi Singh | HR: 108 | Sugar: 168 | Disease: Cancer
+! URGENT: Patient ID: 103 | Name: Neha Das | HR: 110 | Sugar: 195 | Disease: COVID-19
+! URGENT: Patient ID: 104 | Name: Priya Singh | HR: 111 | Sugar: 81 | Disease: Cancer
+! URGENT: Patient ID: 112 | Name: Sita Patel | HR: 117 | Sugar: 104 | Disease: Asthma
+! URGENT: Patient ID: 113 | Name: Anita Rao | HR: 112 | Sugar: 118 | Disease: COVID-19
+! URGENT: Patient ID: 117 | Name: Priya Gupta | HR: 116 | Sugar: 104 | Disease: COVID-19
+! URGENT: Patient ID: 118 | Name: Sita Iyer | HR: 118 | Sugar: 93 | Disease: Asthma
+! URGENT: Patient ID: 119 | Name: Vijay Singh | HR: 120 | Sugar: 118 | Disease: Diabetes
+! URGENT: Patient ID: 120 | Name: Priya Patel | HR: 118 | Sugar: 126 | Disease: Hypertension
+! URGENT: Patient ID: 122 | Name: Priya Iyer | HR: 109 | Sugar: 81 | Disease: Hypertension
+! URGENT: Patient ID: 124 | Name: Lakshmi Das | HR: 104 | Sugar: 121 | Disease: COVID-19
+! URGENT: Patient ID: 125 | Name: Kiran Singh | HR: 102 | Sugar: 123 | Disease: Kidney Disease
+! URGENT: Patient ID: 131 | Name: Anita Kumar | HR: 111 | Sugar: 187 | Disease: Cancer
+! URGENT: Patient ID: 132 | Name: Anita Das | HR: 118 | Sugar: 97 | Disease: Cancer
+! URGENT: Patient ID: 136 | Name: Amit Reddy | HR: 104 | Sugar: 84 | Disease: COVID-19
+! URGENT: Patient ID: 138 | Name: Rahul Sharma | HR: 119 | Sugar: 96 | Disease: Hypertension
+! URGENT: Patient ID: 144 | Name: Neha Iyer | HR: 115 | Sugar: 170 | Disease: Asthma
+! URGENT: Patient ID: 146 | Name: Anita Iyer | HR: 115 | Sugar: 155 | Disease: Hypertension
+! URGENT: Patient ID: 149 | Name: Rahul Rao | HR: 105 | Sugar: 97 | Disease: Asthma
+! URGENT: Patient ID: 150 | Name: Lakshmi Patel | HR: 116 | Sugar: 188 | Disease: Heart Disease
+! URGENT: Patient ID: 151 | Name: Sita Reddy | HR: 119 | Sugar: 91 | Disease: Diabetes
+! URGENT: Patient ID: 155 | Name: Sita Singh | HR: 116 | Sugar: 85 | Disease: Diabetes
+! URGENT: Patient ID: 165 | Name: Anita Patel | HR: 115 | Sugar: 98 | Disease: Hypertension
+! URGENT: Patient ID: 169 | Name: Rahul Gupta | HR: 103 | Sugar: 108 | Disease: Cancer
+! URGENT: Patient ID: 174 | Name: Priya Gupta | HR: 118 | Sugar: 162 | Disease: Kidney Disease
+! URGENT: Patient ID: 179 | Name: Lakshmi Singh | HR: 113 | Sugar: 170 | Disease: COVID-19
+! URGENT: Patient ID: 188 | Name: Rahul Naidu | HR: 104 | Sugar: 121 | Disease: Kidney Disease
+! URGENT: Patient ID: 190 | Name: Kiran Das | HR: 115 | Sugar: 119 | Disease: COVID-19
+! URGENT: Patient ID: 191 | Name: Priya Iyer | HR: 106 | Sugar: 107 | Disease: COVID-19
+! URGENT: Patient ID: 197 | Name: Vijay Iyer | HR: 119 | Sugar: 165 | Disease: Heart Disease
+! URGENT: Patient ID: 198 | Name: Vijay Kumar | HR: 104 | Sugar: 161 | Disease: Kidney Disease
+! URGENT: Patient ID: 200 | Name: Sita Gupta | HR: 104 | Sugar: 138 | Disease: Cancer
+! URGENT: Patient ID: 202 | Name: Amit Singh | HR: 107 | Sugar: 127 | Disease: Kidney Disease
+! URGENT: Patient ID: 206 | Name: Amit Rao | HR: 120 | Sugar: 124 | Disease: COVID-19
+! URGENT: Patient ID: 208 | Name: Rahul Singh | HR: 108 | Sugar: 168 | Disease: Kidney Disease
+! URGENT: Patient ID: 216 | Name: Sita Gupta | HR: 118 | Sugar: 145 | Disease: Flu
+! URGENT: Patient ID: 218 | Name: Sita Sharma | HR: 110 | Sugar: 123 | Disease: Cancer
+! URGENT: Patient ID: 219 | Name: Rahul Gupta | HR: 109 | Sugar: 155 | Disease: Heart Disease
+! URGENT: Patient ID: 220 | Name: Amit Singh | HR: 104 | Sugar: 103 | Disease: Asthma
+! URGENT: Patient ID: 223 | Name: Priya Patel | HR: 105 | Sugar: 163 | Disease: Cancer
+! URGENT: Patient ID: 225 | Name: Priya Rao | HR: 109 | Sugar: 152 | Disease: Diabetes
+! URGENT: Patient ID: 226 | Name: Vijay Gupta | HR: 115 | Sugar: 113 | Disease: Kidney Disease
+! URGENT: Patient ID: 229 | Name: Ravi Patel | HR: 102 | Sugar: 127 | Disease: Diabetes
+! URGENT: Patient ID: 509 | Name: Sita Iyer | HR: 102 | Sugar: 93 | Disease: Asthma
+! URGENT: Patient ID: 232 | Name: Amit Patel | HR: 115 | Sugar: 135 | Disease: COVID-19
+! URGENT: Patient ID: 235 | Name: Kiran Singh | HR: 118 | Sugar: 151 | Disease: Flu
+! URGENT: Patient ID: 236 | Name: Lakshmi Singh | HR: 118 | Sugar: 180 | Disease: COVID-19
+! URGENT: Patient ID: 237 | Name: Vijay Naidu | HR: 110 | Sugar: 112 | Disease: Cancer
+! URGENT: Patient ID: 238 | Name: Rahul Patel | HR: 108 | Sugar: 165 | Disease: Hypertension
+! URGENT: Patient ID: 243 | Name: Vijay Sharma | HR: 115 | Sugar: 155 | Disease: Hypertension
+! URGENT: Patient ID: 244 | Name: Ravi Singh | HR: 103 | Sugar: 149 | Disease: Cancer
+! URGENT: Patient ID: 250 | Name: Priya Kumar | HR: 109 | Sugar: 147 | Disease: Heart Disease
+! URGENT: Patient ID: 256 | Name: Lakshmi Das | HR: 101 | Sugar: 100 | Disease: Flu
+! URGENT: Patient ID: 261 | Name: Lakshmi Das | HR: 101 | Sugar: 120 | Disease: Hypertension
+! URGENT: Patient ID: 262 | Name: Ravi Kumar | HR: 114 | Sugar: 83 | Disease: Kidney Disease
+! URGENT: Patient ID: 263 | Name: Ravi Kumar | HR: 117 | Sugar: 143 | Disease: Flu
+! URGENT: Patient ID: 269 | Name: Priya Das | HR: 116 | Sugar: 96 | Disease: Flu
+! URGENT: Patient ID: 272 | Name: Anita Gupta | HR: 119 | Sugar: 195 | Disease: Kidney Disease
+! URGENT: Patient ID: 276 | Name: Amit Kumar | HR: 109 | Sugar: 96 | Disease: Heart Disease
+! URGENT: Patient ID: 280 | Name: Kiran Naidu | HR: 120 | Sugar: 97 | Disease: Asthma
+! URGENT: Patient ID: 281 | Name: Amit Das | HR: 114 | Sugar: 102 | Disease: Kidney Disease
+! URGENT: Patient ID: 282 | Name: Priya Gupta | HR: 110 | Sugar: 132 | Disease: Kidney Disease
+! URGENT: Patient ID: 288 | Name: Vijay Rao | HR: 117 | Sugar: 87 | Disease: Asthma
+! URGENT: Patient ID: 290 | Name: Rahul Naidu | HR: 104 | Sugar: 96 | Disease: Cancer
+! URGENT: Patient ID: 296 | Name: Lakshmi Gupta | HR: 102 | Sugar: 85 | Disease: Flu
+! URGENT: Patient ID: 298 | Name: Amit Sharma | HR: 120 | Sugar: 162 | Disease: Cancer
+! URGENT: Patient ID: 301 | Name: Priya Iyer | HR: 104 | Sugar: 114 | Disease: Kidney Disease
+! URGENT: Patient ID: 304 | Name: Rahul Patel | HR: 118 | Sugar: 174 | Disease: Asthma
+! URGENT: Patient ID: 305 | Name: Sita Reddy | HR: 102 | Sugar: 186 | Disease: Asthma
+! URGENT: Patient ID: 307 | Name: Anita Rao | HR: 113 | Sugar: 97 | Disease: COVID-19
+! URGENT: Patient ID: 309 | Name: Vijay Rao | HR: 115 | Sugar: 164 | Disease: COVID-19
+! URGENT: Patient ID: 313 | Name: Lakshmi Gupta | HR: 110 | Sugar: 113 | Disease: Hypertension
+! URGENT: Patient ID: 315 | Name: Priya Das | HR: 112 | Sugar: 174 | Disease: Heart Disease
+! URGENT: Patient ID: 323 | Name: Priya Das | HR: 108 | Sugar: 125 | Disease: Flu
+! URGENT: Patient ID: 325 | Name: Vijay Reddy | HR: 117 | Sugar: 118 | Disease: Hypertension
+! URGENT: Patient ID: 326 | Name: Rahul Kumar | HR: 118 | Sugar: 195 | Disease: Hypertension
+! URGENT: Patient ID: 328 | Name: Amit Iyer | HR: 116 | Sugar: 136 | Disease: Diabetes
+! URGENT: Patient ID: 336 | Name: Neha Iyer | HR: 102 | Sugar: 111 | Disease: Flu
+! URGENT: Patient ID: 338 | Name: Amit Iyer | HR: 115 | Sugar: 172 | Disease: Flu
+! URGENT: Patient ID: 340 | Name: Priya Gupta | HR: 111 | Sugar: 174 | Disease: Diabetes
+! URGENT: Patient ID: 341 | Name: Sita Gupta | HR: 103 | Sugar: 193 | Disease: Diabetes
+! URGENT: Patient ID: 344 | Name: Rahul Sharma | HR: 110 | Sugar: 81 | Disease: COVID-19
+! URGENT: Patient ID: 345 | Name: Kiran Rao | HR: 114 | Sugar: 164 | Disease: Diabetes
+! URGENT: Patient ID: 346 | Name: Lakshmi Singh | HR: 105 | Sugar: 119 | Disease: Flu
+! URGENT: Patient ID: 347 | Name: Vijay Reddy | HR: 106 | Sugar: 186 | Disease: Flu
+! URGENT: Patient ID: 348 | Name: Lakshmi Patel | HR: 102 | Sugar: 84 | Disease: Diabetes
+! URGENT: Patient ID: 349 | Name: Neha Gupta | HR: 110 | Sugar: 199 | Disease: Flu
+! URGENT: Patient ID: 351 | Name: Amit Sharma | HR: 118 | Sugar: 170 | Disease: Heart Disease
+! URGENT: Patient ID: 356 | Name: Rahul Kumar | HR: 108 | Sugar: 199 | Disease: Cancer
+! URGENT: Patient ID: 357 | Name: Kiran Gupta | HR: 108 | Sugar: 146 | Disease: Kidney Disease
+! URGENT: Patient ID: 362 | Name: Rahul Singh | HR: 101 | Sugar: 183 | Disease: Cancer
+! URGENT: Patient ID: 363 | Name: Kiran Gupta | HR: 115 | Sugar: 188 | Disease: Heart Disease
+! URGENT: Patient ID: 365 | Name: Rahul Das | HR: 108 | Sugar: 81 | Disease: Asthma
+! URGENT: Patient ID: 366 | Name: Ravi Das | HR: 116 | Sugar: 111 | Disease: Kidney Disease
+! URGENT: Patient ID: 367 | Name: Sita Patel | HR: 114 | Sugar: 97 | Disease: Heart Disease
+! URGENT: Patient ID: 368 | Name: Vijay Kumar | HR: 105 | Sugar: 134 | Disease: Asthma
+! URGENT: Patient ID: 371 | Name: Neha Patel | HR: 120 | Sugar: 134 | Disease: Asthma
+! URGENT: Patient ID: 372 | Name: Neha Rao | HR: 104 | Sugar: 82 | Disease: Hypertension
+! URGENT: Patient ID: 373 | Name: Sita Kumar | HR: 111 | Sugar: 155 | Disease: COVID-19
+! URGENT: Patient ID: 375 | Name: Rahul Naidu | HR: 119 | Sugar: 178 | Disease: Diabetes
+! URGENT: Patient ID: 378 | Name: Vijay Iyer | HR: 111 | Sugar: 93 | Disease: Heart Disease
+! URGENT: Patient ID: 383 | Name: Anita Kumar | HR: 107 | Sugar: 97 | Disease: Heart Disease
+! URGENT: Patient ID: 385 | Name: Anita Singh | HR: 109 | Sugar: 107 | Disease: Asthma
+! URGENT: Patient ID: 387 | Name: Priya Sharma | HR: 114 | Sugar: 182 | Disease: COVID-19
+! URGENT: Patient ID: 393 | Name: Lakshmi Kumar | HR: 120 | Sugar: 184 | Disease: COVID-19
+! URGENT: Patient ID: 400 | Name: Vijay Gupta | HR: 117 | Sugar: 110 | Disease: Heart Disease
+! URGENT: Patient ID: 404 | Name: Neha Singh | HR: 111 | Sugar: 116 | Disease: Flu
+! URGENT: Patient ID: 405 | Name: Lakshmi Rao | HR: 105 | Sugar: 85 | Disease: Cancer
+! URGENT: Patient ID: 406 | Name: Lakshmi Sharma | HR: 104 | Sugar: 185 | Disease: Asthma
+! URGENT: Patient ID: 409 | Name: Rahul Singh | HR: 112 | Sugar: 163 | Disease: Kidney Disease
+! URGENT: Patient ID: 410 | Name: Kiran Iyer | HR: 107 | Sugar: 155 | Disease: Heart Disease
+! URGENT: Patient ID: 411 | Name: Vijay Iyer | HR: 104 | Sugar: 131 | Disease: Diabetes
+! URGENT: Patient ID: 416 | Name: Ravi Das | HR: 117 | Sugar: 184 | Disease: Cancer
+! URGENT: Patient ID: 417 | Name: Kiran Rao | HR: 118 | Sugar: 174 | Disease: Cancer
+! URGENT: Patient ID: 419 | Name: Priya Patel | HR: 109 | Sugar: 164 | Disease: Diabetes
+! URGENT: Patient ID: 423 | Name: Vijay Gupta | HR: 116 | Sugar: 133 | Disease: Hypertension
+! URGENT: Patient ID: 425 | Name: Anita Das | HR: 105 | Sugar: 95 | Disease: Asthma
+! URGENT: Patient ID: 428 | Name: Priya Gupta | HR: 105 | Sugar: 135 | Disease: Cancer
+! URGENT: Patient ID: 437 | Name: Anita Sharma | HR: 101 | Sugar: 183 | Disease: Diabetes
+! URGENT: Patient ID: 440 | Name: Kiran Rao | HR: 101 | Sugar: 104 | Disease: COVID-19
+! URGENT: Patient ID: 460 | Name: Ravi Singh | HR: 120 | Sugar: 195 | Disease: COVID-19
+! URGENT: Patient ID: 468 | Name: Rahul Sharma | HR: 102 | Sugar: 193 | Disease: Asthma
+! URGENT: Patient ID: 472 | Name: Amit Sharma | HR: 117 | Sugar: 113 | Disease: Hypertension
+! URGENT: Patient ID: 474 | Name: Vijay Reddy | HR: 114 | Sugar: 106 | Disease: Flu
+! URGENT: Patient ID: 475 | Name: Anita Naidu | HR: 120 | Sugar: 91 | Disease: COVID-19
+! URGENT: Patient ID: 483 | Name: Neha Iyer | HR: 118 | Sugar: 134 | Disease: Hypertension
+! URGENT: Patient ID: 484 | Name: Rahul Singh | HR: 111 | Sugar: 94 | Disease: Diabetes
+! URGENT: Patient ID: 485 | Name: Lakshmi Das | HR: 115 | Sugar: 87 | Disease: Kidney Disease
+! URGENT: Patient ID: 486 | Name: Vijay Gupta | HR: 111 | Sugar: 81 | Disease: COVID-19
+! URGENT: Patient ID: 489 | Name: Amit Reddy | HR: 109 | Sugar: 185 | Disease: Diabetes
+! URGENT: Patient ID: 498 | Name: Priya Kumar | HR: 104 | Sugar: 188 | Disease: Heart Disease
+! URGENT: Patient ID: 500 | Name: Anita Iyer | HR: 109 | Sugar: 180 | Disease: Kidney Disease
+! URGENT: Patient ID: 503 | Name: Rahul Iyer | HR: 104 | Sugar: 137 | Disease: COVID-19
+! URGENT: Patient ID: 513 | Name: Priya Kumar | HR: 111 | Sugar: 144 | Disease: Diabetes
+! URGENT: Patient ID: 514 | Name: Neha Iyer | HR: 116 | Sugar: 171 | Disease: Kidney Disease
+! URGENT: Patient ID: 522 | Name: Priya Gupta | HR: 116 | Sugar: 180 | Disease: Asthma
+! URGENT: Patient ID: 523 | Name: Ravi Das | HR: 120 | Sugar: 96 | Disease: Diabetes
+! URGENT: Patient ID: 524 | Name: Anita Naidu | HR: 105 | Sugar: 176 | Disease: COVID-19
+! URGENT: Patient ID: 525 | Name: Lakshmi Gupta | HR: 106 | Sugar: 130 | Disease: Cancer
+! URGENT: Patient ID: 528 | Name: Priya Naidu | HR: 108 | Sugar: 191 | Disease: Flu
+! URGENT: Patient ID: 529 | Name: Rahul Reddy | HR: 113 | Sugar: 162 | Disease: Heart Disease
+! URGENT: Patient ID: 531 | Name: Ravi Das | HR: 114 | Sugar: 196 | Disease: Kidney Disease
+! URGENT: Patient ID: 532 | Name: Vijay Gupta | HR: 112 | Sugar: 181 | Disease: Heart Disease
+! URGENT: Patient ID: 534 | Name: Ravi Naidu | HR: 114 | Sugar: 95 | Disease: Flu
+! URGENT: Patient ID: 535 | Name: Vijay Iyer | HR: 120 | Sugar: 144 | Disease: Hypertension
+! URGENT: Patient ID: 537 | Name: Priya Rao | HR: 120 | Sugar: 147 | Disease: Diabetes
+! URGENT: Patient ID: 538 | Name: Sita Singh | HR: 120 | Sugar: 92 | Disease: Heart Disease
+! URGENT: Patient ID: 539 | Name: Lakshmi Patel | HR: 102 | Sugar: 123 | Disease: COVID-19
+! URGENT: Patient ID: 543 | Name: Amit Singh | HR: 117 | Sugar: 91 | Disease: Flu
+! URGENT: Patient ID: 545 | Name: Kiran Naidu | HR: 107 | Sugar: 121 | Disease: COVID-19
+! URGENT: Patient ID: 549 | Name: Lakshmi Rao | HR: 108 | Sugar: 102 | Disease: Hypertension
+! URGENT: Patient ID: 553 | Name: Rahul Das | HR: 118 | Sugar: 130 | Disease: Heart Disease
+! URGENT: Patient ID: 557 | Name: Anita Patel | HR: 116 | Sugar: 132 | Disease: Diabetes
+! URGENT: Patient ID: 565 | Name: Neha Sharma | HR: 113 | Sugar: 129 | Disease: COVID-19
+! URGENT: Patient ID: 571 | Name: Lakshmi Singh | HR: 113 | Sugar: 159 | Disease: Cancer
+! URGENT: Patient ID: 573 | Name: Anita Gupta | HR: 118 | Sugar: 98 | Disease: Diabetes
+! URGENT: Patient ID: 577 | Name: Lakshmi Patel | HR: 102 | Sugar: 160 | Disease: Cancer
+! URGENT: Patient ID: 584 | Name: Amit Reddy | HR: 111 | Sugar: 100 | Disease: Hypertension
+! URGENT: Patient ID: 589 | Name: Ravi Sharma | HR: 118 | Sugar: 195 | Disease: Diabetes
+! URGENT: Patient ID: 592 | Name: Kiran Patel | HR: 110 | Sugar: 152 | Disease: Asthma
+! URGENT: Patient ID: 593 | Name: Amit Naidu | HR: 104 | Sugar: 164 | Disease: Diabetes
+! URGENT: Patient ID: 598 | Name: Amit Das | HR: 109 | Sugar: 161 | Disease: Kidney Disease
+! URGENT: Patient ID: 599 | Name: Vijay Kumar | HR: 104 | Sugar: 200 | Disease: Heart Disease
+! URGENT: Patient ID: 600 | Name: Ravi Patel | HR: 112 | Sugar: 167 | Disease: COVID-19
+! URGENT: Patient ID: 601 | Name: Amit Sharma | HR: 106 | Sugar: 165 | Disease: Kidney Disease
+! URGENT: Patient ID: 602 | Name: Sita Iyer | HR: 109 | Sugar: 177 | Disease: Diabetes
+! URGENT: Patient ID: 603 | Name: Amit Rao | HR: 114 | Sugar: 155 | Disease: Kidney Disease
+! URGENT: Patient ID: 605 | Name: Neha Das | HR: 113 | Sugar: 84 | Disease: Cancer
+! URGENT: Patient ID: 606 | Name: Priya Kumar | HR: 120 | Sugar: 88 | Disease: Asthma
+! URGENT: Patient ID: 607 | Name: Priya Sharma | HR: 112 | Sugar: 192 | Disease: Asthma
+! URGENT: Patient ID: 609 | Name: Sita Patel | HR: 114 | Sugar: 87 | Disease: Asthma
+! URGENT: Patient ID: 611 | Name: Kiran Gupta | HR: 117 | Sugar: 95 | Disease: Asthma
+! URGENT: Patient ID: 616 | Name: Anita Singh | HR: 118 | Sugar: 142 | Disease: Kidney Disease
+! URGENT: Patient ID: 620 | Name: Vijay Rao | HR: 106 | Sugar: 150 | Disease: Asthma
+! URGENT: Patient ID: 623 | Name: Vijay Rao | HR: 118 | Sugar: 127 | Disease: COVID-19
+! URGENT: Patient ID: 625 | Name: Kiran Kumar | HR: 112 | Sugar: 128 | Disease: Flu
+! URGENT: Patient ID: 632 | Name: Sita Kumar | HR: 107 | Sugar: 96 | Disease: Cancer
+! URGENT: Patient ID: 638 | Name: Sita Gupta | HR: 117 | Sugar: 143 | Disease: Hypertension
+! URGENT: Patient ID: 641 | Name: Anita Das | HR: 106 | Sugar: 115 | Disease: COVID-19
+! URGENT: Patient ID: 643 | Name: Neha Iyer | HR: 105 | Sugar: 95 | Disease: Diabetes
+! URGENT: Patient ID: 650 | Name: Ravi Kumar | HR: 105 | Sugar: 188 | Disease: Kidney Disease
+! URGENT: Patient ID: 653 | Name: Ravi Reddy | HR: 111 | Sugar: 193 | Disease: Asthma
+! URGENT: Patient ID: 655 | Name: Anita Gupta | HR: 113 | Sugar: 135 | Disease: Asthma
+! URGENT: Patient ID: 656 | Name: Anita Reddy | HR: 111 | Sugar: 160 | Disease: Cancer
+! URGENT: Patient ID: 660 | Name: Lakshmi Reddy | HR: 104 | Sugar: 126 | Disease: Cancer
+! URGENT: Patient ID: 662 | Name: Priya Naidu | HR: 114 | Sugar: 150 | Disease: Asthma
+! URGENT: Patient ID: 664 | Name: Priya Rao | HR: 106 | Sugar: 168 | Disease: Diabetes
+! URGENT: Patient ID: 665 | Name: Amit Rao | HR: 110 | Sugar: 150 | Disease: Cancer
+! URGENT: Patient ID: 669 | Name: Sita Rao | HR: 110 | Sugar: 111 | Disease: Cancer
+! URGENT: Patient ID: 678 | Name: Anita Kumar | HR: 103 | Sugar: 198 | Disease: Hypertension
+! URGENT: Patient ID: 679 | Name: Amit Iyer | HR: 109 | Sugar: 189 | Disease: Cancer
+! URGENT: Patient ID: 683 | Name: Ravi Sharma | HR: 107 | Sugar: 144 | Disease: Hypertension
+! URGENT: Patient ID: 684 | Name: Lakshmi Kumar | HR: 108 | Sugar: 146 | Disease: Kidney Disease
+! URGENT: Patient ID: 686 | Name: Sita Kumar | HR: 111 | Sugar: 189 | Disease: Flu
+! URGENT: Patient ID: 691 | Name: Amit Singh | HR: 102 | Sugar: 139 | Disease: Flu
+! URGENT: Patient ID: 699 | Name: Priya Singh | HR: 113 | Sugar: 150 | Disease: Hypertension
+! URGENT: Patient ID: 705 | Name: Lakshmi Naidu | HR: 111 | Sugar: 137 | Disease: Diabetes
+! URGENT: Patient ID: 706 | Name: Neha Reddy | HR: 110 | Sugar: 197 | Disease: Hypertension
+! URGENT: Patient ID: 710 | Name: Anita Das | HR: 108 | Sugar: 112 | Disease: Asthma
+! URGENT: Patient ID: 713 | Name: Kiran Rao | HR: 109 | Sugar: 98 | Disease: Hypertension
+! URGENT: Patient ID: 715 | Name: Vijay Iyer | HR: 117 | Sugar: 108 | Disease: Hypertension
+! URGENT: Patient ID: 719 | Name: Lakshmi Rao | HR: 108 | Sugar: 87 | Disease: Hypertension
+! URGENT: Patient ID: 725 | Name: Sita Gupta | HR: 117 | Sugar: 182 | Disease: Heart Disease
+! URGENT: Patient ID: 736 | Name: Priya Patel | HR: 106 | Sugar: 139 | Disease: Flu
+! URGENT: Patient ID: 738 | Name: Ravi Iyer | HR: 114 | Sugar: 173 | Disease: Asthma
+! URGENT: Patient ID: 739 | Name: Priya Rao | HR: 114 | Sugar: 125 | Disease: Cancer
+! URGENT: Patient ID: 741 | Name: Priya Reddy | HR: 112 | Sugar: 160 | Disease: Diabetes
+! URGENT: Patient ID: 744 | Name: Lakshmi Naidu | HR: 114 | Sugar: 154 | Disease: Diabetes
+! URGENT: Patient ID: 746 | Name: Vijay Gupta | HR: 101 | Sugar: 138 | Disease: Heart Disease
+! URGENT: Patient ID: 750 | Name: Ravi Rao | HR: 118 | Sugar: 87 | Disease: Kidney Disease
+! URGENT: Patient ID: 751 | Name: Anita Iyer | HR: 115 | Sugar: 165 | Disease: Diabetes
+! URGENT: Patient ID: 752 | Name: Sita Kumar | HR: 116 | Sugar: 199 | Disease: Kidney Disease
+! URGENT: Patient ID: 754 | Name: Ravi Singh | HR: 119 | Sugar: 116 | Disease: Hypertension
+! URGENT: Patient ID: 755 | Name: Kiran Sharma | HR: 119 | Sugar: 164 | Disease: Hypertension
+! URGENT: Patient ID: 759 | Name: Neha Singh | HR: 120 | Sugar: 112 | Disease: Heart Disease
+! URGENT: Patient ID: 763 | Name: Rahul Singh | HR: 109 | Sugar: 193 | Disease: Diabetes
+! URGENT: Patient ID: 764 | Name: Lakshmi Gupta | HR: 112 | Sugar: 93 | Disease: Cancer
+! URGENT: Patient ID: 767 | Name: Amit Gupta | HR: 116 | Sugar: 97 | Disease: Flu
+! URGENT: Patient ID: 768 | Name: Kiran Singh | HR: 114 | Sugar: 122 | Disease: Flu
+! URGENT: Patient ID: 770 | Name: Priya Rao | HR: 103 | Sugar: 178 | Disease: Asthma
+! URGENT: Patient ID: 775 | Name: Kiran Sharma | HR: 109 | Sugar: 98 | Disease: Diabetes
+! URGENT: Patient ID: 777 | Name: Ravi Iyer | HR: 120 | Sugar: 193 | Disease: Heart Disease
+! URGENT: Patient ID: 784 | Name: Kiran Gupta | HR: 115 | Sugar: 143 | Disease: Diabetes
+! URGENT: Patient ID: 790 | Name: Rahul Naidu | HR: 120 | Sugar: 131 | Disease: Cancer
+! URGENT: Patient ID: 792 | Name: Kiran Iyer | HR: 118 | Sugar: 151 | Disease: Cancer
+! URGENT: Patient ID: 798 | Name: Kiran Naidu | HR: 114 | Sugar: 108 | Disease: Asthma
+! URGENT: Patient ID: 801 | Name: Sita Rao | HR: 105 | Sugar: 164 | Disease: Hypertension
+! URGENT: Patient ID: 802 | Name: Ravi Reddy | HR: 101 | Sugar: 180 | Disease: Heart Disease
+! URGENT: Patient ID: 808 | Name: Amit Kumar | HR: 101 | Sugar: 116 | Disease: Kidney Disease
+! URGENT: Patient ID: 809 | Name: Amit Patel | HR: 106 | Sugar: 184 | Disease: Heart Disease
+! URGENT: Patient ID: 812 | Name: Ravi Sharma | HR: 116 | Sugar: 82 | Disease: Asthma
+! URGENT: Patient ID: 814 | Name: Vijay Das | HR: 110 | Sugar: 153 | Disease: Flu
+! URGENT: Patient ID: 820 | Name: Rahul Sharma | HR: 108 | Sugar: 125 | Disease: Cancer
+! URGENT: Patient ID: 821 | Name: Priya Kumar | HR: 107 | Sugar: 195 | Disease: Kidney Disease
+! URGENT: Patient ID: 830 | Name: Anita Gupta | HR: 112 | Sugar: 153 | Disease: Cancer
+! URGENT: Patient ID: 832 | Name: Amit Patel | HR: 111 | Sugar: 200 | Disease: Heart Disease
+! URGENT: Patient ID: 833 | Name: Ravi Gupta | HR: 108 | Sugar: 131 | Disease: Flu
+! URGENT: Patient ID: 835 | Name: Priya Gupta | HR: 114 | Sugar: 146 | Disease: Flu
+! URGENT: Patient ID: 836 | Name: Neha Rao | HR: 117 | Sugar: 100 | Disease: Kidney Disease
+! URGENT: Patient ID: 837 | Name: Lakshmi Kumar | HR: 120 | Sugar: 166 | Disease: Hypertension
+! URGENT: Patient ID: 839 | Name: Sita Patel | HR: 119 | Sugar: 131 | Disease: Flu
+! URGENT: Patient ID: 842 | Name: Priya Rao | HR: 102 | Sugar: 200 | Disease: Cancer
+! URGENT: Patient ID: 846 | Name: Rahul Patel | HR: 107 | Sugar: 119 | Disease: Asthma
+! URGENT: Patient ID: 850 | Name: Rahul Rao | HR: 110 | Sugar: 86 | Disease: Kidney Disease
+! URGENT: Patient ID: 852 | Name: Amit Naidu | HR: 103 | Sugar: 197 | Disease: Heart Disease
+! URGENT: Patient ID: 853 | Name: Kiran Sharma | HR: 112 | Sugar: 175 | Disease: Asthma
+! URGENT: Patient ID: 858 | Name: Priya Gupta | HR: 118 | Sugar: 146 | Disease: COVID-19
+! URGENT: Patient ID: 860 | Name: Anita Das | HR: 119 | Sugar: 151 | Disease: Diabetes
+! URGENT: Patient ID: 862 | Name: Anita Rao | HR: 119 | Sugar: 175 | Disease: Hypertension
+! URGENT: Patient ID: 868 | Name: Rahul Naidu | HR: 110 | Sugar: 90 | Disease: Asthma
+! URGENT: Patient ID: 874 | Name: Anita Reddy | HR: 112 | Sugar: 196 | Disease: Heart Disease
+! URGENT: Patient ID: 875 | Name: Ravi Sharma | HR: 113 | Sugar: 132 | Disease: COVID-19
+! URGENT: Patient ID: 880 | Name: Vijay Gupta | HR: 101 | Sugar: 131 | Disease: Flu
+! URGENT: Patient ID: 887 | Name: Rahul Reddy | HR: 111 | Sugar: 168 | Disease: COVID-19
+! URGENT: Patient ID: 888 | Name: Kiran Gupta | HR: 103 | Sugar: 191 | Disease: Asthma
+! URGENT: Patient ID: 890 | Name: Amit Singh | HR: 106 | Sugar: 198 | Disease: Diabetes
+! URGENT: Patient ID: 895 | Name: Ravi Rao | HR: 108 | Sugar: 179 | Disease: Flu
+! URGENT: Patient ID: 896 | Name: Vijay Kumar | HR: 115 | Sugar: 132 | Disease: Kidney Disease
+! URGENT: Patient ID: 899 | Name: Lakshmi Das | HR: 103 | Sugar: 190 | Disease: COVID-19
+! URGENT: Patient ID: 901 | Name: Sita Iyer | HR: 112 | Sugar: 172 | Disease: Asthma
+! URGENT: Patient ID: 904 | Name: Ravi Sharma | HR: 118 | Sugar: 180 | Disease: Flu
+! URGENT: Patient ID: 906 | Name: Sita Singh | HR: 114 | Sugar: 120 | Disease: Asthma
+! URGENT: Patient ID: 910 | Name: Amit Singh | HR: 109 | Sugar: 83 | Disease: COVID-19
+! URGENT: Patient ID: 911 | Name: Rahul Das | HR: 117 | Sugar: 192 | Disease: Cancer
+! URGENT: Patient ID: 913 | Name: Anita Gupta | HR: 112 | Sugar: 153 | Disease: Asthma
+! URGENT: Patient ID: 914 | Name: Neha Kumar | HR: 102 | Sugar: 131 | Disease: Heart Disease
+! URGENT: Patient ID: 916 | Name: Lakshmi Iyer | HR: 107 | Sugar: 184 | Disease: Diabetes
+! URGENT: Patient ID: 917 | Name: Amit Patel | HR: 120 | Sugar: 94 | Disease: Kidney Disease
+! URGENT: Patient ID: 918 | Name: Amit Gupta | HR: 109 | Sugar: 106 | Disease: Flu
+! URGENT: Patient ID: 925 | Name: Neha Gupta | HR: 117 | Sugar: 138 | Disease: COVID-19
+! URGENT: Patient ID: 928 | Name: Neha Reddy | HR: 104 | Sugar: 155 | Disease: COVID-19
+! URGENT: Patient ID: 931 | Name: Neha Gupta | HR: 114 | Sugar: 170 | Disease: Flu
+! URGENT: Patient ID: 934 | Name: Kiran Gupta | HR: 113 | Sugar: 171 | Disease: Heart Disease
+! URGENT: Patient ID: 941 | Name: Vijay Das | HR: 118 | Sugar: 138 | Disease: COVID-19
+! URGENT: Patient ID: 943 | Name: Lakshmi Sharma | HR: 116 | Sugar: 179 | Disease: Hypertension
+! URGENT: Patient ID: 944 | Name: Sita Naidu | HR: 106 | Sugar: 155 | Disease: Hypertension
+! URGENT: Patient ID: 945 | Name: Vijay Naidu | HR: 110 | Sugar: 136 | Disease: Cancer
+! URGENT: Patient ID: 947 | Name: Ravi Sharma | HR: 113 | Sugar: 82 | Disease: Kidney Disease
+! URGENT: Patient ID: 950 | Name: Ravi Patel | HR: 111 | Sugar: 124 | Disease: Asthma
+! URGENT: Patient ID: 952 | Name: Sita Singh | HR: 116 | Sugar: 110 | Disease: Heart Disease
+! URGENT: Patient ID: 955 | Name: Lakshmi Kumar | HR: 115 | Sugar: 152 | Disease: Heart Disease
+! URGENT: Patient ID: 957 | Name: Vijay Gupta | HR: 102 | Sugar: 159 | Disease: Cancer
+! URGENT: Patient ID: 959 | Name: Amit Naidu | HR: 120 | Sugar: 104 | Disease: Asthma
+! URGENT: Patient ID: 964 | Name: Lakshmi Singh | HR: 105 | Sugar: 196 | Disease: Cancer
+! URGENT: Patient ID: 968 | Name: Lakshmi Iyer | HR: 113 | Sugar: 195 | Disease: Flu
+! URGENT: Patient ID: 969 | Name: Anita Singh | HR: 105 | Sugar: 100 | Disease: COVID-19
+! URGENT: Patient ID: 970 | Name: Vijay Kumar | HR: 115 | Sugar: 95 | Disease: Flu
+! URGENT: Patient ID: 972 | Name: Kiran Das | HR: 118 | Sugar: 174 | Disease: Flu
+! URGENT: Patient ID: 973 | Name: Sita Naidu | HR: 105 | Sugar: 186 | Disease: Asthma
+! URGENT: Patient ID: 974 | Name: Rahul Sharma | HR: 119 | Sugar: 113 | Disease: Hypertension
+! URGENT: Patient ID: 975 | Name: Sita Reddy | HR: 103 | Sugar: 90 | Disease: Kidney Disease
+! URGENT: Patient ID: 980 | Name: Neha Gupta | HR: 111 | Sugar: 189 | Disease: Diabetes
+! URGENT: Patient ID: 983 | Name: Priya Gupta | HR: 120 | Sugar: 86 | Disease: Kidney Disease
+! URGENT: Patient ID: 987 | Name: Vijay Patel | HR: 119 | Sugar: 122 | Disease: COVID-19
+! URGENT: Patient ID: 990 | Name: Rahul Das | HR: 120 | Sugar: 135 | Disease: Heart Disease
+! URGENT: Patient ID: 992 | Name: Neha Rao | HR: 110 | Sugar: 200 | Disease: Asthma
+! URGENT: Patient ID: 995 | Name: Ravi Iyer | HR: 109 | Sugar: 102 | Disease: Kidney Disease
+! URGENT: Patient ID: 997 | Name: Anita Iyer | HR: 102 | Sugar: 89 | Disease: COVID-19
+! URGENT: Patient ID: 999 | Name: Kiran Reddy | HR: 104 | Sugar: 149 | Disease: Heart Disease
+
+Total Critical Patients: 330

@@ -1,0 +1,1002 @@
+PatientID,Name,Age,Gender,Disease,BloodGroup,Phone,Address,City,State,Doctor,Height_cm,Weight_kg,BloodPressure,SugarLevel_mg_dL,HeartRate_bpm,AdmissionDate,DischargeDate
+1,Lakshmi Das,10,Female,COVID-19,B-,9443487998,House No 191,Visakhapatnam,Andhra Pradesh,Dr. Meena,171,48,100/75,169,91,01-07-2024,01-08-2024
+2,Neha Singh,54,Male,Cancer,B+,9084880579,House No 394,Hyderabad,Andhra Pradesh,Dr. Suresh,155,80,109/77,188,74,11/22/2025,11/30/2025
+3,Sita Singh,77,Male,Kidney Disease,B-,9600604143,House No 160,Vijayawada,Andhra Pradesh,Dr. Ramesh,155,80,133/78,90,75,10-01-2025,10-11-2025
+4,Priya Kumar,5,Female,Hypertension,AB-,9361931309,House No 33,Hyderabad,Telangana,Dr. Meena,141,85,120/70,111,96,4/28/2023,05-02-2023
+5,Kiran Kumar,74,Male,Asthma,B+,9615191537,House No 389,Hyderabad,Telangana,Dr. Suresh,160,68,130/84,165,85,12-03-2024,12/13/2024
+6,Sita Patel,16,Male,Kidney Disease,B-,9907352672,House No 85,Guntur,Telangana,Dr. Suresh,180,57,125/81,147,117,12/16/2023,12/26/2023
+7,Neha Reddy,33,Male,Diabetes,B+,9336941000,House No 204,Guntur,Telangana,Dr. Kavitha,158,58,118/89,147,84,10/31/2023,11-08-2023
+8,Kiran Singh,86,Male,Hypertension,B-,9446983494,House No 320,Visakhapatnam,Telangana,Dr. Kavitha,149,59,104/75,148,73,09-03-2023,09-11-2023
+9,Vijay Gupta,29,Male,Diabetes,B-,9551613425,House No 262,Hyderabad,Andhra Pradesh,Dr. Suresh,157,62,125/86,152,83,01-02-2024,01-04-2024
+10,Lakshmi Naidu,6,Male,Kidney Disease,A-,9537214590,House No 394,Guntur,Telangana,Dr. Anil,144,41,139/78,90,93,11-04-2023,11/13/2023
+11,Anita Sharma,4,Female,Kidney Disease,A+,9683723204,House No 177,Guntur,Andhra Pradesh,Dr. Ramesh,189,68,106/70,168,109,01-08-2025,01-10-2025
+12,Anita Iyer,90,Male,Kidney Disease,O-,9520390656,House No 52,Guntur,Telangana,Dr. Suresh,141,73,121/72,157,97,12/29/2025,01-05-2026
+13,Amit Das,64,Male,Hypertension,B+,9424159676,House No 255,Hyderabad,Andhra Pradesh,Dr. Ramesh,148,97,106/86,109,111,08-03-2023,08-04-2023
+14,Rahul Naidu,30,Male,Hypertension,AB-,9558548560,House No 285,Nellore,Telangana,Dr. Meena,155,58,111/70,190,115,4/23/2023,05-03-2023
+15,Neha Gupta,18,Female,Flu,O-,9216240669,House No 52,Nellore,Telangana,Dr. Ramesh,190,66,100/84,185,86,5/29/2023,06-03-2023
+16,Priya Reddy,27,Female,Diabetes,B+,9362848402,House No 93,Nellore,Andhra Pradesh,Dr. Kavitha,174,92,115/79,135,73,5/31/2024,06-06-2024
+17,Priya Gupta,70,Female,Kidney Disease,O+,9954446043,House No 467,Nellore,Telangana,Dr. Suresh,179,64,133/72,184,120,3/13/2023,3/16/2023
+18,Ravi Reddy,28,Male,Flu,B-,9530760373,House No 160,Vijayawada,Andhra Pradesh,Dr. Ramesh,165,70,138/83,196,116,5/28/2024,06-07-2024
+19,Sita Singh,43,Female,COVID-19,O-,9922689739,House No 210,Hyderabad,Telangana,Dr. Anil,183,88,128/90,133,73,8/22/2023,8/27/2023
+20,Neha Das,39,Female,Cancer,AB-,9081022543,House No 248,Guntur,Andhra Pradesh,Dr. Kavitha,148,43,112/71,112,120,07-03-2025,7/13/2025
+21,Vijay Reddy,71,Male,Asthma,AB+,9108876512,House No 262,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,171,63,100/79,159,111,8/14/2025,8/18/2025
+22,Priya Reddy,63,Male,Hypertension,AB-,9670582561,House No 224,Visakhapatnam,Telangana,Dr. Kavitha,188,89,133/82,168,98,12/17/2025,12/22/2025
+23,Lakshmi Kumar,87,Male,Cancer,O-,9575720745,House No 346,Vijayawada,Telangana,Dr. Ramesh,145,84,136/80,140,82,01-10-2025,1/16/2025
+24,Kiran Sharma,38,Female,Heart Disease,B+,9087245133,House No 446,Hyderabad,Telangana,Dr. Meena,150,94,107/90,171,87,03-09-2025,03-12-2025
+25,Rahul Singh,79,Male,Diabetes,O-,9221918858,House No 24,Vijayawada,Telangana,Dr. Kavitha,175,66,102/82,184,90,5/27/2024,5/29/2024
+26,Lakshmi Rao,8,Female,COVID-19,B+,9311609915,House No 482,Visakhapatnam,Andhra Pradesh,Dr. Anil,190,82,112/76,160,109,4/18/2023,4/26/2023
+27,Sita Rao,38,Male,Kidney Disease,AB-,9212820330,House No 326,Vijayawada,Telangana,Dr. Anil,163,61,135/87,182,119,7/22/2024,7/28/2024
+28,Sita Singh,59,Male,Hypertension,B+,9449060456,House No 40,Guntur,Andhra Pradesh,Dr. Kavitha,187,42,122/88,143,79,04-03-2023,04-06-2023
+29,Rahul Kumar,27,Female,Asthma,A-,9933299958,House No 305,Guntur,Andhra Pradesh,Dr. Suresh,181,54,116/80,83,88,03-12-2024,3/22/2024
+30,Anita Singh,83,Male,Hypertension,AB-,9439932181,House No 112,Visakhapatnam,Telangana,Dr. Ramesh,160,74,132/80,194,88,7/28/2024,7/30/2024
+31,Amit Kumar,51,Female,Heart Disease,A-,9225134840,House No 14,Hyderabad,Andhra Pradesh,Dr. Ramesh,163,87,135/73,195,92,12/26/2023,01-05-2024
+32,Rahul Das,2,Female,Kidney Disease,B+,9870824438,House No 161,Nellore,Andhra Pradesh,Dr. Anil,149,44,125/85,197,81,03-07-2025,3/17/2025
+33,Anita Gupta,28,Male,Flu,A+,9629793979,House No 110,Nellore,Telangana,Dr. Kavitha,169,99,131/82,181,76,7/17/2025,7/23/2025
+34,Amit Singh,42,Male,Asthma,B+,9206030440,House No 159,Nellore,Telangana,Dr. Anil,189,77,128/72,115,84,12/22/2025,12/26/2025
+35,Vijay Das,48,Female,Hypertension,AB+,9745519815,House No 236,Hyderabad,Telangana,Dr. Kavitha,176,91,113/78,147,61,5/13/2023,5/21/2023
+36,Amit Das,87,Female,Cancer,AB+,9993138005,House No 420,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,177,90,138/90,185,91,09-11-2024,9/19/2024
+37,Anita Sharma,1,Male,Flu,B+,9741270742,House No 71,Guntur,Telangana,Dr. Ramesh,157,68,132/79,110,81,01-05-2023,1/15/2023
+38,Anita Gupta,74,Male,Hypertension,A+,9681151396,House No 71,Visakhapatnam,Andhra Pradesh,Dr. Anil,189,55,128/70,124,98,10/14/2023,10/17/2023
+39,Sita Rao,37,Female,Hypertension,AB+,9289146717,House No 224,Hyderabad,Telangana,Dr. Ramesh,153,57,138/89,163,109,12/17/2024,12/24/2024
+40,Priya Patel,88,Female,COVID-19,A+,9529411604,House No 49,Nellore,Andhra Pradesh,Dr. Kavitha,163,44,106/88,175,84,2/22/2025,03-04-2025
+41,Amit Patel,6,Male,Hypertension,B+,9338238851,House No 300,Nellore,Andhra Pradesh,Dr. Anil,184,61,139/84,122,77,07-06-2025,07-07-2025
+42,Anita Sharma,43,Male,Flu,A+,9324415645,House No 442,Hyderabad,Telangana,Dr. Suresh,169,94,128/75,155,70,12/22/2023,12/27/2023
+43,Sita Das,12,Male,Cancer,B-,9056145825,House No 469,Vijayawada,Telangana,Dr. Meena,186,100,110/74,89,69,1/18/2023,1/20/2023
+44,Vijay Sharma,21,Female,COVID-19,O-,9875693197,House No 63,Hyderabad,Telangana,Dr. Kavitha,183,70,127/82,137,120,06-11-2024,6/15/2024
+45,Neha Reddy,74,Female,Cancer,O+,9033814984,House No 272,Visakhapatnam,Andhra Pradesh,Dr. Meena,149,97,110/74,158,76,04-10-2025,4/19/2025
+46,Lakshmi Das,12,Male,Flu,O-,9121412664,House No 166,Hyderabad,Andhra Pradesh,Dr. Suresh,164,68,137/90,155,62,12/13/2024,12/19/2024
+47,Priya Gupta,73,Female,Kidney Disease,O+,9167232962,House No 99,Vijayawada,Andhra Pradesh,Dr. Anil,158,50,127/88,91,87,11/13/2023,11/19/2023
+48,Amit Reddy,49,Male,Flu,B+,9870003933,House No 452,Hyderabad,Telangana,Dr. Meena,146,45,133/72,143,63,02-10-2025,2/13/2025
+49,Lakshmi Gupta,85,Female,Kidney Disease,A-,9777130809,House No 302,Vijayawada,Telangana,Dr. Kavitha,177,44,112/84,179,68,03-05-2025,03-11-2025
+50,Rahul Das,56,Male,Hypertension,AB+,9895724943,House No 263,Hyderabad,Andhra Pradesh,Dr. Ramesh,168,51,125/70,153,112,5/30/2024,06-05-2024
+51,Vijay Sharma,23,Male,Flu,A+,9182560219,House No 62,Visakhapatnam,Telangana,Dr. Ramesh,184,98,118/80,154,81,09-02-2023,09-06-2023
+52,Ravi Gupta,79,Male,Heart Disease,AB+,9471489394,House No 369,Nellore,Telangana,Dr. Meena,159,55,103/77,156,118,04-01-2025,04-03-2025
+53,Priya Patel,21,Male,Flu,O-,9789012811,House No 163,Vijayawada,Telangana,Dr. Kavitha,180,78,122/87,166,104,06-09-2025,06-10-2025
+54,Vijay Gupta,27,Female,Cancer,A+,9591641389,House No 318,Visakhapatnam,Telangana,Dr. Kavitha,166,86,108/86,80,89,12/29/2024,01-04-2025
+55,Priya Gupta,84,Male,Flu,A+,9471203205,House No 210,Visakhapatnam,Telangana,Dr. Meena,183,97,136/89,136,86,7/23/2025,08-02-2025
+56,Kiran Reddy,51,Male,COVID-19,A-,9141054568,House No 363,Hyderabad,Andhra Pradesh,Dr. Meena,183,94,121/83,160,99,11-03-2024,11-08-2024
+57,Sita Reddy,82,Male,Diabetes,A+,9718781547,House No 373,Guntur,Telangana,Dr. Ramesh,140,100,100/77,134,82,8/21/2024,8/25/2024
+58,Kiran Gupta,7,Male,Diabetes,B-,9060209971,House No 206,Hyderabad,Andhra Pradesh,Dr. Anil,153,43,138/73,133,92,3/18/2023,3/23/2023
+59,Kiran Kumar,32,Female,Hypertension,O+,9691592517,House No 180,Nellore,Telangana,Dr. Kavitha,162,96,103/82,172,120,6/20/2024,6/21/2024
+60,Rahul Sharma,64,Female,Hypertension,AB+,9565981260,House No 107,Vijayawada,Telangana,Dr. Anil,167,97,110/70,98,97,11/14/2023,11/16/2023
+61,Neha Das,89,Male,Diabetes,O+,9029789154,House No 244,Nellore,Andhra Pradesh,Dr. Suresh,181,67,122/76,175,113,3/17/2025,3/25/2025
+62,Priya Das,30,Male,Flu,O+,9921101161,House No 394,Nellore,Andhra Pradesh,Dr. Kavitha,182,76,102/74,91,112,11-11-2024,11/20/2024
+63,Neha Singh,31,Female,Cancer,AB+,9868063021,House No 302,Nellore,Andhra Pradesh,Dr. Anil,144,69,140/76,155,99,9/19/2024,9/28/2024
+64,Sita Sharma,5,Female,Kidney Disease,A-,9693880514,House No 466,Guntur,Telangana,Dr. Ramesh,186,97,122/87,178,103,10/29/2025,11-08-2025
+65,Priya Rao,57,Female,Cancer,A+,9208432203,House No 145,Nellore,Telangana,Dr. Ramesh,176,68,108/76,168,65,08-08-2024,8/15/2024
+66,Anita Rao,66,Male,COVID-19,O+,9600325951,House No 426,Nellore,Andhra Pradesh,Dr. Kavitha,188,88,120/89,197,70,10/30/2024,11-05-2024
+67,Kiran Sharma,72,Female,Heart Disease,A+,9107480841,House No 323,Guntur,Telangana,Dr. Ramesh,186,99,106/74,160,74,12/16/2024,12/22/2024
+68,Lakshmi Rao,41,Male,COVID-19,O-,9164242988,House No 136,Hyderabad,Andhra Pradesh,Dr. Meena,144,58,119/90,98,72,10-12-2025,10/18/2025
+69,Anita Iyer,76,Female,COVID-19,O-,9315433382,House No 410,Hyderabad,Telangana,Dr. Kavitha,140,68,121/86,143,118,05-12-2024,5/17/2024
+70,Kiran Iyer,8,Male,Diabetes,B+,9291485134,House No 284,Visakhapatnam,Telangana,Dr. Anil,163,71,136/88,100,65,5/19/2024,5/28/2024
+71,Priya Naidu,59,Male,Heart Disease,A+,9245189862,House No 258,Hyderabad,Telangana,Dr. Ramesh,155,45,124/84,155,103,4/30/2025,05-04-2025
+72,Anita Patel,73,Male,Asthma,A+,9397752875,House No 440,Guntur,Andhra Pradesh,Dr. Suresh,184,71,120/78,153,92,5/19/2024,5/24/2024
+73,Vijay Kumar,52,Male,Kidney Disease,O-,9970066681,House No 230,Vijayawada,Telangana,Dr. Anil,152,56,130/88,121,92,3/28/2024,04-04-2024
+74,Ravi Iyer,68,Female,Flu,O-,9751220229,House No 267,Vijayawada,Andhra Pradesh,Dr. Anil,177,74,118/70,193,88,9/18/2025,9/27/2025
+75,Sita Kumar,3,Male,Diabetes,A-,9607466995,House No 328,Nellore,Andhra Pradesh,Dr. Anil,170,97,124/89,173,105,01-06-2024,01-12-2024
+76,Neha Singh,9,Male,Flu,O-,9126263022,House No 204,Visakhapatnam,Andhra Pradesh,Dr. Anil,152,96,113/79,185,83,9/29/2023,9/30/2023
+77,Lakshmi Singh,37,Female,Heart Disease,A+,9096553604,House No 268,Nellore,Telangana,Dr. Meena,178,64,108/82,94,74,12/25/2023,01-01-2024
+78,Vijay Sharma,37,Male,Diabetes,O-,9243084469,House No 199,Nellore,Andhra Pradesh,Dr. Kavitha,163,47,112/77,196,84,1/25/2025,1/29/2025
+79,Ravi Gupta,35,Male,COVID-19,B-,9122331696,House No 226,Nellore,Telangana,Dr. Anil,168,54,132/80,108,72,11-01-2023,11-09-2023
+80,Vijay Naidu,43,Female,COVID-19,B-,9586723844,House No 213,Hyderabad,Andhra Pradesh,Dr. Anil,176,98,132/72,199,97,3/22/2024,3/30/2024
+81,Rahul Rao,65,Female,COVID-19,AB-,9716151852,House No 159,Visakhapatnam,Andhra Pradesh,Dr. Suresh,188,66,116/85,92,87,6/29/2024,07-01-2024
+82,Ravi Iyer,90,Female,Diabetes,A-,9431801447,House No 244,Visakhapatnam,Andhra Pradesh,Dr. Meena,150,84,117/72,85,74,10/31/2023,11-03-2023
+83,Sita Reddy,72,Male,Hypertension,B+,9397725839,House No 24,Guntur,Andhra Pradesh,Dr. Kavitha,166,86,110/71,83,112,1/24/2023,1/27/2023
+84,Anita Gupta,39,Female,Heart Disease,AB-,9030011634,House No 84,Guntur,Telangana,Dr. Anil,164,43,116/74,131,108,1/28/2025,02-07-2025
+85,Ravi Rao,87,Male,Kidney Disease,B-,9238288510,House No 278,Guntur,Telangana,Dr. Meena,150,70,139/80,154,98,03-01-2023,03-09-2023
+86,Vijay Gupta,57,Male,COVID-19,A-,9625659075,House No 228,Visakhapatnam,Andhra Pradesh,Dr. Suresh,189,62,101/82,156,67,02-12-2025,2/18/2025
+87,Priya Singh,3,Female,Asthma,AB-,9437394759,House No 200,Vijayawada,Andhra Pradesh,Dr. Suresh,188,78,118/80,156,120,9/27/2023,9/28/2023
+88,Priya Rao,53,Male,Diabetes,A-,9035601475,House No 237,Guntur,Telangana,Dr. Suresh,147,76,123/89,92,82,04-02-2023,04-07-2023
+89,Amit Kumar,85,Male,Flu,B+,9456313147,House No 291,Vijayawada,Telangana,Dr. Suresh,167,97,117/71,114,115,05-12-2024,5/13/2024
+90,Ravi Naidu,13,Female,Cancer,O-,9973425337,House No 467,Nellore,Andhra Pradesh,Dr. Anil,190,72,102/71,194,71,3/28/2024,04-06-2024
+91,Amit Patel,51,Female,Hypertension,O+,9841161498,House No 104,Guntur,Telangana,Dr. Kavitha,169,65,113/86,200,104,7/25/2025,7/30/2025
+92,Rahul Gupta,13,Male,Kidney Disease,B+,9716847714,House No 379,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,163,55,107/88,181,118,4/13/2025,4/19/2025
+93,Priya Naidu,27,Female,Hypertension,AB+,9450610305,House No 351,Guntur,Andhra Pradesh,Dr. Suresh,183,88,124/87,134,115,6/26/2023,6/30/2023
+94,Ravi Gupta,25,Female,Kidney Disease,O-,9884878113,House No 318,Vijayawada,Telangana,Dr. Anil,168,93,123/70,100,109,9/17/2024,9/20/2024
+95,Amit Iyer,15,Female,Diabetes,A+,9291871779,House No 50,Guntur,Andhra Pradesh,Dr. Anil,154,96,132/74,115,85,12/14/2024,12/16/2024
+96,Amit Das,23,Male,Kidney Disease,A-,9129802433,House No 107,Visakhapatnam,Andhra Pradesh,Dr. Anil,147,99,137/75,191,66,4/26/2025,4/29/2025
+97,Kiran Sharma,10,Female,Kidney Disease,B-,9549858081,House No 93,Nellore,Telangana,Dr. Ramesh,175,63,108/87,94,60,8/30/2024,09-09-2024
+98,Neha Patel,85,Male,Asthma,B+,9662152794,House No 402,Hyderabad,Andhra Pradesh,Dr. Meena,142,58,139/90,131,96,11/20/2023,11/23/2023
+99,Priya Singh,24,Male,Diabetes,O+,9940435682,House No 252,Nellore,Telangana,Dr. Suresh,164,57,105/79,88,116,9/15/2024,9/20/2024
+100,Anita Iyer,52,Female,Hypertension,O-,9062824763,House No 387,Nellore,Andhra Pradesh,Dr. Suresh,164,43,113/76,140,66,8/23/2023,8/24/2023
+101,Lakshmi Rao,82,Male,Kidney Disease,B-,9274147641,House No 477,Visakhapatnam,Telangana,Dr. Kavitha,189,86,101/89,166,77,02-08-2024,02-10-2024
+102,Ravi Singh,51,Male,Cancer,O-,9863712342,House No 118,Vijayawada,Telangana,Dr. Suresh,141,96,107/71,168,108,01-11-2023,1/14/2023
+103,Neha Das,5,Male,COVID-19,O+,9130879916,House No 193,Guntur,Telangana,Dr. Ramesh,144,71,129/72,195,110,11/13/2023,11/17/2023
+104,Priya Singh,89,Male,Cancer,AB+,9504718477,House No 362,Hyderabad,Telangana,Dr. Kavitha,165,91,120/82,81,111,3/19/2023,3/23/2023
+105,Kiran Reddy,50,Female,Hypertension,B-,9073997329,House No 461,Vijayawada,Telangana,Dr. Kavitha,140,97,114/85,93,96,8/24/2024,09-01-2024
+106,Rahul Gupta,25,Male,COVID-19,O+,9974845873,House No 412,Visakhapatnam,Telangana,Dr. Anil,188,62,132/83,190,73,05-01-2024,05-08-2024
+107,Vijay Das,33,Male,Hypertension,AB-,9121666875,House No 8,Hyderabad,Telangana,Dr. Ramesh,166,41,137/83,153,82,9/13/2024,9/21/2024
+108,Neha Das,36,Male,Asthma,A-,9392458542,House No 484,Nellore,Andhra Pradesh,Dr. Meena,146,90,126/83,192,81,08-01-2025,08-06-2025
+109,Anita Reddy,68,Male,COVID-19,AB+,9513569865,House No 409,Visakhapatnam,Telangana,Dr. Anil,182,71,101/88,154,83,04-06-2025,4/16/2025
+110,Priya Reddy,49,Male,Cancer,A+,9415861122,House No 318,Nellore,Telangana,Dr. Kavitha,150,62,114/74,161,92,2/29/2024,03-08-2024
+111,Ravi Rao,35,Female,Asthma,AB+,9984987535,House No 452,Hyderabad,Telangana,Dr. Meena,146,68,105/71,163,74,02-05-2024,2/14/2024
+112,Sita Patel,3,Female,Asthma,B-,9031045196,House No 336,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,173,97,104/70,104,117,12-02-2024,12-06-2024
+113,Anita Rao,7,Male,COVID-19,O+,9307478638,House No 176,Guntur,Telangana,Dr. Ramesh,182,46,119/88,118,112,5/20/2024,5/26/2024
+114,Ravi Patel,66,Female,Diabetes,O+,9359676946,House No 32,Guntur,Andhra Pradesh,Dr. Kavitha,155,88,124/83,187,86,10/15/2023,10/21/2023
+115,Amit Naidu,5,Female,Hypertension,B+,9167078741,House No 404,Hyderabad,Telangana,Dr. Anil,152,67,137/70,161,90,12-08-2024,12/15/2024
+116,Ravi Reddy,24,Female,Heart Disease,AB+,9228860551,House No 271,Hyderabad,Telangana,Dr. Meena,180,89,131/77,130,88,08-06-2023,8/15/2023
+117,Priya Gupta,24,Male,COVID-19,A-,9295575137,House No 8,Hyderabad,Andhra Pradesh,Dr. Ramesh,172,56,124/78,104,116,09-01-2025,09-06-2025
+118,Sita Iyer,66,Male,Asthma,A+,9754426355,House No 17,Guntur,Telangana,Dr. Ramesh,176,97,122/80,93,118,7/14/2023,7/21/2023
+119,Vijay Singh,77,Female,Diabetes,AB+,9488441591,House No 278,Vijayawada,Telangana,Dr. Kavitha,175,55,106/82,118,120,6/14/2023,6/21/2023
+120,Priya Patel,30,Male,Hypertension,O-,9484010523,House No 117,Nellore,Andhra Pradesh,Dr. Anil,160,48,114/83,126,118,11/22/2023,11/29/2023
+121,Neha Das,34,Male,Heart Disease,AB+,9621425053,House No 244,Hyderabad,Telangana,Dr. Suresh,170,56,133/72,84,86,2/22/2025,2/25/2025
+122,Priya Iyer,66,Male,Hypertension,A-,9521529826,House No 167,Hyderabad,Telangana,Dr. Ramesh,147,44,121/83,81,109,10/18/2024,10/28/2024
+123,Priya Rao,1,Male,Cancer,B+,9716255124,House No 191,Guntur,Telangana,Dr. Anil,179,97,121/78,156,71,3/30/2023,04-06-2023
+124,Lakshmi Das,55,Male,COVID-19,A-,9791956307,House No 253,Hyderabad,Telangana,Dr. Anil,143,61,123/71,121,104,12-01-2023,12-05-2023
+125,Kiran Singh,40,Female,Kidney Disease,A-,9853632782,House No 52,Vijayawada,Telangana,Dr. Ramesh,162,57,138/72,123,102,8/16/2025,8/22/2025
+126,Anita Sharma,54,Male,COVID-19,O+,9715985300,House No 311,Hyderabad,Telangana,Dr. Anil,182,58,127/71,159,65,5/13/2024,5/17/2024
+127,Neha Reddy,13,Female,Asthma,B-,9884616425,House No 348,Hyderabad,Telangana,Dr. Suresh,142,46,118/71,124,65,12/19/2025,12/20/2025
+128,Amit Kumar,58,Male,COVID-19,A-,9293458308,House No 373,Guntur,Andhra Pradesh,Dr. Suresh,152,47,108/87,115,68,11/15/2025,11/25/2025
+129,Sita Gupta,18,Female,Diabetes,A+,9850900086,House No 212,Guntur,Telangana,Dr. Suresh,150,52,137/89,99,78,8/30/2023,09-05-2023
+130,Rahul Naidu,8,Female,Heart Disease,AB-,9525409784,House No 114,Vijayawada,Telangana,Dr. Suresh,164,57,128/77,199,84,11-09-2023,11/19/2023
+131,Anita Kumar,82,Male,Cancer,B-,9169195424,House No 346,Hyderabad,Andhra Pradesh,Dr. Ramesh,158,62,122/80,187,111,11-01-2023,11-05-2023
+132,Anita Das,84,Female,Cancer,A-,9484180253,House No 63,Visakhapatnam,Telangana,Dr. Meena,181,87,125/71,97,118,07-09-2025,07-11-2025
+133,Anita Patel,15,Male,Diabetes,O+,9734550073,House No 15,Guntur,Telangana,Dr. Anil,180,47,102/89,99,70,1/27/2025,02-05-2025
+134,Ravi Sharma,70,Male,Diabetes,B+,9587909438,House No 351,Guntur,Telangana,Dr. Meena,187,59,123/84,124,74,3/15/2023,3/19/2023
+135,Ravi Gupta,41,Female,Heart Disease,B+,9044211117,House No 419,Vijayawada,Telangana,Dr. Kavitha,173,63,136/77,195,79,8/16/2025,8/23/2025
+136,Amit Reddy,64,Female,COVID-19,AB+,9178558932,House No 357,Guntur,Andhra Pradesh,Dr. Ramesh,163,89,103/80,84,104,11/17/2024,11/25/2024
+137,Neha Patel,86,Male,COVID-19,O-,9018694270,House No 93,Guntur,Andhra Pradesh,Dr. Ramesh,173,95,114/76,127,96,3/17/2023,3/18/2023
+138,Rahul Sharma,56,Male,Hypertension,AB+,9131106757,House No 488,Visakhapatnam,Andhra Pradesh,Dr. Suresh,151,55,126/74,96,119,6/27/2025,07-05-2025
+139,Rahul Singh,55,Male,COVID-19,O+,9292381838,House No 88,Nellore,Telangana,Dr. Meena,145,98,125/85,131,65,12/16/2023,12/26/2023
+140,Rahul Patel,86,Female,Asthma,AB+,9539664708,House No 161,Visakhapatnam,Andhra Pradesh,Dr. Meena,181,94,135/90,182,88,04-08-2023,4/18/2023
+141,Priya Iyer,39,Male,Kidney Disease,B-,9991289878,House No 237,Guntur,Telangana,Dr. Anil,176,97,122/86,136,88,12-07-2024,12/15/2024
+142,Anita Reddy,33,Male,Diabetes,B+,9990505615,House No 402,Visakhapatnam,Telangana,Dr. Kavitha,152,87,113/83,156,68,12-04-2023,12/14/2023
+143,Kiran Sharma,57,Male,Heart Disease,O+,9554059276,House No 410,Visakhapatnam,Andhra Pradesh,Dr. Suresh,141,76,103/74,165,91,1/15/2023,1/20/2023
+144,Neha Iyer,89,Male,Asthma,B+,9228873986,House No 272,Hyderabad,Andhra Pradesh,Dr. Kavitha,187,93,135/71,170,115,05-03-2025,5/13/2025
+145,Ravi Reddy,47,Female,Kidney Disease,O-,9154703995,House No 271,Hyderabad,Telangana,Dr. Suresh,190,56,120/82,186,96,7/16/2025,7/21/2025
+146,Anita Iyer,89,Female,Hypertension,B+,9374996137,House No 123,Hyderabad,Andhra Pradesh,Dr. Anil,146,99,134/85,155,115,4/21/2023,4/27/2023
+147,Vijay Das,40,Male,Hypertension,B+,9337416128,House No 61,Vijayawada,Telangana,Dr. Meena,172,86,127/71,108,65,9/23/2023,10-01-2023
+148,Anita Rao,65,Male,Hypertension,A+,9308808475,House No 187,Hyderabad,Andhra Pradesh,Dr. Ramesh,150,66,112/84,169,97,05-02-2024,05-05-2024
+149,Rahul Rao,53,Female,Asthma,B+,9463225324,House No 181,Visakhapatnam,Telangana,Dr. Meena,147,100,114/73,97,105,7/18/2023,7/28/2023
+150,Lakshmi Patel,73,Female,Heart Disease,B-,9864703802,House No 69,Guntur,Telangana,Dr. Kavitha,171,53,133/78,188,116,10-02-2023,10-10-2023
+151,Sita Reddy,60,Female,Diabetes,AB+,9115553854,House No 9,Visakhapatnam,Telangana,Dr. Suresh,158,55,120/80,91,119,7/24/2023,7/30/2023
+152,Lakshmi Gupta,52,Male,Asthma,B-,9172187984,House No 418,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,187,55,111/71,106,97,1/29/2024,1/30/2024
+153,Lakshmi Iyer,65,Female,Heart Disease,O-,9128575526,House No 146,Visakhapatnam,Telangana,Dr. Ramesh,166,58,130/72,102,99,05-02-2024,05-07-2024
+154,Ravi Reddy,24,Female,Kidney Disease,O-,9072537564,House No 286,Visakhapatnam,Andhra Pradesh,Dr. Suresh,169,73,130/85,180,64,6/24/2023,07-03-2023
+155,Sita Singh,50,Male,Diabetes,AB-,9184783610,House No 147,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,184,81,123/77,85,116,09-12-2024,9/20/2024
+156,Ravi Singh,64,Female,Heart Disease,A+,9478707747,House No 95,Vijayawada,Andhra Pradesh,Dr. Meena,141,89,119/84,140,65,9/18/2024,9/19/2024
+157,Rahul Naidu,7,Female,Hypertension,AB+,9547153872,House No 313,Guntur,Telangana,Dr. Meena,181,67,106/88,182,86,8/27/2023,8/29/2023
+158,Rahul Kumar,64,Female,Heart Disease,AB+,9731494427,House No 351,Vijayawada,Andhra Pradesh,Dr. Ramesh,172,57,114/81,100,90,7/17/2023,7/24/2023
+159,Amit Das,83,Female,Kidney Disease,O+,9385475153,House No 1,Nellore,Telangana,Dr. Kavitha,146,91,104/90,136,84,12-08-2025,12-10-2025
+160,Kiran Rao,55,Female,Diabetes,AB-,9780464147,House No 29,Hyderabad,Telangana,Dr. Kavitha,176,96,100/88,128,92,05-05-2024,05-06-2024
+161,Anita Singh,69,Female,Cancer,O-,9472263203,House No 466,Vijayawada,Andhra Pradesh,Dr. Kavitha,176,47,118/79,139,71,02-03-2025,2/13/2025
+162,Sita Reddy,3,Female,Flu,AB+,9153078692,House No 383,Vijayawada,Telangana,Dr. Suresh,154,51,100/70,148,71,10/31/2023,11-07-2023
+163,Anita Rao,63,Male,Diabetes,A-,9971273712,House No 82,Visakhapatnam,Telangana,Dr. Meena,182,79,119/87,192,95,3/24/2024,3/26/2024
+164,Sita Singh,75,Male,Diabetes,O-,9698511879,House No 145,Hyderabad,Telangana,Dr. Kavitha,155,68,111/70,178,68,10-06-2025,10/13/2025
+165,Anita Patel,9,Female,Hypertension,AB+,9779743441,House No 191,Nellore,Andhra Pradesh,Dr. Kavitha,174,66,134/85,98,115,07-08-2023,7/14/2023
+166,Amit Das,50,Female,Cancer,AB-,9765972473,House No 43,Nellore,Telangana,Dr. Suresh,179,90,120/79,139,100,5/22/2025,5/25/2025
+167,Anita Iyer,11,Male,COVID-19,AB+,9988392632,House No 433,Hyderabad,Andhra Pradesh,Dr. Anil,161,79,129/72,140,78,03-01-2024,03-06-2024
+168,Priya Kumar,84,Male,Heart Disease,O-,9257879235,House No 182,Guntur,Andhra Pradesh,Dr. Kavitha,174,46,120/87,82,96,6/23/2025,6/27/2025
+169,Rahul Gupta,57,Female,Cancer,O-,9266243116,House No 84,Nellore,Andhra Pradesh,Dr. Anil,173,50,131/79,108,103,03-12-2025,3/14/2025
+170,Rahul Singh,61,Male,Heart Disease,AB-,9089193630,House No 393,Visakhapatnam,Telangana,Dr. Anil,183,40,138/70,113,74,10/19/2023,10/21/2023
+171,Sita Das,46,Female,Heart Disease,B+,9697583112,House No 450,Nellore,Telangana,Dr. Kavitha,150,85,120/89,189,99,10/17/2024,10/18/2024
+172,Lakshmi Kumar,80,Male,Asthma,O-,9061969985,House No 258,Hyderabad,Andhra Pradesh,Dr. Suresh,181,45,117/88,180,88,06-04-2025,06-09-2025
+173,Kiran Patel,61,Female,COVID-19,AB-,9925281693,House No 400,Hyderabad,Telangana,Dr. Anil,174,57,119/81,133,70,12-08-2023,12-09-2023
+174,Priya Gupta,9,Male,Kidney Disease,A+,9620097596,House No 309,Nellore,Andhra Pradesh,Dr. Kavitha,153,98,133/89,162,118,1/20/2023,1/29/2023
+175,Vijay Sharma,71,Female,Flu,AB-,9245197194,House No 286,Vijayawada,Telangana,Dr. Anil,165,59,123/79,190,75,2/23/2023,03-04-2023
+176,Neha Reddy,35,Female,Cancer,AB-,9420753266,House No 64,Hyderabad,Telangana,Dr. Ramesh,187,97,114/83,82,70,4/19/2024,4/22/2024
+177,Vijay Patel,73,Male,Heart Disease,A+,9014911885,House No 382,Nellore,Telangana,Dr. Anil,148,100,112/89,184,64,04-07-2023,04-08-2023
+178,Lakshmi Naidu,36,Male,COVID-19,A-,9176112931,House No 236,Hyderabad,Andhra Pradesh,Dr. Kavitha,153,82,121/88,188,84,7/19/2024,7/24/2024
+179,Lakshmi Singh,73,Female,COVID-19,B-,9258268005,House No 324,Visakhapatnam,Telangana,Dr. Kavitha,184,78,108/90,170,113,08-12-2025,8/13/2025
+180,Sita Rao,68,Female,Flu,O+,9197727855,House No 132,Guntur,Andhra Pradesh,Dr. Kavitha,162,94,109/83,149,96,9/13/2024,9/21/2024
+181,Lakshmi Kumar,58,Male,Kidney Disease,B-,9546560913,House No 360,Vijayawada,Andhra Pradesh,Dr. Meena,153,79,118/83,156,92,09-05-2023,9/14/2023
+182,Vijay Gupta,62,Male,Asthma,O-,9880746643,House No 10,Hyderabad,Telangana,Dr. Ramesh,158,67,136/82,175,69,5/14/2025,5/20/2025
+183,Lakshmi Reddy,57,Female,Heart Disease,O+,9647441835,House No 393,Hyderabad,Telangana,Dr. Anil,164,67,126/77,93,88,7/18/2024,7/21/2024
+184,Anita Das,4,Male,Diabetes,O+,9652537322,House No 172,Hyderabad,Andhra Pradesh,Dr. Meena,158,60,138/89,140,96,10-08-2024,10/16/2024
+185,Kiran Patel,28,Female,COVID-19,B-,9583518262,House No 333,Vijayawada,Telangana,Dr. Anil,160,62,104/89,112,99,10-07-2025,10/17/2025
+186,Kiran Naidu,12,Female,Kidney Disease,O-,9439286313,House No 9,Guntur,Andhra Pradesh,Dr. Anil,142,89,129/75,95,91,6/15/2023,6/16/2023
+187,Rahul Das,52,Male,COVID-19,O-,9402051380,House No 171,Hyderabad,Andhra Pradesh,Dr. Ramesh,162,83,114/72,195,86,9/13/2025,9/14/2025
+188,Rahul Naidu,35,Male,Kidney Disease,B+,9170223749,House No 67,Visakhapatnam,Telangana,Dr. Meena,168,47,109/86,121,104,7/20/2024,7/23/2024
+189,Kiran Gupta,88,Male,COVID-19,AB+,9929468972,House No 200,Nellore,Andhra Pradesh,Dr. Suresh,190,61,131/79,193,82,5/21/2024,5/28/2024
+190,Kiran Das,51,Male,COVID-19,A-,9927873583,House No 282,Visakhapatnam,Andhra Pradesh,Dr. Meena,169,49,103/71,119,115,12/29/2025,01-06-2026
+191,Priya Iyer,89,Female,COVID-19,O-,9632604330,House No 211,Hyderabad,Telangana,Dr. Meena,181,65,128/90,107,106,2/25/2023,03-01-2023
+192,Lakshmi Patel,79,Male,Diabetes,AB-,9625190779,House No 406,Guntur,Andhra Pradesh,Dr. Suresh,162,42,136/87,173,65,7/31/2024,08-10-2024
+193,Kiran Das,63,Male,Asthma,O+,9370496354,House No 235,Nellore,Andhra Pradesh,Dr. Suresh,188,84,139/87,117,100,4/27/2025,05-06-2025
+194,Lakshmi Rao,78,Female,Heart Disease,AB+,9767657622,House No 403,Nellore,Telangana,Dr. Anil,173,55,114/70,122,63,11/28/2025,11/30/2025
+195,Sita Rao,25,Male,COVID-19,A+,9060590055,House No 395,Guntur,Andhra Pradesh,Dr. Kavitha,181,100,118/87,180,99,11-07-2023,11-08-2023
+196,Amit Rao,79,Female,Heart Disease,A-,9789827778,House No 290,Nellore,Andhra Pradesh,Dr. Meena,167,91,101/87,183,94,10-02-2025,10-11-2025
+197,Vijay Iyer,26,Female,Heart Disease,B+,9829437450,House No 340,Visakhapatnam,Andhra Pradesh,Dr. Anil,168,99,105/79,165,119,2/15/2025,2/22/2025
+198,Vijay Kumar,84,Female,Kidney Disease,B-,9418323034,House No 203,Hyderabad,Telangana,Dr. Meena,179,76,118/75,161,104,11/13/2024,11/16/2024
+199,Amit Iyer,41,Male,Kidney Disease,AB-,9162794053,House No 270,Nellore,Andhra Pradesh,Dr. Ramesh,183,71,108/77,120,72,04-11-2023,4/15/2023
+200,Sita Gupta,53,Male,Cancer,A+,9059340493,House No 442,Visakhapatnam,Telangana,Dr. Ramesh,168,55,114/78,138,104,09-09-2025,9/17/2025
+201,Vijay Sharma,67,Female,Asthma,B+,9090483364,House No 474,Vijayawada,Telangana,Dr. Suresh,141,59,111/77,145,99,8/21/2023,8/24/2023
+202,Amit Singh,52,Male,Kidney Disease,B+,9085739953,House No 340,Vijayawada,Andhra Pradesh,Dr. Ramesh,186,59,101/90,127,107,5/18/2023,5/23/2023
+203,Lakshmi Rao,29,Male,Heart Disease,AB-,9220948962,House No 88,Nellore,Telangana,Dr. Anil,168,70,116/70,107,86,01-10-2024,1/14/2024
+204,Rahul Gupta,72,Male,COVID-19,B+,9630616717,House No 362,Nellore,Andhra Pradesh,Dr. Suresh,144,69,133/72,133,76,12-09-2023,12/14/2023
+205,Vijay Sharma,1,Male,Flu,O-,9129380648,House No 446,Guntur,Andhra Pradesh,Dr. Anil,186,54,132/86,193,93,1/29/2024,02-08-2024
+206,Amit Rao,64,Male,COVID-19,B+,9942026698,House No 211,Nellore,Telangana,Dr. Suresh,182,82,111/82,124,120,2/13/2024,2/14/2024
+207,Ravi Rao,57,Female,Asthma,B-,9622697612,House No 316,Guntur,Telangana,Dr. Meena,155,46,107/73,106,65,3/25/2025,04-04-2025
+208,Rahul Singh,38,Male,Kidney Disease,AB-,9233406621,House No 67,Vijayawada,Andhra Pradesh,Dr. Ramesh,140,100,118/87,168,108,1/22/2024,1/26/2024
+209,Priya Iyer,48,Female,Cancer,B+,9790593458,House No 154,Nellore,Andhra Pradesh,Dr. Kavitha,174,40,136/75,96,77,2/15/2024,2/25/2024
+210,Ravi Gupta,15,Female,Hypertension,A-,9760437615,House No 219,Nellore,Andhra Pradesh,Dr. Suresh,170,55,115/75,100,72,03-02-2023,03-09-2023
+211,Ravi Naidu,49,Female,Flu,O-,9314144087,House No 249,Vijayawada,Andhra Pradesh,Dr. Suresh,153,77,103/70,96,90,10-03-2025,10-12-2025
+212,Rahul Gupta,45,Female,COVID-19,A+,9098813241,House No 36,Hyderabad,Telangana,Dr. Anil,145,64,138/83,170,66,2/26/2025,03-02-2025
+213,Rahul Patel,72,Female,Cancer,AB+,9946347385,House No 370,Nellore,Andhra Pradesh,Dr. Suresh,166,54,124/88,195,88,6/23/2023,6/29/2023
+214,Ravi Das,71,Female,Kidney Disease,B+,9836493182,House No 247,Guntur,Telangana,Dr. Suresh,157,66,127/81,180,74,4/22/2024,4/24/2024
+215,Lakshmi Gupta,39,Male,COVID-19,O+,9370725575,House No 477,Visakhapatnam,Andhra Pradesh,Dr. Suresh,141,55,110/74,125,90,06-03-2023,06-05-2023
+216,Sita Gupta,2,Male,Flu,O+,9856350052,House No 473,Hyderabad,Telangana,Dr. Ramesh,147,94,128/80,145,118,06-12-2023,6/19/2023
+217,Rahul Kumar,17,Male,Kidney Disease,O+,9576639021,House No 418,Nellore,Telangana,Dr. Suresh,176,45,127/81,83,80,9/22/2025,9/24/2025
+218,Sita Sharma,51,Male,Cancer,O-,9324078127,House No 422,Visakhapatnam,Telangana,Dr. Kavitha,150,76,122/90,123,110,9/22/2023,9/30/2023
+219,Rahul Gupta,86,Male,Heart Disease,O+,9523684846,House No 365,Visakhapatnam,Telangana,Dr. Anil,171,85,119/86,155,109,02-09-2025,02-11-2025
+220,Amit Singh,28,Female,Asthma,AB+,9950714168,House No 427,Nellore,Andhra Pradesh,Dr. Anil,176,76,125/78,103,104,7/28/2024,7/29/2024
+221,Vijay Das,2,Male,Flu,O+,9280417016,House No 76,Hyderabad,Telangana,Dr. Ramesh,152,78,116/73,81,83,5/15/2023,5/16/2023
+222,Amit Iyer,16,Male,Diabetes,AB+,9799179230,House No 87,Visakhapatnam,Telangana,Dr. Anil,154,83,103/90,132,67,11-04-2024,11-09-2024
+223,Priya Patel,20,Female,Cancer,B-,9991535300,House No 160,Guntur,Telangana,Dr. Meena,177,74,133/81,163,105,09-01-2025,09-05-2025
+224,Neha Kumar,52,Female,COVID-19,A+,9622100432,House No 250,Guntur,Andhra Pradesh,Dr. Kavitha,148,73,117/74,110,95,10-09-2025,10/18/2025
+225,Priya Rao,44,Female,Diabetes,O-,9207035536,House No 51,Vijayawada,Telangana,Dr. Meena,178,51,108/86,152,109,06-01-2024,06-06-2024
+226,Vijay Gupta,2,Male,Kidney Disease,B+,9240382568,House No 87,Nellore,Andhra Pradesh,Dr. Anil,143,83,118/88,113,115,12-07-2025,12-09-2025
+227,Neha Sharma,41,Female,COVID-19,O-,9058696044,House No 370,Nellore,Telangana,Dr. Suresh,177,48,103/84,173,81,01-04-2025,01-11-2025
+228,Sita Singh,16,Male,COVID-19,AB+,9649721092,House No 67,Vijayawada,Andhra Pradesh,Dr. Anil,162,88,128/73,96,87,03-12-2024,3/22/2024
+229,Ravi Patel,4,Female,Diabetes,A+,9787638382,House No 139,Guntur,Andhra Pradesh,Dr. Suresh,151,72,132/79,127,102,04-11-2024,4/21/2024
+230,Ravi Singh,79,Female,Flu,B+,9958001912,House No 317,Visakhapatnam,Telangana,Dr. Anil,173,42,117/85,179,96,6/29/2024,07-07-2024
+231,Priya Patel,6,Female,Heart Disease,AB-,9061185812,House No 196,Hyderabad,Telangana,Dr. Anil,143,46,100/84,199,87,09-10-2023,9/20/2023
+232,Amit Patel,22,Male,COVID-19,A+,9591666031,House No 248,Visakhapatnam,Andhra Pradesh,Dr. Anil,174,49,122/87,135,115,4/23/2025,05-03-2025
+233,Neha Das,55,Male,Cancer,B+,9642492866,House No 305,Guntur,Telangana,Dr. Ramesh,185,68,138/87,128,76,05-08-2024,5/17/2024
+234,Sita Reddy,40,Male,COVID-19,AB+,9307380953,House No 228,Visakhapatnam,Telangana,Dr. Ramesh,187,97,104/70,117,61,12-02-2025,12-03-2025
+235,Kiran Singh,26,Male,Flu,A+,9253472782,House No 84,Hyderabad,Telangana,Dr. Ramesh,162,76,127/74,151,118,6/16/2025,6/25/2025
+236,Lakshmi Singh,27,Female,COVID-19,A+,9551377012,House No 374,Vijayawada,Telangana,Dr. Suresh,141,65,118/73,180,118,9/30/2023,10-05-2023
+237,Vijay Naidu,70,Female,Cancer,A-,9379144446,House No 310,Guntur,Telangana,Dr. Anil,161,68,106/75,112,110,02-05-2025,2/15/2025
+238,Rahul Patel,59,Female,Hypertension,O-,9464397195,House No 341,Visakhapatnam,Telangana,Dr. Kavitha,170,68,123/86,165,108,11-12-2023,11/22/2023
+239,Rahul Rao,6,Female,Diabetes,B+,9662938121,House No 394,Nellore,Telangana,Dr. Kavitha,145,47,136/71,109,97,10/23/2024,10/24/2024
+240,Priya Sharma,69,Male,Kidney Disease,B-,9277350990,House No 458,Vijayawada,Telangana,Dr. Kavitha,180,47,121/73,127,91,1/27/2025,1/31/2025
+241,Neha Kumar,41,Female,Heart Disease,A-,9278350514,House No 404,Visakhapatnam,Telangana,Dr. Meena,189,65,137/79,192,66,06-11-2025,6/16/2025
+242,Kiran Singh,85,Female,COVID-19,AB-,9904143042,House No 9,Hyderabad,Telangana,Dr. Meena,171,72,128/81,145,75,07-02-2025,07-06-2025
+243,Vijay Sharma,30,Male,Hypertension,B-,9074925268,House No 97,Vijayawada,Andhra Pradesh,Dr. Meena,180,50,119/88,155,115,10-09-2023,10/19/2023
+244,Ravi Singh,16,Male,Cancer,B-,9002620580,House No 196,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,150,49,123/70,149,103,01-03-2024,01-07-2024
+245,Priya Reddy,26,Female,Cancer,A-,9098670748,House No 261,Nellore,Andhra Pradesh,Dr. Meena,149,78,126/78,187,73,09-09-2025,09-11-2025
+246,Rahul Naidu,1,Male,Kidney Disease,A-,9069056761,House No 418,Hyderabad,Telangana,Dr. Ramesh,178,43,119/85,112,87,06-11-2024,6/19/2024
+247,Rahul Reddy,50,Female,Diabetes,AB-,9076271417,House No 473,Nellore,Andhra Pradesh,Dr. Ramesh,180,46,103/75,113,74,2/13/2023,2/14/2023
+248,Kiran Das,79,Female,Flu,A+,9306618008,House No 49,Nellore,Andhra Pradesh,Dr. Ramesh,172,43,126/70,123,63,12-12-2023,12/16/2023
+249,Lakshmi Iyer,23,Male,COVID-19,AB-,9743165792,House No 477,Hyderabad,Andhra Pradesh,Dr. Anil,174,72,126/81,185,83,06-03-2024,06-12-2024
+250,Priya Kumar,6,Female,Heart Disease,O+,9246968258,House No 205,Hyderabad,Telangana,Dr. Suresh,180,62,116/87,147,109,3/25/2024,3/29/2024
+251,Sita Kumar,50,Male,Heart Disease,A-,9880820680,House No 40,Hyderabad,Telangana,Dr. Suresh,141,83,104/88,85,81,10-05-2024,10-11-2024
+252,Priya Reddy,54,Female,Hypertension,A+,9432634496,House No 125,Nellore,Telangana,Dr. Ramesh,146,73,128/75,189,66,03-07-2024,3/17/2024
+253,Lakshmi Kumar,7,Male,Flu,AB+,9082047015,House No 100,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,174,54,116/88,105,95,1/15/2025,1/23/2025
+254,Anita Naidu,57,Female,Kidney Disease,B+,9781481609,House No 465,Guntur,Andhra Pradesh,Dr. Ramesh,154,87,124/71,161,93,10/30/2024,11-08-2024
+255,Vijay Reddy,50,Female,Hypertension,O-,9813096263,House No 323,Vijayawada,Andhra Pradesh,Dr. Meena,163,99,130/79,196,76,8/22/2023,8/23/2023
+256,Lakshmi Das,83,Male,Flu,A+,9405123508,House No 402,Vijayawada,Telangana,Dr. Anil,151,78,133/72,100,101,10/17/2025,10/21/2025
+257,Sita Iyer,47,Female,Cancer,B+,9076432601,House No 374,Guntur,Andhra Pradesh,Dr. Anil,140,46,127/71,149,68,8/17/2023,8/24/2023
+258,Neha Patel,22,Female,Kidney Disease,O-,9953895738,House No 452,Hyderabad,Telangana,Dr. Ramesh,143,100,120/83,87,68,09-11-2023,09-12-2023
+259,Vijay Rao,81,Male,Cancer,O-,9757615893,House No 229,Hyderabad,Telangana,Dr. Suresh,161,84,106/77,118,79,12/17/2025,12/26/2025
+260,Rahul Rao,66,Female,Asthma,A+,9577889509,House No 132,Guntur,Andhra Pradesh,Dr. Kavitha,148,65,110/87,200,62,12/20/2024,12/21/2024
+261,Lakshmi Das,41,Male,Hypertension,A+,9850334180,House No 350,Nellore,Telangana,Dr. Meena,160,77,121/83,120,101,10/14/2025,10/15/2025
+262,Ravi Kumar,26,Female,Kidney Disease,A+,9690634573,House No 404,Visakhapatnam,Telangana,Dr. Suresh,147,94,115/90,83,114,8/14/2024,8/18/2024
+263,Ravi Kumar,75,Male,Flu,B-,9068576996,House No 350,Hyderabad,Telangana,Dr. Kavitha,186,76,128/79,143,117,5/20/2025,5/22/2025
+264,Lakshmi Gupta,31,Female,Kidney Disease,A-,9558572971,House No 337,Vijayawada,Telangana,Dr. Anil,176,91,132/78,90,63,03-09-2025,03-11-2025
+265,Priya Reddy,23,Male,Kidney Disease,B-,9317385057,House No 338,Nellore,Telangana,Dr. Ramesh,185,56,133/80,199,65,1/27/2023,02-06-2023
+266,Amit Reddy,48,Male,Asthma,O-,9413055243,House No 373,Nellore,Andhra Pradesh,Dr. Ramesh,171,53,113/88,152,92,1/30/2023,02-04-2023
+267,Kiran Naidu,61,Female,Diabetes,A-,9477235265,House No 35,Visakhapatnam,Telangana,Dr. Kavitha,159,67,116/88,103,67,8/25/2025,8/28/2025
+268,Neha Patel,79,Female,Kidney Disease,O+,9112963245,House No 294,Nellore,Andhra Pradesh,Dr. Meena,140,68,112/71,92,83,2/13/2023,2/15/2023
+269,Priya Das,26,Male,Flu,B-,9761289887,House No 323,Vijayawada,Andhra Pradesh,Dr. Meena,169,84,115/85,96,116,11-11-2025,11/15/2025
+270,Kiran Kumar,39,Female,Diabetes,O-,9237427044,House No 6,Nellore,Telangana,Dr. Meena,188,95,119/85,170,71,06-10-2024,6/20/2024
+271,Rahul Das,11,Male,COVID-19,O+,9415333122,House No 364,Guntur,Telangana,Dr. Anil,175,48,117/76,107,98,11-07-2023,11/17/2023
+272,Anita Gupta,6,Female,Kidney Disease,A-,9905157259,House No 297,Visakhapatnam,Telangana,Dr. Kavitha,159,45,105/74,195,119,7/27/2025,7/28/2025
+273,Lakshmi Gupta,90,Male,Cancer,A-,9285813245,House No 337,Vijayawada,Andhra Pradesh,Dr. Kavitha,155,87,134/81,112,80,04-05-2024,04-08-2024
+274,Lakshmi Singh,52,Female,Cancer,B-,9496071113,House No 368,Guntur,Andhra Pradesh,Dr. Meena,157,100,105/82,185,74,8/19/2024,8/21/2024
+275,Vijay Kumar,57,Female,Flu,AB-,9716958753,House No 19,Visakhapatnam,Andhra Pradesh,Dr. Meena,168,72,112/86,180,93,2/17/2025,2/20/2025
+276,Amit Kumar,60,Male,Heart Disease,AB+,9217089473,House No 236,Guntur,Telangana,Dr. Meena,153,50,134/70,96,109,11-03-2025,11-06-2025
+277,Sita Singh,5,Female,Asthma,AB-,9367495514,House No 44,Nellore,Andhra Pradesh,Dr. Kavitha,144,81,137/71,80,67,5/27/2024,06-04-2024
+278,Kiran Sharma,6,Male,Hypertension,O+,9853996656,House No 382,Vijayawada,Telangana,Dr. Ramesh,164,59,138/82,94,84,2/17/2023,2/23/2023
+279,Ravi Singh,18,Male,Kidney Disease,A+,9806957709,House No 253,Hyderabad,Telangana,Dr. Anil,168,80,120/70,102,87,3/16/2023,3/19/2023
+280,Kiran Naidu,6,Female,Asthma,B-,9693240365,House No 195,Vijayawada,Andhra Pradesh,Dr. Suresh,183,61,124/75,97,120,6/24/2023,6/27/2023
+281,Amit Das,4,Male,Kidney Disease,AB-,9890872040,House No 141,Visakhapatnam,Andhra Pradesh,Dr. Meena,158,84,130/89,102,114,08-10-2025,8/20/2025
+282,Priya Gupta,25,Female,Kidney Disease,O+,9165964442,House No 230,Guntur,Andhra Pradesh,Dr. Meena,173,86,129/79,132,110,11-07-2024,11/17/2024
+283,Sita Iyer,20,Male,Flu,B+,9063058873,House No 64,Guntur,Telangana,Dr. Anil,180,95,139/72,99,73,3/21/2024,3/23/2024
+284,Rahul Singh,41,Male,Flu,A+,9123890741,House No 91,Vijayawada,Andhra Pradesh,Dr. Suresh,157,50,102/82,128,94,10/16/2025,10/24/2025
+285,Priya Iyer,42,Male,COVID-19,B+,9505069003,House No 269,Vijayawada,Andhra Pradesh,Dr. Meena,153,75,121/75,80,69,1/23/2025,1/29/2025
+286,Kiran Patel,35,Male,Heart Disease,B-,9423524501,House No 496,Vijayawada,Andhra Pradesh,Dr. Ramesh,160,97,105/81,165,94,8/14/2023,8/19/2023
+287,Anita Iyer,18,Female,Heart Disease,B-,9188754231,House No 146,Guntur,Andhra Pradesh,Dr. Ramesh,167,71,107/72,160,88,06-02-2025,06-08-2025
+288,Vijay Rao,74,Female,Asthma,B-,9566869677,House No 284,Hyderabad,Andhra Pradesh,Dr. Meena,171,81,112/72,87,117,2/14/2024,2/18/2024
+289,Vijay Sharma,37,Female,Hypertension,B+,9194877103,House No 268,Nellore,Andhra Pradesh,Dr. Suresh,182,97,124/77,90,82,05-11-2024,5/21/2024
+290,Rahul Naidu,57,Female,Cancer,AB+,9949970130,House No 225,Visakhapatnam,Telangana,Dr. Suresh,186,77,113/76,96,104,4/29/2023,4/30/2023
+291,Priya Kumar,9,Female,Heart Disease,B+,9328660793,House No 91,Guntur,Telangana,Dr. Meena,142,79,119/78,99,61,08-01-2024,08-04-2024
+292,Neha Gupta,79,Male,Hypertension,B+,9382273154,House No 400,Guntur,Andhra Pradesh,Dr. Meena,154,93,127/70,195,93,07-10-2023,07-12-2023
+293,Vijay Gupta,12,Female,Asthma,AB-,9132861673,House No 386,Guntur,Telangana,Dr. Ramesh,148,83,113/83,127,87,1/26/2023,02-03-2023
+294,Priya Patel,64,Female,Hypertension,O+,9375351779,House No 156,Guntur,Andhra Pradesh,Dr. Ramesh,161,82,121/73,131,99,03-07-2023,3/13/2023
+295,Sita Singh,86,Female,Hypertension,A-,9117696470,House No 132,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,150,68,133/70,94,89,6/30/2023,07-03-2023
+296,Lakshmi Gupta,72,Male,Flu,AB-,9581751529,House No 277,Vijayawada,Telangana,Dr. Anil,163,51,113/73,85,102,8/19/2025,8/28/2025
+297,Amit Singh,6,Male,Heart Disease,AB+,9560794330,House No 97,Guntur,Andhra Pradesh,Dr. Meena,168,52,112/79,143,98,01-05-2024,01-11-2024
+298,Amit Sharma,41,Female,Cancer,O+,9131927532,House No 125,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,155,69,123/82,162,120,01-03-2025,01-10-2025
+299,Anita Reddy,27,Male,Cancer,A-,9601421775,House No 33,Nellore,Andhra Pradesh,Dr. Kavitha,151,67,113/70,108,64,6/18/2024,6/22/2024
+300,Vijay Sharma,59,Female,Cancer,O-,9382405860,House No 58,Visakhapatnam,Telangana,Dr. Ramesh,184,57,125/70,94,73,6/21/2023,07-01-2023
+301,Priya Iyer,8,Male,Kidney Disease,A+,9121238452,House No 150,Guntur,Telangana,Dr. Anil,140,90,139/76,114,104,1/19/2023,1/24/2023
+302,Vijay Reddy,77,Male,Flu,B+,9066552019,House No 360,Nellore,Andhra Pradesh,Dr. Meena,155,96,138/81,145,91,5/31/2024,06-05-2024
+303,Ravi Kumar,1,Male,Diabetes,A+,9621679894,House No 97,Visakhapatnam,Andhra Pradesh,Dr. Anil,163,85,117/76,92,87,03-08-2023,3/18/2023
+304,Rahul Patel,47,Female,Asthma,O-,9588998922,House No 61,Nellore,Telangana,Dr. Suresh,159,98,126/88,174,118,1/20/2025,1/29/2025
+305,Sita Reddy,32,Male,Asthma,B+,9190607695,House No 483,Vijayawada,Andhra Pradesh,Dr. Ramesh,171,50,138/72,186,102,08-07-2023,08-10-2023
+306,Vijay Iyer,86,Female,COVID-19,B+,9558029993,House No 31,Hyderabad,Telangana,Dr. Suresh,165,92,124/80,165,61,10-01-2024,10-05-2024
+307,Anita Rao,45,Male,COVID-19,A+,9740661431,House No 340,Hyderabad,Andhra Pradesh,Dr. Kavitha,152,88,139/89,97,113,10/17/2023,10/24/2023
+308,Lakshmi Sharma,49,Male,Heart Disease,B+,9398097816,House No 477,Nellore,Telangana,Dr. Meena,161,70,133/76,159,81,7/17/2025,7/23/2025
+309,Vijay Rao,64,Female,COVID-19,AB+,9069583578,House No 128,Hyderabad,Andhra Pradesh,Dr. Suresh,185,71,131/79,164,115,08-05-2025,08-08-2025
+310,Anita Reddy,64,Female,Kidney Disease,B+,9520045193,House No 416,Guntur,Telangana,Dr. Suresh,169,96,108/71,103,74,7/24/2025,08-03-2025
+311,Vijay Singh,24,Male,Heart Disease,B-,9210528681,House No 217,Nellore,Andhra Pradesh,Dr. Anil,162,81,111/81,159,68,10/26/2025,11-05-2025
+312,Kiran Kumar,38,Female,Heart Disease,B+,9061557560,House No 373,Guntur,Telangana,Dr. Kavitha,160,61,128/80,147,93,5/21/2023,5/24/2023
+313,Lakshmi Gupta,6,Female,Hypertension,O+,9479349288,House No 482,Vijayawada,Andhra Pradesh,Dr. Ramesh,148,44,140/87,113,110,02-10-2023,2/14/2023
+314,Lakshmi Sharma,6,Male,Flu,B+,9163042393,House No 54,Guntur,Telangana,Dr. Kavitha,185,80,120/88,157,71,8/19/2025,8/28/2025
+315,Priya Das,20,Female,Heart Disease,AB-,9913374843,House No 386,Guntur,Telangana,Dr. Anil,160,100,123/75,174,112,3/21/2024,3/31/2024
+316,Lakshmi Patel,40,Female,Kidney Disease,B+,9910696304,House No 311,Guntur,Telangana,Dr. Meena,172,60,118/75,142,65,04-11-2025,4/19/2025
+317,Kiran Iyer,83,Female,COVID-19,A+,9286058424,House No 226,Nellore,Andhra Pradesh,Dr. Anil,162,86,127/72,187,99,09-09-2025,9/16/2025
+318,Kiran Naidu,19,Female,Heart Disease,B+,9027265235,House No 196,Nellore,Andhra Pradesh,Dr. Meena,185,94,140/78,101,94,07-09-2023,7/18/2023
+319,Vijay Naidu,3,Female,COVID-19,A-,9159776829,House No 105,Guntur,Andhra Pradesh,Dr. Ramesh,157,55,125/82,97,86,3/17/2023,3/18/2023
+320,Ravi Sharma,22,Female,Heart Disease,A+,9198474154,House No 209,Visakhapatnam,Andhra Pradesh,Dr. Meena,153,64,102/71,96,93,08-09-2025,08-12-2025
+321,Sita Gupta,4,Female,COVID-19,O+,9444960491,House No 413,Nellore,Andhra Pradesh,Dr. Meena,149,92,102/73,94,81,1/19/2023,1/27/2023
+322,Priya Kumar,14,Male,Heart Disease,B+,9748355313,House No 102,Nellore,Telangana,Dr. Anil,140,78,133/90,197,89,03-02-2024,03-04-2024
+323,Priya Das,88,Male,Flu,O+,9673324487,House No 34,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,180,82,133/76,125,108,04-02-2023,04-09-2023
+324,Neha Das,11,Male,Heart Disease,O-,9045473523,House No 346,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,144,79,125/75,195,94,02-11-2025,2/21/2025
+325,Vijay Reddy,75,Female,Hypertension,O+,9477791315,House No 405,Visakhapatnam,Andhra Pradesh,Dr. Anil,155,62,121/85,118,117,09-10-2023,9/17/2023
+326,Rahul Kumar,18,Male,Hypertension,O+,9701771709,House No 11,Hyderabad,Andhra Pradesh,Dr. Meena,152,70,107/79,195,118,8/30/2024,09-08-2024
+327,Sita Gupta,68,Female,Kidney Disease,O-,9441019582,House No 236,Vijayawada,Andhra Pradesh,Dr. Suresh,169,99,106/74,102,92,6/28/2025,07-01-2025
+328,Amit Iyer,42,Male,Diabetes,B-,9379464888,House No 336,Guntur,Andhra Pradesh,Dr. Anil,141,49,130/84,136,116,11-12-2023,11/17/2023
+329,Kiran Rao,82,Male,Asthma,AB-,9076904097,House No 332,Nellore,Telangana,Dr. Meena,156,63,136/84,195,60,10/31/2023,11-06-2023
+330,Neha Iyer,36,Male,Cancer,AB+,9719765248,House No 81,Nellore,Andhra Pradesh,Dr. Anil,162,58,100/78,82,71,5/21/2024,5/31/2024
+331,Vijay Kumar,46,Male,Flu,B-,9469467285,House No 100,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,145,57,101/70,82,99,01-12-2023,1/14/2023
+332,Lakshmi Patel,3,Male,Heart Disease,O+,9082266829,House No 103,Guntur,Andhra Pradesh,Dr. Suresh,144,92,129/85,114,96,4/22/2023,4/23/2023
+333,Kiran Das,87,Female,Hypertension,AB+,9201677963,House No 363,Guntur,Andhra Pradesh,Dr. Kavitha,163,70,103/75,165,64,4/16/2023,4/19/2023
+334,Amit Singh,89,Male,Heart Disease,A+,9184456232,House No 210,Visakhapatnam,Telangana,Dr. Suresh,177,66,121/77,157,85,1/14/2025,1/16/2025
+335,Ravi Sharma,82,Male,Diabetes,A+,9277130974,House No 156,Guntur,Andhra Pradesh,Dr. Kavitha,186,96,108/82,197,91,5/18/2025,5/25/2025
+336,Neha Iyer,50,Male,Flu,AB+,9505028240,House No 81,Vijayawada,Andhra Pradesh,Dr. Suresh,172,92,114/74,111,102,1/27/2025,02-01-2025
+337,Rahul Naidu,82,Female,Cancer,A-,9717595479,House No 385,Nellore,Telangana,Dr. Anil,187,92,104/89,173,75,07-12-2023,7/15/2023
+338,Amit Iyer,6,Male,Flu,AB-,9139681318,House No 184,Guntur,Andhra Pradesh,Dr. Kavitha,158,46,130/86,172,115,12/22/2024,12/25/2024
+339,Vijay Sharma,66,Female,Diabetes,B+,9814507368,House No 236,Nellore,Telangana,Dr. Anil,178,76,121/81,158,94,01-01-2025,01-08-2025
+340,Priya Gupta,41,Male,Diabetes,AB+,9633720861,House No 157,Guntur,Andhra Pradesh,Dr. Suresh,177,47,123/77,174,111,8/20/2024,8/24/2024
+341,Sita Gupta,85,Female,Diabetes,AB-,9145189411,House No 312,Guntur,Andhra Pradesh,Dr. Anil,174,73,131/86,193,103,10-10-2024,10-12-2024
+342,Rahul Iyer,37,Male,Diabetes,AB-,9013101146,House No 404,Nellore,Andhra Pradesh,Dr. Kavitha,177,45,129/84,168,98,12-12-2024,12/21/2024
+343,Neha Sharma,77,Female,Kidney Disease,O+,9105788646,House No 84,Guntur,Telangana,Dr. Meena,181,85,111/88,181,76,8/21/2024,8/23/2024
+344,Rahul Sharma,63,Female,COVID-19,AB-,9704073590,House No 68,Nellore,Andhra Pradesh,Dr. Anil,162,92,105/89,81,110,04-04-2025,04-11-2025
+345,Kiran Rao,34,Female,Diabetes,AB+,9135842277,House No 21,Guntur,Andhra Pradesh,Dr. Suresh,155,54,104/76,164,114,02-01-2024,02-07-2024
+346,Lakshmi Singh,64,Female,Flu,AB+,9449459626,House No 337,Guntur,Telangana,Dr. Meena,185,99,108/79,119,105,11/13/2024,11/16/2024
+347,Vijay Reddy,56,Male,Flu,AB-,9011608386,House No 397,Visakhapatnam,Telangana,Dr. Suresh,145,81,109/81,186,106,8/17/2023,8/20/2023
+348,Lakshmi Patel,35,Female,Diabetes,A+,9251700418,House No 121,Vijayawada,Andhra Pradesh,Dr. Anil,184,45,125/88,84,102,8/20/2024,8/28/2024
+349,Neha Gupta,66,Female,Flu,A+,9752281049,House No 235,Guntur,Andhra Pradesh,Dr. Meena,153,76,133/70,199,110,6/28/2025,07-04-2025
+350,Sita Kumar,55,Female,Flu,O+,9157432280,House No 67,Vijayawada,Andhra Pradesh,Dr. Meena,142,44,106/85,139,70,11-05-2025,11-12-2025
+351,Amit Sharma,83,Male,Heart Disease,O-,9416226129,House No 67,Hyderabad,Telangana,Dr. Ramesh,174,94,112/84,170,118,4/26/2023,05-02-2023
+352,Neha Das,30,Male,Cancer,A+,9621767258,House No 125,Nellore,Andhra Pradesh,Dr. Meena,148,51,124/74,102,100,07-11-2024,7/21/2024
+353,Kiran Sharma,58,Male,Cancer,O+,9402814947,House No 411,Guntur,Telangana,Dr. Meena,181,80,125/83,84,60,10/14/2024,10/15/2024
+354,Vijay Das,60,Female,Kidney Disease,AB-,9322757651,House No 186,Visakhapatnam,Telangana,Dr. Anil,182,45,111/81,117,74,8/26/2025,09-02-2025
+355,Priya Gupta,28,Male,Diabetes,AB-,9594826416,House No 202,Vijayawada,Telangana,Dr. Anil,153,87,102/70,95,89,4/14/2023,4/18/2023
+356,Rahul Kumar,9,Male,Cancer,AB+,9858889280,House No 328,Guntur,Telangana,Dr. Kavitha,180,81,117/85,199,108,10/21/2024,10/23/2024
+357,Kiran Gupta,64,Female,Kidney Disease,AB+,9976426121,House No 89,Vijayawada,Andhra Pradesh,Dr. Suresh,184,59,135/78,146,108,7/15/2023,7/24/2023
+358,Neha Rao,63,Female,Cancer,O+,9204844894,House No 323,Visakhapatnam,Telangana,Dr. Anil,166,41,107/84,147,79,10-10-2025,10/14/2025
+359,Ravi Kumar,87,Male,Asthma,AB-,9774091142,House No 311,Visakhapatnam,Andhra Pradesh,Dr. Suresh,170,99,122/84,149,71,4/13/2024,4/21/2024
+360,Kiran Singh,81,Female,Cancer,O+,9256015618,House No 200,Visakhapatnam,Andhra Pradesh,Dr. Anil,166,84,105/81,186,95,8/13/2025,8/20/2025
+361,Neha Sharma,34,Male,Kidney Disease,AB-,9599203930,House No 416,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,167,100,116/83,103,68,08-06-2025,8/16/2025
+362,Rahul Singh,22,Female,Cancer,B-,9674559234,House No 489,Hyderabad,Andhra Pradesh,Dr. Meena,177,91,107/70,183,101,09-02-2023,09-06-2023
+363,Kiran Gupta,2,Female,Heart Disease,O+,9951647341,House No 188,Hyderabad,Telangana,Dr. Kavitha,144,92,100/88,188,115,5/16/2023,5/17/2023
+364,Anita Kumar,52,Male,Flu,AB-,9968282369,House No 276,Guntur,Andhra Pradesh,Dr. Meena,144,44,118/72,141,66,11-10-2023,11-12-2023
+365,Rahul Das,25,Female,Asthma,A-,9230073126,House No 252,Visakhapatnam,Andhra Pradesh,Dr. Suresh,152,82,108/79,81,108,1/17/2025,1/19/2025
+366,Ravi Das,35,Male,Kidney Disease,AB-,9896788359,House No 187,Nellore,Telangana,Dr. Kavitha,190,98,128/79,111,116,12-12-2025,12/16/2025
+367,Sita Patel,14,Female,Heart Disease,A+,9663599830,House No 229,Vijayawada,Telangana,Dr. Suresh,172,80,101/75,97,114,12-11-2023,12/17/2023
+368,Vijay Kumar,61,Female,Asthma,O+,9329608474,House No 360,Guntur,Andhra Pradesh,Dr. Anil,143,53,123/72,134,105,6/13/2025,6/17/2025
+369,Anita Kumar,60,Female,Diabetes,A+,9576898329,House No 303,Vijayawada,Andhra Pradesh,Dr. Suresh,152,52,109/75,183,71,11-08-2024,11-09-2024
+370,Anita Naidu,29,Male,Hypertension,B+,9015654567,House No 63,Vijayawada,Andhra Pradesh,Dr. Meena,144,40,118/77,118,92,08-04-2025,08-09-2025
+371,Neha Patel,76,Male,Asthma,AB-,9013958024,House No 347,Nellore,Telangana,Dr. Kavitha,171,95,108/70,134,120,4/21/2024,4/22/2024
+372,Neha Rao,48,Female,Hypertension,B+,9261843188,House No 35,Hyderabad,Andhra Pradesh,Dr. Anil,183,45,128/85,82,104,04-05-2024,4/14/2024
+373,Sita Kumar,44,Female,COVID-19,AB+,9577709578,House No 127,Hyderabad,Telangana,Dr. Ramesh,159,44,126/81,155,111,5/30/2024,06-05-2024
+374,Priya Iyer,12,Female,COVID-19,AB-,9822048021,House No 66,Hyderabad,Andhra Pradesh,Dr. Meena,169,64,139/86,189,89,9/18/2023,9/27/2023
+375,Rahul Naidu,18,Female,Diabetes,A+,9799061431,House No 199,Hyderabad,Andhra Pradesh,Dr. Suresh,160,48,128/76,178,119,02-03-2025,02-07-2025
+376,Sita Singh,80,Female,Kidney Disease,B-,9927888495,House No 34,Guntur,Andhra Pradesh,Dr. Anil,186,63,129/79,98,65,6/24/2024,6/30/2024
+377,Kiran Sharma,29,Female,Flu,B+,9181912034,House No 433,Guntur,Andhra Pradesh,Dr. Meena,158,66,138/73,95,90,12/18/2023,12/24/2023
+378,Vijay Iyer,31,Female,Heart Disease,AB-,9922493649,House No 6,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,175,44,135/87,93,111,01-01-2025,01-07-2025
+379,Rahul Rao,12,Male,Heart Disease,AB-,9786871373,House No 217,Hyderabad,Telangana,Dr. Anil,188,92,111/75,91,70,8/22/2023,8/24/2023
+380,Amit Gupta,1,Female,Hypertension,A+,9005191613,House No 39,Vijayawada,Andhra Pradesh,Dr. Meena,147,62,117/81,166,81,8/26/2024,8/28/2024
+381,Rahul Patel,22,Male,Kidney Disease,AB+,9645571628,House No 130,Guntur,Andhra Pradesh,Dr. Anil,152,97,130/74,100,78,01-11-2025,1/19/2025
+382,Kiran Gupta,90,Female,Diabetes,B-,9583796704,House No 76,Nellore,Andhra Pradesh,Dr. Anil,190,43,101/85,168,66,05-08-2025,05-11-2025
+383,Anita Kumar,28,Female,Heart Disease,B-,9508552935,House No 80,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,146,58,112/71,97,107,06-04-2024,06-08-2024
+384,Rahul Iyer,62,Female,Hypertension,O+,9175178439,House No 325,Nellore,Andhra Pradesh,Dr. Anil,181,50,137/70,110,70,01-06-2023,01-08-2023
+385,Anita Singh,27,Male,Asthma,O+,9396779249,House No 37,Guntur,Telangana,Dr. Anil,172,71,124/77,107,109,11/16/2024,11/25/2024
+386,Sita Iyer,24,Female,Diabetes,O-,9943437402,House No 96,Vijayawada,Telangana,Dr. Kavitha,172,94,106/76,181,91,08-12-2025,8/14/2025
+387,Priya Sharma,73,Male,COVID-19,O-,9324248669,House No 176,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,186,83,106/89,182,114,10-10-2025,10/19/2025
+388,Neha Das,38,Female,Cancer,B-,9633122680,House No 248,Visakhapatnam,Andhra Pradesh,Dr. Suresh,179,58,132/70,171,93,10-11-2025,10/17/2025
+389,Vijay Das,56,Female,Heart Disease,O-,9802312091,House No 488,Visakhapatnam,Andhra Pradesh,Dr. Anil,146,71,140/87,99,62,7/19/2025,7/22/2025
+390,Lakshmi Reddy,79,Female,Asthma,B-,9665858370,House No 169,Guntur,Andhra Pradesh,Dr. Ramesh,145,58,130/87,105,77,1/17/2025,1/25/2025
+391,Kiran Naidu,19,Male,Asthma,O-,9846144061,House No 486,Guntur,Andhra Pradesh,Dr. Suresh,188,87,116/82,100,93,12/25/2025,01-03-2026
+392,Lakshmi Singh,35,Male,Diabetes,AB-,9378647544,House No 81,Hyderabad,Andhra Pradesh,Dr. Suresh,184,56,106/75,152,76,1/16/2023,1/22/2023
+393,Lakshmi Kumar,4,Male,COVID-19,AB+,9975004108,House No 180,Vijayawada,Telangana,Dr. Meena,167,84,136/76,184,120,7/13/2024,7/16/2024
+394,Lakshmi Reddy,61,Male,Kidney Disease,AB+,9734207708,House No 451,Guntur,Telangana,Dr. Kavitha,177,52,117/79,158,72,12/16/2024,12/25/2024
+395,Kiran Singh,6,Female,Diabetes,O+,9354044991,House No 229,Hyderabad,Andhra Pradesh,Dr. Kavitha,145,86,139/90,156,60,10-04-2025,10-07-2025
+396,Lakshmi Gupta,64,Female,Hypertension,B+,9338275859,House No 240,Visakhapatnam,Telangana,Dr. Ramesh,174,49,116/82,135,80,12-05-2024,12/15/2024
+397,Rahul Iyer,44,Male,Heart Disease,O+,9146382676,House No 379,Visakhapatnam,Andhra Pradesh,Dr. Suresh,150,89,129/86,170,76,5/23/2025,06-02-2025
+398,Kiran Das,3,Male,Heart Disease,A+,9205228001,House No 366,Visakhapatnam,Andhra Pradesh,Dr. Meena,169,63,131/74,153,63,4/20/2024,4/29/2024
+399,Vijay Naidu,58,Male,Hypertension,AB+,9914940841,House No 402,Hyderabad,Andhra Pradesh,Dr. Kavitha,175,59,103/86,84,76,09-05-2025,9/14/2025
+400,Vijay Gupta,25,Male,Heart Disease,O-,9113460236,House No 91,Guntur,Andhra Pradesh,Dr. Ramesh,177,99,123/79,110,117,2/14/2025,2/18/2025
+401,Kiran Sharma,6,Female,Hypertension,AB-,9484140970,House No 302,Hyderabad,Andhra Pradesh,Dr. Kavitha,158,94,132/89,156,61,10/19/2025,10/26/2025
+402,Ravi Gupta,35,Female,Flu,A-,9309631255,House No 67,Nellore,Telangana,Dr. Meena,181,62,139/79,184,83,12/21/2024,12/26/2024
+403,Anita Das,30,Female,Heart Disease,B+,9411674454,House No 73,Guntur,Telangana,Dr. Kavitha,180,76,113/89,89,60,4/17/2025,4/25/2025
+404,Neha Singh,22,Male,Flu,B+,9027846026,House No 145,Vijayawada,Telangana,Dr. Kavitha,168,79,124/89,116,111,08-09-2023,8/15/2023
+405,Lakshmi Rao,4,Female,Cancer,A-,9156579503,House No 331,Hyderabad,Andhra Pradesh,Dr. Suresh,144,53,127/78,85,105,07-01-2025,07-04-2025
+406,Lakshmi Sharma,24,Female,Asthma,B+,9364097696,House No 85,Nellore,Telangana,Dr. Anil,160,50,107/89,185,104,1/16/2023,1/25/2023
+407,Anita Kumar,78,Male,Hypertension,O+,9555343628,House No 327,Guntur,Andhra Pradesh,Dr. Ramesh,167,53,101/79,128,75,1/30/2023,02-08-2023
+408,Lakshmi Sharma,73,Female,Flu,B+,9203472100,House No 223,Visakhapatnam,Telangana,Dr. Anil,169,43,116/87,125,61,10/26/2023,10/29/2023
+409,Rahul Singh,75,Male,Kidney Disease,B-,9983424073,House No 135,Vijayawada,Telangana,Dr. Kavitha,163,72,123/89,163,112,07-08-2024,7/16/2024
+410,Kiran Iyer,20,Male,Heart Disease,B+,9973450640,House No 61,Vijayawada,Telangana,Dr. Ramesh,168,60,136/88,155,107,12/16/2024,12/20/2024
+411,Vijay Iyer,75,Male,Diabetes,O+,9808290244,House No 144,Visakhapatnam,Telangana,Dr. Anil,184,46,121/88,131,104,12/28/2025,01-06-2026
+412,Anita Patel,81,Male,Heart Disease,AB-,9924262771,House No 127,Vijayawada,Andhra Pradesh,Dr. Meena,163,78,136/75,155,92,5/16/2024,5/23/2024
+413,Ravi Iyer,11,Male,Asthma,AB-,9197536508,House No 156,Hyderabad,Telangana,Dr. Suresh,148,89,102/90,92,69,09-02-2024,09-12-2024
+414,Ravi Das,87,Male,Kidney Disease,A-,9798887673,House No 110,Hyderabad,Telangana,Dr. Meena,166,84,126/75,121,74,8/31/2024,09-05-2024
+415,Ravi Patel,46,Female,Heart Disease,O+,9638841633,House No 191,Visakhapatnam,Andhra Pradesh,Dr. Anil,183,87,124/84,155,68,04-06-2023,04-12-2023
+416,Ravi Das,69,Male,Cancer,B-,9901781155,House No 277,Nellore,Andhra Pradesh,Dr. Meena,171,52,112/80,184,117,10/25/2025,10/31/2025
+417,Kiran Rao,83,Female,Cancer,B+,9140143341,House No 436,Hyderabad,Andhra Pradesh,Dr. Ramesh,177,86,132/74,174,118,11-12-2023,11/13/2023
+418,Kiran Sharma,18,Male,Kidney Disease,AB-,9041304115,House No 315,Vijayawada,Telangana,Dr. Kavitha,177,85,106/85,86,92,4/17/2023,4/23/2023
+419,Priya Patel,19,Female,Diabetes,AB+,9164934581,House No 449,Visakhapatnam,Telangana,Dr. Ramesh,186,83,115/70,164,109,09-06-2025,09-07-2025
+420,Ravi Rao,74,Male,Flu,B-,9371266808,House No 313,Hyderabad,Telangana,Dr. Meena,149,69,116/89,80,93,12/30/2025,01-01-2026
+421,Kiran Iyer,54,Female,Heart Disease,O-,9197568430,House No 288,Hyderabad,Andhra Pradesh,Dr. Kavitha,144,90,139/72,187,81,12/23/2025,12/24/2025
+422,Rahul Gupta,69,Female,Hypertension,AB-,9800705127,House No 66,Hyderabad,Telangana,Dr. Anil,174,97,124/82,198,90,1/17/2023,1/23/2023
+423,Vijay Gupta,61,Male,Hypertension,O-,9147802566,House No 34,Nellore,Telangana,Dr. Suresh,158,97,101/84,133,116,9/21/2024,9/28/2024
+424,Vijay Naidu,88,Male,Hypertension,A-,9356284367,House No 12,Guntur,Andhra Pradesh,Dr. Ramesh,163,82,111/78,171,99,6/25/2024,6/27/2024
+425,Anita Das,10,Female,Asthma,O-,9765879573,House No 87,Nellore,Telangana,Dr. Ramesh,181,83,106/71,95,105,02-10-2025,02-12-2025
+426,Vijay Reddy,10,Female,COVID-19,O-,9174928655,House No 446,Hyderabad,Andhra Pradesh,Dr. Suresh,151,76,120/84,144,97,07-07-2023,07-11-2023
+427,Amit Sharma,14,Female,Heart Disease,A-,9728120004,House No 67,Nellore,Telangana,Dr. Ramesh,151,60,110/85,129,72,05-08-2024,5/16/2024
+428,Priya Gupta,5,Female,Cancer,B+,9756554885,House No 310,Nellore,Telangana,Dr. Anil,172,79,104/76,135,105,12-05-2025,12-06-2025
+429,Rahul Das,10,Male,Flu,O-,9288479042,House No 85,Nellore,Telangana,Dr. Kavitha,142,92,113/84,126,78,12/15/2025,12/16/2025
+430,Kiran Reddy,58,Female,COVID-19,A-,9221077552,House No 415,Vijayawada,Andhra Pradesh,Dr. Anil,169,56,124/84,115,95,12-12-2025,12/13/2025
+431,Rahul Kumar,83,Female,Kidney Disease,O+,9483061409,House No 36,Guntur,Andhra Pradesh,Dr. Meena,162,97,117/74,138,73,1/13/2023,1/21/2023
+432,Sita Das,88,Female,Diabetes,AB-,9723785827,House No 432,Visakhapatnam,Telangana,Dr. Kavitha,178,99,101/73,155,89,04-11-2025,4/20/2025
+433,Sita Iyer,27,Female,Hypertension,AB+,9155673597,House No 283,Hyderabad,Andhra Pradesh,Dr. Anil,157,40,133/81,111,93,12/19/2025,12/22/2025
+434,Ravi Iyer,77,Female,Asthma,B-,9019357574,House No 25,Visakhapatnam,Telangana,Dr. Suresh,157,84,116/79,167,71,3/17/2024,3/18/2024
+435,Kiran Gupta,90,Female,Hypertension,AB-,9823964868,House No 112,Hyderabad,Telangana,Dr. Ramesh,158,71,109/80,92,64,02-05-2024,02-07-2024
+436,Ravi Sharma,47,Female,Cancer,A-,9197448917,House No 209,Vijayawada,Telangana,Dr. Ramesh,165,79,130/73,114,89,10/25/2024,10/30/2024
+437,Anita Sharma,49,Female,Diabetes,AB-,9194974728,House No 221,Nellore,Telangana,Dr. Ramesh,147,91,135/81,183,101,06-04-2023,06-05-2023
+438,Ravi Naidu,80,Male,COVID-19,AB+,9920855972,House No 478,Hyderabad,Andhra Pradesh,Dr. Kavitha,150,97,117/75,177,74,8/19/2024,8/23/2024
+439,Anita Patel,29,Male,Flu,O-,9205204014,House No 246,Nellore,Andhra Pradesh,Dr. Meena,171,46,128/88,192,93,02-12-2024,2/17/2024
+440,Kiran Rao,12,Male,COVID-19,AB-,9380935298,House No 304,Guntur,Andhra Pradesh,Dr. Anil,153,43,135/84,104,101,10-07-2024,10/16/2024
+441,Amit Rao,52,Female,Heart Disease,O-,9979943534,House No 204,Visakhapatnam,Andhra Pradesh,Dr. Suresh,175,65,126/84,148,86,4/26/2025,4/29/2025
+442,Neha Naidu,29,Male,Asthma,B+,9441676302,House No 202,Visakhapatnam,Telangana,Dr. Meena,190,71,111/73,80,62,6/18/2025,6/26/2025
+443,Vijay Rao,73,Female,Flu,A+,9579052643,House No 290,Nellore,Telangana,Dr. Suresh,178,80,112/86,117,81,1/27/2023,02-05-2023
+444,Ravi Reddy,28,Female,Hypertension,O+,9257743164,House No 397,Vijayawada,Telangana,Dr. Anil,184,54,122/77,188,77,5/22/2023,5/25/2023
+445,Neha Reddy,85,Male,Cancer,B-,9915062665,House No 188,Vijayawada,Andhra Pradesh,Dr. Suresh,183,86,116/90,139,71,04-11-2025,4/15/2025
+446,Kiran Kumar,31,Female,Hypertension,A-,9674192461,House No 52,Guntur,Telangana,Dr. Suresh,180,92,125/89,152,67,1/20/2023,1/30/2023
+447,Anita Patel,81,Male,Cancer,AB-,9819678118,House No 64,Vijayawada,Telangana,Dr. Suresh,141,71,102/87,163,70,12/20/2024,12/28/2024
+448,Priya Sharma,4,Male,Cancer,A+,9944268968,House No 118,Guntur,Telangana,Dr. Ramesh,175,40,115/80,95,72,11/18/2024,11/28/2024
+449,Kiran Singh,90,Male,Cancer,O-,9358081102,House No 95,Nellore,Telangana,Dr. Meena,176,71,135/73,114,79,11/30/2025,12-07-2025
+450,Lakshmi Singh,69,Female,Flu,A-,9221885766,House No 128,Visakhapatnam,Andhra Pradesh,Dr. Anil,162,87,123/85,125,66,04-06-2024,04-07-2024
+451,Ravi Singh,86,Female,Heart Disease,AB-,9001564369,House No 83,Visakhapatnam,Telangana,Dr. Anil,185,87,118/73,110,93,11-06-2025,11-09-2025
+452,Lakshmi Rao,52,Male,Cancer,A-,9445253707,House No 391,Vijayawada,Telangana,Dr. Kavitha,186,87,137/86,132,75,01-03-2023,1/13/2023
+453,Ravi Sharma,90,Male,Heart Disease,O-,9098063993,House No 279,Guntur,Telangana,Dr. Suresh,146,95,122/82,198,90,06-12-2024,6/17/2024
+454,Ravi Rao,88,Male,Asthma,AB+,9361051517,House No 211,Hyderabad,Telangana,Dr. Anil,173,88,124/81,156,74,3/29/2023,04-06-2023
+455,Sita Reddy,30,Female,Heart Disease,AB+,9642283094,House No 298,Visakhapatnam,Andhra Pradesh,Dr. Anil,151,99,117/82,159,76,4/14/2023,4/24/2023
+456,Priya Rao,55,Male,Heart Disease,A-,9745448519,House No 372,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,170,71,104/86,133,73,9/13/2025,9/17/2025
+457,Rahul Singh,29,Female,Hypertension,A+,9863431360,House No 209,Hyderabad,Telangana,Dr. Kavitha,185,70,103/82,115,64,11/15/2024,11/17/2024
+458,Priya Iyer,7,Female,Hypertension,A+,9706402751,House No 376,Guntur,Andhra Pradesh,Dr. Ramesh,152,87,139/75,116,95,3/17/2024,3/18/2024
+459,Lakshmi Singh,78,Male,Heart Disease,A-,9992910893,House No 230,Hyderabad,Andhra Pradesh,Dr. Ramesh,151,58,129/73,185,100,9/23/2023,9/27/2023
+460,Ravi Singh,54,Male,COVID-19,B-,9683252615,House No 163,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,156,63,116/90,195,120,1/25/2025,1/27/2025
+461,Neha Das,84,Male,Kidney Disease,O-,9778953883,House No 458,Guntur,Andhra Pradesh,Dr. Anil,169,66,139/81,160,90,02-11-2023,2/21/2023
+462,Lakshmi Iyer,85,Female,Diabetes,O+,9129334553,House No 194,Visakhapatnam,Telangana,Dr. Kavitha,164,60,106/83,175,75,03-09-2023,3/14/2023
+463,Kiran Singh,13,Male,Flu,AB-,9771160755,House No 362,Guntur,Telangana,Dr. Ramesh,182,64,133/73,170,82,12-09-2025,12/18/2025
+464,Priya Das,13,Male,Diabetes,O+,9191738590,House No 364,Vijayawada,Telangana,Dr. Ramesh,151,78,109/90,130,76,01-02-2023,01-04-2023
+465,Lakshmi Patel,41,Male,Heart Disease,B+,9385648910,House No 134,Guntur,Telangana,Dr. Kavitha,149,67,125/70,150,72,8/31/2025,09-09-2025
+466,Amit Das,25,Female,Flu,AB+,9989042376,House No 358,Guntur,Telangana,Dr. Suresh,151,94,117/84,98,91,6/28/2025,07-06-2025
+467,Rahul Sharma,24,Male,COVID-19,O+,9680668674,House No 455,Visakhapatnam,Telangana,Dr. Ramesh,163,94,100/84,95,81,1/17/2024,1/25/2024
+468,Rahul Sharma,85,Female,Asthma,B+,9660482754,House No 196,Guntur,Andhra Pradesh,Dr. Kavitha,158,96,108/73,193,102,09-09-2025,09-10-2025
+469,Priya Gupta,84,Female,Heart Disease,B-,9343914585,House No 375,Hyderabad,Andhra Pradesh,Dr. Suresh,144,71,133/79,168,76,2/25/2024,03-05-2024
+470,Sita Iyer,30,Female,Flu,B-,9594276158,House No 251,Nellore,Telangana,Dr. Suresh,147,89,137/75,174,88,9/27/2025,10-03-2025
+471,Anita Reddy,55,Female,Hypertension,A-,9076697267,House No 381,Vijayawada,Telangana,Dr. Kavitha,153,40,137/84,159,68,4/14/2025,4/17/2025
+472,Amit Sharma,42,Male,Hypertension,A+,9264116512,House No 183,Nellore,Telangana,Dr. Ramesh,157,91,110/82,113,117,02-09-2023,2/18/2023
+473,Vijay Reddy,70,Female,Cancer,B-,9648314218,House No 449,Guntur,Andhra Pradesh,Dr. Suresh,167,80,131/82,160,83,02-10-2025,2/17/2025
+474,Vijay Reddy,67,Female,Flu,O+,9659163757,House No 286,Visakhapatnam,Andhra Pradesh,Dr. Meena,148,97,139/82,106,114,11/20/2024,11/22/2024
+475,Anita Naidu,10,Female,COVID-19,A+,9401639688,House No 421,Vijayawada,Andhra Pradesh,Dr. Ramesh,188,52,137/75,91,120,08-06-2023,08-11-2023
+476,Amit Gupta,84,Male,Diabetes,A+,9421827112,House No 439,Hyderabad,Telangana,Dr. Meena,171,75,123/72,149,68,11-03-2025,11/13/2025
+477,Ravi Iyer,38,Female,Diabetes,B-,9880644595,House No 84,Nellore,Telangana,Dr. Ramesh,144,41,138/82,116,86,2/15/2025,2/19/2025
+478,Priya Kumar,27,Male,Asthma,O+,9555397372,House No 341,Guntur,Andhra Pradesh,Dr. Anil,175,58,123/74,104,74,02-03-2025,02-04-2025
+479,Rahul Patel,21,Male,Asthma,B-,9801565318,House No 451,Guntur,Andhra Pradesh,Dr. Kavitha,183,97,122/71,108,78,09-04-2025,09-10-2025
+480,Anita Iyer,68,Female,Diabetes,B+,9295310323,House No 454,Guntur,Andhra Pradesh,Dr. Meena,161,63,113/72,132,93,08-07-2023,8/14/2023
+481,Kiran Singh,38,Female,Kidney Disease,A+,9682558143,House No 160,Hyderabad,Telangana,Dr. Kavitha,182,66,109/83,180,92,6/28/2025,07-06-2025
+482,Anita Patel,4,Male,Diabetes,AB+,9776890796,House No 447,Guntur,Andhra Pradesh,Dr. Anil,182,61,129/72,163,90,07-02-2023,07-06-2023
+483,Neha Iyer,25,Male,Hypertension,B-,9780770893,House No 201,Visakhapatnam,Telangana,Dr. Meena,165,42,125/84,134,118,1/16/2024,1/19/2024
+484,Rahul Singh,30,Female,Diabetes,A-,9621783269,House No 301,Visakhapatnam,Telangana,Dr. Kavitha,156,98,110/82,94,111,4/18/2023,4/23/2023
+485,Lakshmi Das,61,Female,Kidney Disease,AB+,9944910584,House No 389,Hyderabad,Andhra Pradesh,Dr. Ramesh,162,78,103/90,87,115,04-10-2025,4/15/2025
+486,Vijay Gupta,40,Male,COVID-19,B-,9078633425,House No 296,Vijayawada,Telangana,Dr. Kavitha,157,89,130/70,81,111,12-08-2023,12/16/2023
+487,Kiran Kumar,9,Male,Flu,O+,9267197794,House No 209,Visakhapatnam,Telangana,Dr. Kavitha,165,73,100/70,128,89,2/22/2025,03-04-2025
+488,Sita Kumar,69,Male,COVID-19,AB-,9410942469,House No 455,Guntur,Andhra Pradesh,Dr. Kavitha,159,85,102/70,96,70,10/15/2023,10/19/2023
+489,Amit Reddy,67,Male,Diabetes,A+,9331607153,House No 13,Hyderabad,Telangana,Dr. Anil,166,93,122/79,185,109,6/18/2023,6/22/2023
+490,Neha Sharma,62,Female,Flu,AB-,9123945119,House No 317,Visakhapatnam,Telangana,Dr. Ramesh,153,83,121/70,161,61,01-12-2024,1/21/2024
+491,Sita Patel,78,Female,Kidney Disease,O+,9220207649,House No 253,Visakhapatnam,Telangana,Dr. Kavitha,171,82,137/88,200,84,7/18/2025,7/24/2025
+492,Anita Reddy,80,Female,Hypertension,AB+,9493499267,House No 74,Visakhapatnam,Telangana,Dr. Meena,150,80,129/73,145,82,08-06-2025,08-07-2025
+493,Amit Das,49,Female,Asthma,B+,9978423537,House No 380,Nellore,Andhra Pradesh,Dr. Ramesh,150,43,120/81,126,74,4/19/2025,4/20/2025
+494,Amit Patel,79,Female,Heart Disease,AB+,9143231330,House No 164,Visakhapatnam,Telangana,Dr. Meena,190,75,124/87,162,62,04-01-2025,04-06-2025
+495,Ravi Patel,41,Female,Asthma,O+,9473029228,House No 188,Guntur,Andhra Pradesh,Dr. Anil,150,58,138/76,134,76,2/24/2024,03-01-2024
+496,Lakshmi Iyer,32,Female,Asthma,B-,9470993647,House No 121,Visakhapatnam,Telangana,Dr. Anil,155,79,103/81,193,84,8/24/2023,8/31/2023
+497,Priya Singh,46,Male,Hypertension,AB+,9857139075,House No 173,Guntur,Andhra Pradesh,Dr. Ramesh,145,59,127/82,178,87,05-02-2024,05-09-2024
+498,Priya Kumar,14,Male,Heart Disease,B-,9067957498,House No 285,Visakhapatnam,Telangana,Dr. Meena,154,50,102/90,188,104,05-05-2024,05-12-2024
+499,Priya Gupta,64,Male,Asthma,AB-,9794434835,House No 457,Nellore,Telangana,Dr. Ramesh,159,45,137/87,95,99,7/28/2024,7/30/2024
+500,Anita Iyer,6,Male,Kidney Disease,O+,9747209669,House No 54,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,164,45,101/90,180,109,9/27/2025,10-01-2025
+501,Lakshmi Sharma,11,Male,Diabetes,A+,9002327182,House No 190,Vijayawada,Telangana,Dr. Anil,168,79,124/77,158,67,09-06-2023,09-11-2023
+502,Rahul Rao,75,Male,Kidney Disease,B-,9107434081,House No 307,Guntur,Telangana,Dr. Ramesh,156,77,110/90,200,72,5/20/2023,5/23/2023
+503,Rahul Iyer,19,Male,COVID-19,A-,9584487150,House No 29,Nellore,Andhra Pradesh,Dr. Anil,183,54,104/90,137,104,04-11-2025,04-12-2025
+504,Vijay Rao,20,Male,Hypertension,AB-,9031839886,House No 332,Nellore,Telangana,Dr. Anil,187,46,120/78,118,74,10/14/2025,10/21/2025
+505,Vijay Sharma,9,Male,Kidney Disease,A-,9368446550,House No 329,Nellore,Telangana,Dr. Anil,156,86,129/75,171,85,6/23/2025,6/29/2025
+506,Ravi Rao,5,Male,Kidney Disease,B+,9569734522,House No 493,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,159,41,133/73,188,64,03-03-2025,03-11-2025
+507,Ravi Singh,54,Male,Cancer,O-,9444048245,House No 63,Guntur,Andhra Pradesh,Dr. Kavitha,156,85,135/86,174,73,12/19/2024,12/24/2024
+508,Sita Naidu,34,Female,Diabetes,A+,9009228676,House No 40,Nellore,Telangana,Dr. Ramesh,173,60,115/78,117,90,8/16/2025,8/21/2025
+509,Sita Iyer,16,Female,Asthma,B-,9229877057,House No 47,Guntur,Telangana,Dr. Anil,180,46,100/77,93,102,7/26/2024,7/28/2024
+510,Ravi Gupta,25,Male,Kidney Disease,B+,9886663859,House No 402,Guntur,Telangana,Dr. Suresh,189,73,123/89,84,71,11/20/2023,11/29/2023
+511,Ravi Das,82,Male,Asthma,B+,9797827829,House No 258,Hyderabad,Andhra Pradesh,Dr. Suresh,178,48,103/77,192,89,05-08-2025,05-09-2025
+512,Neha Iyer,64,Male,Flu,O+,9529821309,House No 486,Nellore,Telangana,Dr. Anil,144,71,138/77,128,63,10/31/2023,11-09-2023
+513,Priya Kumar,60,Male,Diabetes,B+,9822806081,House No 73,Nellore,Andhra Pradesh,Dr. Kavitha,172,41,112/70,144,111,5/20/2023,5/29/2023
+514,Neha Iyer,45,Male,Kidney Disease,A+,9316300148,House No 63,Vijayawada,Andhra Pradesh,Dr. Ramesh,156,99,108/72,171,116,5/28/2024,06-05-2024
+515,Rahul Das,89,Male,COVID-19,O-,9593605774,House No 366,Vijayawada,Andhra Pradesh,Dr. Meena,159,86,119/73,182,93,12/14/2025,12/17/2025
+516,Vijay Reddy,30,Female,Diabetes,A-,9234066545,House No 241,Nellore,Telangana,Dr. Anil,168,48,101/77,177,74,09-02-2023,09-06-2023
+517,Ravi Naidu,49,Male,Heart Disease,B+,9970038431,House No 377,Guntur,Andhra Pradesh,Dr. Anil,170,58,101/87,155,85,12/26/2023,01-03-2024
+518,Neha Gupta,37,Female,Asthma,A+,9245371667,House No 272,Guntur,Andhra Pradesh,Dr. Suresh,153,86,108/74,130,69,7/22/2023,7/23/2023
+519,Neha Naidu,74,Female,Diabetes,A+,9938968604,House No 448,Visakhapatnam,Andhra Pradesh,Dr. Suresh,164,82,120/70,184,84,04-01-2025,04-11-2025
+520,Amit Singh,31,Male,Diabetes,O-,9194188961,House No 215,Guntur,Andhra Pradesh,Dr. Ramesh,167,43,133/86,119,63,5/27/2023,06-02-2023
+521,Lakshmi Rao,46,Male,Asthma,AB+,9825306117,House No 131,Vijayawada,Andhra Pradesh,Dr. Meena,182,54,109/76,145,98,04-01-2023,04-06-2023
+522,Priya Gupta,83,Female,Asthma,AB+,9403481799,House No 214,Visakhapatnam,Telangana,Dr. Meena,149,83,116/81,180,116,11-01-2024,11-03-2024
+523,Ravi Das,56,Female,Diabetes,A-,9941783873,House No 226,Hyderabad,Telangana,Dr. Kavitha,147,89,125/78,96,120,05-02-2024,05-04-2024
+524,Anita Naidu,67,Female,COVID-19,B-,9954316569,House No 458,Guntur,Telangana,Dr. Suresh,176,90,134/87,176,105,09-12-2025,9/14/2025
+525,Lakshmi Gupta,38,Female,Cancer,B+,9690323686,House No 352,Nellore,Andhra Pradesh,Dr. Suresh,166,73,126/79,130,106,11-08-2025,11/17/2025
+526,Anita Kumar,61,Female,COVID-19,AB+,9075796059,House No 267,Vijayawada,Andhra Pradesh,Dr. Ramesh,182,41,105/83,108,67,09-10-2024,09-12-2024
+527,Anita Singh,58,Male,Heart Disease,A-,9222394931,House No 375,Vijayawada,Andhra Pradesh,Dr. Anil,186,84,121/80,197,90,4/13/2025,4/19/2025
+528,Priya Naidu,43,Male,Flu,AB-,9286134394,House No 466,Visakhapatnam,Andhra Pradesh,Dr. Suresh,142,61,106/76,191,108,4/15/2025,4/18/2025
+529,Rahul Reddy,24,Female,Heart Disease,A-,9909702262,House No 422,Hyderabad,Telangana,Dr. Anil,146,57,114/79,162,113,12/18/2025,12/23/2025
+530,Kiran Patel,85,Male,COVID-19,A-,9753899685,House No 4,Vijayawada,Andhra Pradesh,Dr. Kavitha,176,44,107/90,124,76,10/18/2023,10/27/2023
+531,Ravi Das,1,Female,Kidney Disease,B+,9262725447,House No 112,Vijayawada,Telangana,Dr. Suresh,171,83,100/87,196,114,10-02-2024,10-10-2024
+532,Vijay Gupta,6,Female,Heart Disease,O-,9696555016,House No 137,Hyderabad,Telangana,Dr. Ramesh,159,82,104/76,181,112,10-06-2023,10-11-2023
+533,Amit Reddy,10,Male,Kidney Disease,B-,9993979211,House No 245,Visakhapatnam,Andhra Pradesh,Dr. Anil,176,44,134/74,189,87,12-02-2024,12-11-2024
+534,Ravi Naidu,4,Female,Flu,AB-,9057691799,House No 310,Vijayawada,Telangana,Dr. Suresh,180,68,120/84,95,114,08-09-2023,08-10-2023
+535,Vijay Iyer,44,Male,Hypertension,A+,9677035592,House No 141,Hyderabad,Telangana,Dr. Anil,146,59,118/86,144,120,12-05-2023,12/13/2023
+536,Amit Sharma,10,Female,Cancer,A+,9498578865,House No 191,Visakhapatnam,Andhra Pradesh,Dr. Anil,165,51,133/76,98,83,04-05-2024,04-11-2024
+537,Priya Rao,78,Female,Diabetes,A+,9132238041,House No 82,Guntur,Telangana,Dr. Ramesh,177,97,133/82,147,120,01-04-2023,1/14/2023
+538,Sita Singh,39,Female,Heart Disease,AB-,9027062287,House No 312,Visakhapatnam,Telangana,Dr. Suresh,170,84,121/77,92,120,11/15/2024,11/18/2024
+539,Lakshmi Patel,47,Male,COVID-19,A+,9540630432,House No 483,Vijayawada,Andhra Pradesh,Dr. Meena,144,50,124/84,123,102,2/14/2024,2/21/2024
+540,Priya Reddy,13,Female,Flu,AB-,9685185560,House No 325,Nellore,Telangana,Dr. Ramesh,159,57,126/87,83,63,2/25/2025,2/28/2025
+541,Lakshmi Rao,4,Female,Asthma,O-,9848317655,House No 499,Vijayawada,Andhra Pradesh,Dr. Anil,147,54,105/88,190,95,04-12-2023,4/17/2023
+542,Sita Patel,7,Male,Asthma,B+,9052817655,House No 139,Vijayawada,Andhra Pradesh,Dr. Ramesh,179,93,107/82,188,91,8/15/2023,8/23/2023
+543,Amit Singh,28,Male,Flu,B-,9982558992,House No 8,Nellore,Telangana,Dr. Meena,153,73,105/81,91,117,3/16/2024,3/17/2024
+544,Anita Iyer,53,Female,Heart Disease,O-,9030108861,House No 101,Hyderabad,Telangana,Dr. Anil,166,51,104/75,95,75,10/20/2025,10/22/2025
+545,Kiran Naidu,5,Male,COVID-19,AB+,9151867037,House No 4,Nellore,Telangana,Dr. Suresh,190,85,118/81,121,107,3/30/2025,04-07-2025
+546,Rahul Iyer,39,Male,Cancer,AB+,9020687705,House No 449,Vijayawada,Telangana,Dr. Kavitha,176,69,106/88,156,89,7/21/2024,7/26/2024
+547,Sita Rao,54,Female,Diabetes,A-,9740913273,House No 462,Hyderabad,Telangana,Dr. Kavitha,176,82,128/70,140,81,09-03-2023,09-09-2023
+548,Rahul Sharma,88,Male,Cancer,AB+,9498181375,House No 68,Nellore,Andhra Pradesh,Dr. Meena,178,88,131/78,161,61,1/19/2024,1/23/2024
+549,Lakshmi Rao,40,Female,Hypertension,O+,9779475790,House No 234,Nellore,Telangana,Dr. Kavitha,184,77,133/84,102,108,01-08-2023,1/18/2023
+550,Kiran Naidu,51,Female,Diabetes,A+,9577828485,House No 180,Nellore,Telangana,Dr. Suresh,142,81,120/81,193,62,3/23/2025,3/28/2025
+551,Ravi Patel,70,Male,COVID-19,AB-,9315746572,House No 50,Guntur,Telangana,Dr. Meena,158,64,110/89,179,93,7/13/2025,7/20/2025
+552,Kiran Reddy,57,Female,Hypertension,B-,9434039492,House No 416,Hyderabad,Andhra Pradesh,Dr. Kavitha,149,98,115/78,86,82,1/21/2023,1/30/2023
+553,Rahul Das,17,Male,Heart Disease,A+,9741485306,House No 87,Hyderabad,Telangana,Dr. Ramesh,157,47,102/77,130,118,07-06-2023,07-07-2023
+554,Sita Kumar,83,Female,Diabetes,AB+,9263191394,House No 105,Visakhapatnam,Telangana,Dr. Suresh,151,41,110/88,145,70,10/19/2024,10/20/2024
+555,Sita Patel,58,Female,COVID-19,AB+,9609444988,House No 398,Nellore,Telangana,Dr. Ramesh,162,45,124/73,166,92,10-04-2023,10-05-2023
+556,Vijay Sharma,32,Female,Flu,B-,9267731405,House No 307,Visakhapatnam,Telangana,Dr. Kavitha,173,50,132/90,182,62,03-10-2025,3/17/2025
+557,Anita Patel,24,Male,Diabetes,B-,9561935090,House No 343,Vijayawada,Andhra Pradesh,Dr. Kavitha,189,97,107/72,132,116,05-06-2024,05-09-2024
+558,Neha Sharma,36,Female,Kidney Disease,AB-,9198871147,House No 236,Guntur,Andhra Pradesh,Dr. Kavitha,173,72,131/76,179,66,7/24/2025,7/26/2025
+559,Amit Iyer,8,Female,Heart Disease,A-,9518076555,House No 105,Nellore,Andhra Pradesh,Dr. Meena,155,75,122/74,93,88,07-02-2025,07-03-2025
+560,Anita Rao,4,Female,Flu,O-,9210797544,House No 265,Guntur,Andhra Pradesh,Dr. Anil,167,92,118/85,83,83,12/16/2025,12/25/2025
+561,Kiran Gupta,88,Female,Hypertension,AB+,9059116616,House No 444,Guntur,Andhra Pradesh,Dr. Suresh,168,61,131/71,91,87,7/31/2023,08-10-2023
+562,Rahul Naidu,31,Male,Flu,AB-,9310267903,House No 274,Vijayawada,Telangana,Dr. Anil,142,59,133/74,193,68,12-02-2025,12-03-2025
+563,Ravi Singh,42,Female,Hypertension,O+,9874382976,House No 476,Guntur,Andhra Pradesh,Dr. Meena,153,40,133/85,99,79,11-12-2023,11/21/2023
+564,Kiran Reddy,42,Male,Heart Disease,B-,9177235312,House No 273,Hyderabad,Andhra Pradesh,Dr. Anil,176,91,138/82,183,100,02-08-2023,2/17/2023
+565,Neha Sharma,28,Male,COVID-19,O+,9570362332,House No 434,Hyderabad,Andhra Pradesh,Dr. Suresh,186,62,113/89,129,113,8/26/2025,8/31/2025
+566,Priya Patel,77,Female,COVID-19,A-,9758386787,House No 482,Vijayawada,Telangana,Dr. Ramesh,141,87,133/72,91,92,9/13/2023,9/14/2023
+567,Neha Patel,31,Female,COVID-19,A-,9195176798,House No 479,Nellore,Andhra Pradesh,Dr. Meena,165,59,106/90,152,82,10-02-2025,10-05-2025
+568,Rahul Rao,57,Female,Asthma,AB+,9729805515,House No 241,Nellore,Telangana,Dr. Kavitha,167,45,118/77,127,84,01-01-2024,01-09-2024
+569,Neha Singh,26,Male,Heart Disease,O+,9422704201,House No 248,Vijayawada,Telangana,Dr. Suresh,143,47,137/85,196,63,2/24/2023,03-06-2023
+570,Ravi Patel,38,Female,Diabetes,O-,9540254665,House No 188,Hyderabad,Telangana,Dr. Ramesh,158,44,104/77,108,65,07-04-2024,07-11-2024
+571,Lakshmi Singh,5,Female,Cancer,B+,9147203319,House No 392,Visakhapatnam,Telangana,Dr. Suresh,172,49,109/87,159,113,4/13/2025,4/20/2025
+572,Sita Reddy,31,Male,COVID-19,AB-,9401157843,House No 116,Visakhapatnam,Telangana,Dr. Meena,149,56,130/88,84,93,05-09-2025,5/16/2025
+573,Anita Gupta,81,Female,Diabetes,O+,9007390074,House No 76,Visakhapatnam,Telangana,Dr. Kavitha,183,92,103/83,98,118,6/13/2023,6/17/2023
+574,Vijay Reddy,2,Male,Diabetes,A-,9166531197,House No 22,Guntur,Telangana,Dr. Ramesh,172,87,115/87,115,94,08-06-2024,8/16/2024
+575,Anita Gupta,63,Male,COVID-19,AB-,9591418137,House No 242,Hyderabad,Telangana,Dr. Anil,140,69,122/89,158,79,3/26/2023,3/31/2023
+576,Kiran Patel,70,Female,COVID-19,O+,9581917837,House No 69,Visakhapatnam,Andhra Pradesh,Dr. Suresh,181,46,111/82,196,98,02-09-2023,2/18/2023
+577,Lakshmi Patel,75,Male,Cancer,AB-,9149851919,House No 17,Nellore,Andhra Pradesh,Dr. Meena,167,43,127/89,160,102,10/30/2024,10/31/2024
+578,Neha Iyer,67,Male,Asthma,AB-,9219700664,House No 357,Visakhapatnam,Andhra Pradesh,Dr. Suresh,140,99,137/83,94,85,04-05-2025,04-07-2025
+579,Amit Das,78,Female,Heart Disease,A+,9085895653,House No 207,Visakhapatnam,Telangana,Dr. Anil,181,76,109/90,190,64,4/16/2023,4/22/2023
+580,Sita Naidu,5,Male,COVID-19,AB-,9466478054,House No 407,Hyderabad,Andhra Pradesh,Dr. Meena,167,71,101/86,161,85,05-03-2023,05-10-2023
+581,Rahul Singh,10,Male,Flu,AB+,9289826956,House No 383,Guntur,Andhra Pradesh,Dr. Ramesh,151,79,113/89,174,91,09-02-2023,09-04-2023
+582,Ravi Singh,33,Male,COVID-19,B-,9387375078,House No 149,Nellore,Telangana,Dr. Anil,173,68,109/70,107,65,10/26/2025,11-03-2025
+583,Sita Naidu,57,Female,Cancer,O+,9538017207,House No 286,Visakhapatnam,Telangana,Dr. Anil,151,61,128/72,134,62,10/23/2025,10/24/2025
+584,Amit Reddy,68,Female,Hypertension,A-,9061847849,House No 310,Guntur,Andhra Pradesh,Dr. Meena,184,95,118/84,100,111,12/18/2025,12/23/2025
+585,Priya Das,44,Male,Cancer,B-,9777932435,House No 456,Vijayawada,Andhra Pradesh,Dr. Anil,173,61,109/88,158,68,05-05-2025,05-12-2025
+586,Amit Kumar,11,Male,Asthma,AB-,9281819056,House No 314,Guntur,Andhra Pradesh,Dr. Anil,180,41,120/78,114,79,08-04-2024,08-08-2024
+587,Kiran Singh,36,Male,Cancer,B-,9998935587,House No 35,Visakhapatnam,Telangana,Dr. Ramesh,145,41,115/85,162,82,6/24/2024,6/29/2024
+588,Amit Singh,19,Female,Flu,B-,9816200457,House No 476,Guntur,Andhra Pradesh,Dr. Kavitha,166,67,128/74,130,62,12-01-2024,12-04-2024
+589,Ravi Sharma,81,Male,Diabetes,AB+,9467693644,House No 309,Guntur,Telangana,Dr. Suresh,162,43,138/87,195,118,12-10-2023,12/15/2023
+590,Amit Reddy,28,Female,Asthma,AB+,9760485671,House No 152,Vijayawada,Andhra Pradesh,Dr. Suresh,185,98,136/84,99,80,03-09-2024,3/15/2024
+591,Lakshmi Rao,81,Female,Diabetes,O+,9945275494,House No 364,Vijayawada,Andhra Pradesh,Dr. Anil,151,75,121/79,103,79,8/20/2023,8/22/2023
+592,Kiran Patel,77,Male,Asthma,A+,9702848813,House No 376,Hyderabad,Andhra Pradesh,Dr. Suresh,140,84,111/87,152,110,8/19/2023,8/26/2023
+593,Amit Naidu,37,Male,Diabetes,B-,9988565465,House No 246,Nellore,Telangana,Dr. Meena,173,77,120/86,164,104,03-12-2023,3/17/2023
+594,Ravi Patel,67,Female,Cancer,B-,9868968761,House No 357,Nellore,Telangana,Dr. Anil,156,51,121/80,116,70,5/25/2025,06-03-2025
+595,Lakshmi Reddy,5,Male,Heart Disease,A+,9006253141,House No 210,Nellore,Andhra Pradesh,Dr. Suresh,181,100,113/80,155,62,11/26/2024,12-01-2024
+596,Anita Kumar,57,Female,Kidney Disease,AB-,9853048287,House No 461,Nellore,Andhra Pradesh,Dr. Anil,178,42,124/77,180,84,12-10-2024,12/18/2024
+597,Rahul Naidu,72,Female,COVID-19,O-,9368781139,House No 71,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,175,40,116/90,181,81,6/29/2024,07-04-2024
+598,Amit Das,14,Female,Kidney Disease,AB-,9526758847,House No 65,Visakhapatnam,Telangana,Dr. Ramesh,168,58,104/88,161,109,02-08-2024,2/18/2024
+599,Vijay Kumar,24,Female,Heart Disease,O+,9493862639,House No 207,Visakhapatnam,Telangana,Dr. Meena,148,70,119/70,200,104,11/26/2023,11/28/2023
+600,Ravi Patel,75,Female,COVID-19,B-,9379073504,House No 171,Vijayawada,Telangana,Dr. Suresh,156,70,131/70,167,112,10/21/2023,10/30/2023
+601,Amit Sharma,7,Male,Kidney Disease,AB-,9713941988,House No 270,Visakhapatnam,Telangana,Dr. Suresh,184,82,110/81,165,106,11-06-2023,11/14/2023
+602,Sita Iyer,90,Male,Diabetes,A-,9848798445,House No 261,Hyderabad,Telangana,Dr. Suresh,177,53,118/80,177,109,09-07-2025,09-12-2025
+603,Amit Rao,42,Female,Kidney Disease,O-,9913368000,House No 427,Vijayawada,Andhra Pradesh,Dr. Meena,169,99,120/83,155,114,10-10-2024,10/19/2024
+604,Kiran Reddy,78,Female,Diabetes,O-,9226765099,House No 336,Vijayawada,Telangana,Dr. Meena,144,91,136/88,169,89,3/28/2023,04-01-2023
+605,Neha Das,40,Female,Cancer,B+,9372180120,House No 184,Nellore,Telangana,Dr. Suresh,175,66,109/82,84,113,10-09-2025,10-10-2025
+606,Priya Kumar,58,Female,Asthma,AB-,9634021526,House No 363,Hyderabad,Andhra Pradesh,Dr. Kavitha,167,64,110/80,88,120,5/17/2023,5/20/2023
+607,Priya Sharma,66,Male,Asthma,A-,9423332693,House No 214,Vijayawada,Andhra Pradesh,Dr. Ramesh,161,89,138/80,192,112,6/29/2023,07-05-2023
+608,Lakshmi Das,83,Female,Kidney Disease,O-,9378536166,House No 60,Guntur,Andhra Pradesh,Dr. Suresh,158,71,117/71,122,64,12-01-2023,12-07-2023
+609,Sita Patel,60,Female,Asthma,O-,9476661376,House No 38,Guntur,Andhra Pradesh,Dr. Ramesh,177,54,131/75,87,114,6/17/2024,6/22/2024
+610,Sita Das,61,Female,Heart Disease,B+,9480239591,House No 6,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,177,76,129/80,159,90,9/23/2025,9/26/2025
+611,Kiran Gupta,80,Male,Asthma,O-,9520625741,House No 50,Nellore,Telangana,Dr. Suresh,183,82,136/76,95,117,04-07-2025,04-08-2025
+612,Lakshmi Kumar,16,Female,Hypertension,A+,9061915194,House No 265,Visakhapatnam,Andhra Pradesh,Dr. Anil,178,89,128/75,120,62,03-12-2025,3/22/2025
+613,Sita Gupta,25,Female,Hypertension,AB-,9673025863,House No 347,Vijayawada,Andhra Pradesh,Dr. Ramesh,181,56,104/75,181,99,10/26/2025,10/30/2025
+614,Vijay Reddy,2,Female,Diabetes,B+,9619513527,House No 327,Guntur,Andhra Pradesh,Dr. Suresh,140,80,121/77,191,84,8/24/2024,8/25/2024
+615,Anita Rao,49,Female,Flu,O+,9234270177,House No 411,Visakhapatnam,Andhra Pradesh,Dr. Meena,171,99,110/71,104,71,08-11-2023,8/18/2023
+616,Anita Singh,11,Female,Kidney Disease,O-,9941331489,House No 162,Guntur,Andhra Pradesh,Dr. Suresh,147,66,120/85,142,118,3/15/2024,3/17/2024
+617,Sita Kumar,81,Female,Hypertension,A+,9740650964,House No 122,Vijayawada,Telangana,Dr. Anil,180,88,113/83,168,93,05-01-2025,05-04-2025
+618,Sita Naidu,90,Female,Heart Disease,A+,9227922973,House No 82,Guntur,Telangana,Dr. Kavitha,174,78,132/79,144,74,11/27/2023,12-01-2023
+619,Amit Iyer,58,Male,Diabetes,AB+,9456561260,House No 125,Hyderabad,Telangana,Dr. Suresh,178,53,111/79,194,73,5/31/2023,06-01-2023
+620,Vijay Rao,21,Female,Asthma,B-,9839690109,House No 343,Visakhapatnam,Andhra Pradesh,Dr. Anil,157,66,126/70,150,106,11/28/2024,12-06-2024
+621,Anita Singh,27,Female,Kidney Disease,A-,9258370883,House No 241,Visakhapatnam,Telangana,Dr. Suresh,157,55,126/81,104,64,10-03-2023,10-10-2023
+622,Sita Singh,36,Male,Heart Disease,B-,9322827745,House No 275,Vijayawada,Andhra Pradesh,Dr. Anil,149,49,114/75,111,73,6/18/2023,6/26/2023
+623,Vijay Rao,8,Female,COVID-19,B+,9428534077,House No 440,Visakhapatnam,Telangana,Dr. Meena,188,60,121/87,127,118,7/24/2023,08-02-2023
+624,Ravi Kumar,39,Male,Flu,B-,9743648816,House No 239,Nellore,Telangana,Dr. Ramesh,185,94,118/75,142,65,01-10-2023,1/19/2023
+625,Kiran Kumar,21,Female,Flu,AB+,9254493624,House No 300,Hyderabad,Andhra Pradesh,Dr. Ramesh,145,87,111/72,128,112,1/19/2024,1/27/2024
+626,Vijay Rao,86,Female,Asthma,B-,9073394759,House No 466,Guntur,Telangana,Dr. Suresh,188,98,136/76,200,99,10-03-2023,10-11-2023
+627,Rahul Reddy,27,Female,Asthma,AB-,9741356672,House No 44,Hyderabad,Andhra Pradesh,Dr. Meena,167,41,108/73,152,78,04-02-2024,04-10-2024
+628,Kiran Iyer,76,Female,Flu,AB+,9179124296,House No 83,Guntur,Andhra Pradesh,Dr. Suresh,189,40,104/86,164,82,3/14/2025,3/16/2025
+629,Lakshmi Iyer,85,Male,Heart Disease,AB-,9484037361,House No 187,Visakhapatnam,Andhra Pradesh,Dr. Anil,184,90,129/78,108,65,6/23/2024,6/28/2024
+630,Priya Rao,21,Male,Heart Disease,A-,9513184183,House No 44,Nellore,Telangana,Dr. Anil,153,61,105/78,156,86,1/20/2024,1/28/2024
+631,Ravi Das,48,Female,Asthma,A-,9392332420,House No 86,Visakhapatnam,Telangana,Dr. Suresh,173,56,119/77,120,91,11/25/2024,11/26/2024
+632,Sita Kumar,1,Female,Cancer,O+,9810417149,House No 451,Nellore,Telangana,Dr. Anil,146,74,136/88,96,107,2/13/2025,2/20/2025
+633,Anita Gupta,81,Male,Cancer,A+,9669588043,House No 381,Vijayawada,Telangana,Dr. Kavitha,190,95,137/72,126,62,04-11-2024,4/21/2024
+634,Rahul Reddy,66,Female,Kidney Disease,AB-,9573685644,House No 247,Vijayawada,Andhra Pradesh,Dr. Ramesh,167,87,135/86,136,63,06-09-2023,6/17/2023
+635,Ravi Naidu,74,Male,Heart Disease,B-,9792647179,House No 499,Nellore,Andhra Pradesh,Dr. Ramesh,168,91,111/90,96,73,11-02-2024,11-03-2024
+636,Amit Reddy,20,Male,Diabetes,AB+,9578272590,House No 434,Vijayawada,Andhra Pradesh,Dr. Anil,152,55,137/76,188,76,5/30/2025,06-06-2025
+637,Vijay Iyer,87,Female,Asthma,A+,9403248361,House No 460,Visakhapatnam,Telangana,Dr. Meena,190,71,113/71,147,92,10-01-2025,10-06-2025
+638,Sita Gupta,51,Female,Hypertension,O+,9466329865,House No 69,Nellore,Andhra Pradesh,Dr. Kavitha,181,76,130/81,143,117,1/23/2025,1/24/2025
+639,Ravi Reddy,2,Male,COVID-19,AB-,9527000530,House No 127,Guntur,Telangana,Dr. Anil,154,76,131/71,187,84,6/14/2023,6/21/2023
+640,Sita Kumar,82,Male,Kidney Disease,A+,9262955682,House No 3,Nellore,Andhra Pradesh,Dr. Anil,178,70,102/79,122,74,11-09-2023,11/16/2023
+641,Anita Das,29,Male,COVID-19,O+,9561731153,House No 293,Visakhapatnam,Andhra Pradesh,Dr. Anil,166,84,116/90,115,106,1/23/2023,1/31/2023
+642,Priya Das,51,Male,Asthma,AB-,9059920714,House No 108,Nellore,Andhra Pradesh,Dr. Anil,171,78,129/72,149,72,12/20/2024,12/30/2024
+643,Neha Iyer,17,Female,Diabetes,AB-,9850807561,House No 339,Vijayawada,Andhra Pradesh,Dr. Kavitha,176,42,113/84,95,105,3/17/2025,3/23/2025
+644,Sita Reddy,59,Male,COVID-19,O-,9805724481,House No 402,Vijayawada,Andhra Pradesh,Dr. Anil,180,79,132/70,132,67,2/24/2025,2/28/2025
+645,Amit Naidu,85,Female,Hypertension,O+,9421955198,House No 439,Visakhapatnam,Andhra Pradesh,Dr. Anil,164,60,127/85,96,99,2/17/2024,2/20/2024
+646,Lakshmi Kumar,90,Female,COVID-19,B+,9442681925,House No 178,Guntur,Andhra Pradesh,Dr. Kavitha,179,64,115/78,195,88,03-07-2024,3/14/2024
+647,Amit Naidu,34,Male,Hypertension,B+,9474617493,House No 20,Visakhapatnam,Telangana,Dr. Ramesh,170,57,135/74,131,95,09-05-2023,09-07-2023
+648,Priya Patel,6,Male,Heart Disease,B+,9661205275,House No 290,Guntur,Andhra Pradesh,Dr. Meena,141,52,109/86,148,80,4/22/2024,4/30/2024
+649,Rahul Das,88,Male,Kidney Disease,O-,9968442432,House No 344,Hyderabad,Telangana,Dr. Suresh,180,91,133/81,176,73,05-10-2025,5/17/2025
+650,Ravi Kumar,26,Male,Kidney Disease,O+,9885505119,House No 50,Vijayawada,Telangana,Dr. Anil,153,82,112/88,188,105,11/19/2025,11/29/2025
+651,Ravi Singh,47,Male,Heart Disease,O-,9779762428,House No 268,Nellore,Andhra Pradesh,Dr. Ramesh,183,53,137/71,185,70,06-07-2023,6/14/2023
+652,Lakshmi Rao,78,Male,COVID-19,O-,9657390762,House No 397,Guntur,Andhra Pradesh,Dr. Suresh,143,98,107/83,119,88,1/26/2023,1/31/2023
+653,Ravi Reddy,80,Male,Asthma,B+,9398332349,House No 81,Guntur,Andhra Pradesh,Dr. Anil,143,84,121/75,193,111,12/15/2025,12/25/2025
+654,Ravi Sharma,48,Male,Hypertension,AB-,9080266154,House No 179,Vijayawada,Andhra Pradesh,Dr. Anil,184,90,136/80,160,76,12/18/2024,12/26/2024
+655,Anita Gupta,31,Male,Asthma,A+,9171521775,House No 335,Guntur,Andhra Pradesh,Dr. Anil,171,100,131/80,135,113,5/17/2024,5/21/2024
+656,Anita Reddy,56,Female,Cancer,A+,9567273506,House No 309,Guntur,Telangana,Dr. Suresh,159,50,139/90,160,111,10-07-2025,10/14/2025
+657,Rahul Iyer,83,Female,Asthma,AB-,9050111508,House No 37,Vijayawada,Telangana,Dr. Ramesh,169,42,136/84,94,85,7/30/2024,08-03-2024
+658,Lakshmi Rao,17,Male,Asthma,AB-,9501634703,House No 48,Visakhapatnam,Telangana,Dr. Ramesh,180,43,100/85,171,76,8/21/2024,8/22/2024
+659,Ravi Rao,86,Male,Flu,B+,9740566216,House No 73,Hyderabad,Andhra Pradesh,Dr. Meena,172,58,125/70,181,94,09-12-2025,9/15/2025
+660,Lakshmi Reddy,31,Female,Cancer,B+,9723090868,House No 172,Nellore,Andhra Pradesh,Dr. Suresh,167,44,131/80,126,104,1/15/2023,1/25/2023
+661,Vijay Naidu,71,Male,Diabetes,O+,9209806826,House No 355,Guntur,Telangana,Dr. Ramesh,159,43,106/81,93,79,9/27/2025,10-02-2025
+662,Priya Naidu,18,Female,Asthma,AB+,9637897971,House No 284,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,156,73,139/76,150,114,11-05-2023,11/14/2023
+663,Neha Gupta,48,Female,Heart Disease,AB+,9454413350,House No 361,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,156,79,127/79,97,84,11-08-2024,11/16/2024
+664,Priya Rao,64,Female,Diabetes,O-,9248005048,House No 168,Vijayawada,Telangana,Dr. Suresh,175,87,126/77,168,106,12-03-2025,12-09-2025
+665,Amit Rao,51,Male,Cancer,A+,9474852131,House No 397,Vijayawada,Telangana,Dr. Suresh,176,66,120/85,150,110,12-12-2023,12/17/2023
+666,Sita Gupta,65,Male,Flu,B-,9631283403,House No 487,Hyderabad,Andhra Pradesh,Dr. Meena,154,88,116/74,102,83,11/25/2024,12-01-2024
+667,Vijay Naidu,88,Female,Kidney Disease,A-,9224578633,House No 332,Hyderabad,Andhra Pradesh,Dr. Ramesh,140,65,107/78,178,80,9/13/2024,9/23/2024
+668,Lakshmi Rao,37,Male,Cancer,B-,9066566746,House No 11,Nellore,Telangana,Dr. Meena,154,70,131/78,153,84,10/14/2025,10/20/2025
+669,Sita Rao,70,Male,Cancer,O-,9446651551,House No 483,Vijayawada,Telangana,Dr. Ramesh,185,99,128/86,111,110,4/23/2025,4/27/2025
+670,Sita Iyer,75,Female,Hypertension,A+,9349512786,House No 336,Vijayawada,Telangana,Dr. Suresh,184,88,119/76,127,83,7/30/2025,08-07-2025
+671,Rahul Gupta,61,Male,Cancer,A+,9833857681,House No 457,Nellore,Telangana,Dr. Kavitha,152,90,122/79,150,72,11/27/2024,12-04-2024
+672,Amit Sharma,10,Male,Flu,O-,9747604823,House No 218,Nellore,Andhra Pradesh,Dr. Meena,174,96,136/84,173,77,10/22/2024,11-01-2024
+673,Amit Patel,68,Female,Heart Disease,O-,9284110294,House No 355,Guntur,Andhra Pradesh,Dr. Kavitha,155,51,119/82,121,93,05-03-2025,05-04-2025
+674,Vijay Rao,64,Male,Heart Disease,O-,9210530994,House No 181,Hyderabad,Telangana,Dr. Anil,155,65,109/83,117,69,04-04-2023,04-11-2023
+675,Vijay Iyer,37,Female,Heart Disease,AB-,9545561645,House No 58,Visakhapatnam,Andhra Pradesh,Dr. Meena,190,99,135/75,186,73,6/25/2023,07-03-2023
+676,Lakshmi Patel,52,Female,Diabetes,B-,9610618153,House No 147,Vijayawada,Andhra Pradesh,Dr. Anil,167,89,121/78,139,75,06-08-2024,06-11-2024
+677,Amit Singh,87,Male,Flu,O-,9893553251,House No 105,Guntur,Telangana,Dr. Kavitha,168,73,121/83,137,80,04-05-2024,4/15/2024
+678,Anita Kumar,27,Male,Hypertension,A-,9618109713,House No 295,Hyderabad,Andhra Pradesh,Dr. Meena,188,48,133/86,198,103,01-08-2024,1/16/2024
+679,Amit Iyer,51,Male,Cancer,AB-,9326987810,House No 78,Visakhapatnam,Telangana,Dr. Anil,190,56,100/86,189,109,12/16/2023,12/19/2023
+680,Sita Patel,13,Male,Asthma,A-,9859571475,House No 11,Visakhapatnam,Telangana,Dr. Ramesh,149,51,138/74,140,87,6/18/2023,6/27/2023
+681,Priya Das,24,Male,Cancer,AB-,9829064068,House No 138,Visakhapatnam,Telangana,Dr. Kavitha,158,47,122/90,152,88,6/28/2024,07-04-2024
+682,Neha Naidu,41,Female,Hypertension,AB-,9948354778,House No 282,Vijayawada,Andhra Pradesh,Dr. Meena,171,72,109/70,117,70,5/18/2023,5/24/2023
+683,Ravi Sharma,10,Female,Hypertension,B+,9403243701,House No 85,Vijayawada,Telangana,Dr. Meena,181,69,130/86,144,107,9/29/2025,10-07-2025
+684,Lakshmi Kumar,62,Female,Kidney Disease,B+,9566633131,House No 308,Vijayawada,Andhra Pradesh,Dr. Meena,187,91,113/74,146,108,01-02-2025,01-08-2025
+685,Sita Sharma,19,Male,Flu,O-,9222817145,House No 22,Vijayawada,Andhra Pradesh,Dr. Suresh,147,61,135/73,126,71,04-02-2024,04-06-2024
+686,Sita Kumar,39,Female,Flu,A-,9651016705,House No 124,Visakhapatnam,Andhra Pradesh,Dr. Meena,152,81,136/88,189,111,3/29/2024,3/30/2024
+687,Vijay Rao,83,Female,Heart Disease,O-,9397815178,House No 411,Hyderabad,Telangana,Dr. Meena,168,67,121/70,104,61,11/16/2025,11/21/2025
+688,Rahul Iyer,6,Female,Flu,B+,9376304366,House No 356,Guntur,Andhra Pradesh,Dr. Anil,174,91,137/86,165,90,10-05-2023,10-09-2023
+689,Rahul Gupta,25,Male,COVID-19,B+,9948699522,House No 329,Nellore,Telangana,Dr. Ramesh,154,92,102/73,179,84,11/22/2025,11/26/2025
+690,Kiran Singh,47,Male,Diabetes,A-,9613034199,House No 337,Visakhapatnam,Telangana,Dr. Suresh,158,41,106/89,86,81,06-02-2024,06-03-2024
+691,Amit Singh,77,Female,Flu,A-,9394950191,House No 262,Guntur,Telangana,Dr. Ramesh,178,63,101/75,139,102,08-08-2024,08-10-2024
+692,Amit Reddy,35,Male,Heart Disease,AB+,9130255141,House No 11,Guntur,Andhra Pradesh,Dr. Ramesh,161,73,107/81,107,89,02-09-2025,2/14/2025
+693,Priya Sharma,13,Female,Asthma,AB-,9814276544,House No 243,Vijayawada,Telangana,Dr. Meena,170,88,119/79,186,100,8/21/2025,8/24/2025
+694,Anita Kumar,20,Female,Asthma,AB-,9221095397,House No 347,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,177,86,140/79,87,74,02-02-2024,02-03-2024
+695,Anita Patel,40,Male,Flu,B+,9839306041,House No 168,Visakhapatnam,Andhra Pradesh,Dr. Anil,156,82,135/86,117,76,08-02-2023,08-06-2023
+696,Lakshmi Singh,45,Female,Hypertension,AB-,9311602915,House No 54,Vijayawada,Andhra Pradesh,Dr. Kavitha,184,79,102/90,195,86,04-09-2024,04-10-2024
+697,Vijay Kumar,41,Female,Cancer,A-,9120390688,House No 145,Hyderabad,Andhra Pradesh,Dr. Anil,184,98,115/76,110,64,1/23/2023,1/29/2023
+698,Anita Gupta,72,Male,COVID-19,AB-,9043601523,House No 492,Hyderabad,Andhra Pradesh,Dr. Kavitha,146,50,121/76,101,84,3/27/2025,04-03-2025
+699,Priya Singh,79,Female,Hypertension,AB+,9793872225,House No 11,Hyderabad,Andhra Pradesh,Dr. Kavitha,189,80,107/79,150,113,10/24/2025,10/27/2025
+700,Neha Patel,74,Female,Kidney Disease,B-,9259268057,House No 490,Nellore,Andhra Pradesh,Dr. Ramesh,187,81,106/88,190,95,10/13/2025,10/20/2025
+701,Sita Iyer,6,Male,Hypertension,AB-,9104547865,House No 452,Guntur,Andhra Pradesh,Dr. Meena,164,84,129/79,131,97,9/24/2025,10-01-2025
+702,Sita Rao,64,Male,COVID-19,B-,9392867551,House No 4,Vijayawada,Telangana,Dr. Ramesh,175,58,111/75,130,99,7/15/2024,7/17/2024
+703,Vijay Gupta,12,Female,Asthma,AB+,9494276519,House No 463,Hyderabad,Telangana,Dr. Anil,160,86,124/84,177,80,03-10-2023,3/19/2023
+704,Amit Rao,16,Female,COVID-19,AB+,9105878229,House No 77,Vijayawada,Telangana,Dr. Ramesh,160,98,135/77,91,92,3/20/2025,3/24/2025
+705,Lakshmi Naidu,86,Male,Diabetes,AB+,9583132253,House No 132,Hyderabad,Andhra Pradesh,Dr. Ramesh,167,99,119/86,137,111,8/25/2024,8/28/2024
+706,Neha Reddy,67,Female,Hypertension,O+,9041334375,House No 88,Visakhapatnam,Andhra Pradesh,Dr. Suresh,156,73,105/79,197,110,1/22/2024,1/27/2024
+707,Amit Singh,12,Male,Flu,O-,9002794663,House No 41,Guntur,Telangana,Dr. Meena,144,46,127/75,160,90,5/27/2025,06-02-2025
+708,Kiran Naidu,6,Female,Flu,O+,9404730887,House No 170,Hyderabad,Telangana,Dr. Meena,151,43,122/79,113,80,7/20/2023,7/22/2023
+709,Amit Kumar,42,Female,COVID-19,AB+,9370791618,House No 265,Vijayawada,Telangana,Dr. Kavitha,145,51,137/76,184,65,11/23/2023,12-02-2023
+710,Anita Das,50,Female,Asthma,A+,9266803973,House No 474,Visakhapatnam,Telangana,Dr. Meena,187,50,101/74,112,108,05-05-2025,05-08-2025
+711,Rahul Naidu,29,Male,Flu,B+,9098962208,House No 88,Nellore,Telangana,Dr. Suresh,168,93,120/81,111,81,07-11-2025,7/16/2025
+712,Amit Singh,29,Female,Cancer,AB-,9328451365,House No 337,Nellore,Telangana,Dr. Suresh,163,50,133/78,188,94,12-06-2024,12/13/2024
+713,Kiran Rao,17,Male,Hypertension,A-,9596445436,House No 210,Hyderabad,Andhra Pradesh,Dr. Suresh,185,66,133/85,98,109,6/14/2024,6/18/2024
+714,Lakshmi Sharma,13,Male,COVID-19,B+,9598359158,House No 398,Guntur,Telangana,Dr. Ramesh,161,79,120/78,187,88,8/25/2025,8/31/2025
+715,Vijay Iyer,35,Female,Hypertension,O-,9390961172,House No 113,Visakhapatnam,Andhra Pradesh,Dr. Anil,176,69,132/75,108,117,9/23/2025,9/24/2025
+716,Vijay Iyer,64,Female,Cancer,O-,9890888238,House No 292,Vijayawada,Andhra Pradesh,Dr. Suresh,184,96,107/87,155,74,7/20/2023,7/28/2023
+717,Anita Sharma,69,Male,Asthma,B-,9832620065,House No 272,Hyderabad,Telangana,Dr. Ramesh,177,43,136/70,115,61,8/26/2024,09-03-2024
+718,Priya Patel,26,Female,Asthma,B+,9052904821,House No 261,Nellore,Andhra Pradesh,Dr. Kavitha,143,97,117/76,188,96,3/18/2025,3/24/2025
+719,Lakshmi Rao,80,Female,Hypertension,AB+,9107255449,House No 31,Guntur,Andhra Pradesh,Dr. Suresh,157,54,136/74,87,108,4/13/2024,4/18/2024
+720,Anita Iyer,38,Male,Diabetes,B+,9671901571,House No 3,Nellore,Andhra Pradesh,Dr. Ramesh,175,68,106/73,92,67,6/24/2025,07-04-2025
+721,Vijay Patel,48,Male,Asthma,AB-,9371378793,House No 136,Vijayawada,Andhra Pradesh,Dr. Ramesh,168,63,102/83,156,95,01-12-2025,1/22/2025
+722,Vijay Gupta,21,Female,Heart Disease,O-,9810981498,House No 247,Guntur,Andhra Pradesh,Dr. Suresh,151,59,107/71,102,74,04-08-2025,4/18/2025
+723,Ravi Sharma,64,Female,Hypertension,AB+,9669307398,House No 151,Hyderabad,Telangana,Dr. Ramesh,170,62,135/73,166,83,5/28/2024,06-04-2024
+724,Priya Das,55,Female,Cancer,A+,9011236917,House No 99,Vijayawada,Andhra Pradesh,Dr. Meena,172,83,122/82,185,78,7/16/2025,7/24/2025
+725,Sita Gupta,61,Male,Heart Disease,A+,9941183046,House No 384,Visakhapatnam,Telangana,Dr. Suresh,180,83,125/75,182,117,02-12-2025,2/15/2025
+726,Lakshmi Kumar,67,Female,Kidney Disease,O+,9630822556,House No 432,Vijayawada,Andhra Pradesh,Dr. Anil,158,85,136/78,135,82,01-03-2023,1/13/2023
+727,Priya Kumar,74,Female,Kidney Disease,A+,9533087683,House No 146,Hyderabad,Andhra Pradesh,Dr. Meena,183,96,104/71,93,83,7/13/2024,7/16/2024
+728,Priya Iyer,86,Female,Heart Disease,AB+,9144489935,House No 281,Guntur,Andhra Pradesh,Dr. Anil,174,76,104/78,144,91,11/15/2024,11/25/2024
+729,Rahul Patel,5,Female,Cancer,A+,9135746425,House No 355,Hyderabad,Andhra Pradesh,Dr. Meena,188,96,126/70,107,83,07-12-2023,7/15/2023
+730,Amit Sharma,33,Male,Flu,O+,9816571216,House No 174,Hyderabad,Andhra Pradesh,Dr. Meena,164,69,139/83,82,84,12-08-2025,12/13/2025
+731,Neha Patel,61,Female,Cancer,O-,9596447361,House No 217,Vijayawada,Andhra Pradesh,Dr. Meena,171,48,110/86,156,99,2/15/2023,2/23/2023
+732,Lakshmi Reddy,42,Female,Asthma,B+,9341487854,House No 88,Vijayawada,Andhra Pradesh,Dr. Meena,145,91,113/72,146,79,11-05-2024,11-07-2024
+733,Sita Patel,16,Female,Hypertension,B-,9100757742,House No 418,Guntur,Andhra Pradesh,Dr. Anil,166,85,136/72,142,84,03-11-2025,3/15/2025
+734,Anita Rao,44,Female,Flu,B-,9452763453,House No 209,Visakhapatnam,Andhra Pradesh,Dr. Meena,161,65,105/71,200,83,05-04-2023,5/13/2023
+735,Rahul Rao,5,Female,Hypertension,B+,9484402708,House No 122,Nellore,Telangana,Dr. Meena,148,89,129/88,149,100,8/24/2025,09-01-2025
+736,Priya Patel,16,Female,Flu,B-,9235668460,House No 310,Vijayawada,Telangana,Dr. Anil,183,52,112/89,139,106,04-06-2025,04-07-2025
+737,Kiran Iyer,22,Male,COVID-19,O-,9106860567,House No 283,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,156,69,127/81,154,81,6/13/2023,6/22/2023
+738,Ravi Iyer,61,Female,Asthma,A-,9196211657,House No 478,Hyderabad,Telangana,Dr. Kavitha,145,92,134/74,173,114,9/27/2025,10-07-2025
+739,Priya Rao,10,Male,Cancer,AB+,9201117254,House No 318,Vijayawada,Andhra Pradesh,Dr. Suresh,148,45,113/87,125,114,07-07-2024,07-08-2024
+740,Vijay Iyer,90,Female,Heart Disease,A+,9500278280,House No 300,Guntur,Telangana,Dr. Anil,165,92,125/86,110,95,06-02-2023,06-10-2023
+741,Priya Reddy,77,Male,Diabetes,B+,9214976009,House No 227,Hyderabad,Andhra Pradesh,Dr. Suresh,159,42,105/76,160,112,10/25/2024,11-01-2024
+742,Neha Gupta,23,Female,COVID-19,AB+,9599490102,House No 165,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,171,57,102/85,142,77,4/26/2024,4/27/2024
+743,Anita Singh,12,Male,Kidney Disease,AB-,9316955950,House No 411,Guntur,Telangana,Dr. Kavitha,164,71,133/77,86,68,3/16/2023,3/22/2023
+744,Lakshmi Naidu,58,Male,Diabetes,B-,9392968784,House No 415,Visakhapatnam,Telangana,Dr. Meena,163,66,105/79,154,114,5/27/2025,06-06-2025
+745,Anita Sharma,68,Female,Hypertension,B+,9263985343,House No 163,Visakhapatnam,Telangana,Dr. Kavitha,171,73,103/85,85,99,4/21/2023,4/29/2023
+746,Vijay Gupta,11,Male,Heart Disease,AB+,9301560706,House No 286,Hyderabad,Telangana,Dr. Kavitha,142,82,133/77,138,101,5/18/2025,5/27/2025
+747,Neha Patel,67,Male,Kidney Disease,AB-,9681615355,House No 293,Nellore,Telangana,Dr. Anil,142,97,130/83,131,66,11/28/2025,11/30/2025
+748,Ravi Gupta,72,Male,COVID-19,A+,9838355810,House No 235,Nellore,Telangana,Dr. Ramesh,190,87,106/80,88,64,10/29/2023,11-03-2023
+749,Anita Kumar,81,Female,Flu,O+,9492705012,House No 123,Guntur,Telangana,Dr. Meena,188,88,127/75,119,60,8/26/2025,8/27/2025
+750,Ravi Rao,72,Male,Kidney Disease,A-,9495342711,House No 121,Hyderabad,Andhra Pradesh,Dr. Anil,190,80,106/87,87,118,11/23/2023,11/30/2023
+751,Anita Iyer,44,Male,Diabetes,B-,9446217073,House No 264,Visakhapatnam,Telangana,Dr. Kavitha,171,88,110/83,165,115,09-09-2023,09-12-2023
+752,Sita Kumar,49,Female,Kidney Disease,O-,9108621083,House No 176,Vijayawada,Telangana,Dr. Anil,184,42,120/86,199,116,8/20/2023,8/24/2023
+753,Rahul Sharma,26,Male,Hypertension,O-,9563472801,House No 138,Nellore,Telangana,Dr. Meena,163,95,131/85,167,74,11/13/2025,11/18/2025
+754,Ravi Singh,48,Female,Hypertension,O-,9022403727,House No 477,Visakhapatnam,Telangana,Dr. Suresh,176,71,126/76,116,119,07-04-2025,07-08-2025
+755,Kiran Sharma,31,Male,Hypertension,B-,9580617653,House No 450,Visakhapatnam,Telangana,Dr. Meena,143,89,117/70,164,119,01-11-2023,1/18/2023
+756,Sita Naidu,8,Male,Diabetes,O-,9244219641,House No 108,Nellore,Andhra Pradesh,Dr. Meena,153,98,113/74,147,96,7/28/2025,08-06-2025
+757,Sita Sharma,77,Male,Diabetes,AB-,9738150645,House No 132,Vijayawada,Andhra Pradesh,Dr. Anil,177,92,137/71,143,83,07-10-2023,7/19/2023
+758,Lakshmi Sharma,40,Male,Kidney Disease,A+,9338096088,House No 433,Vijayawada,Andhra Pradesh,Dr. Anil,141,79,115/72,146,66,3/22/2025,3/29/2025
+759,Neha Singh,55,Female,Heart Disease,O+,9587868395,House No 169,Vijayawada,Telangana,Dr. Kavitha,147,84,105/79,112,120,11-07-2025,11-08-2025
+760,Priya Rao,13,Male,COVID-19,A-,9381694390,House No 399,Hyderabad,Andhra Pradesh,Dr. Ramesh,163,72,103/88,170,75,06-06-2023,6/14/2023
+761,Neha Singh,5,Male,Asthma,O+,9644068665,House No 153,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,177,68,131/73,130,64,06-01-2025,06-03-2025
+762,Vijay Das,57,Male,Hypertension,B-,9780791470,House No 141,Nellore,Telangana,Dr. Suresh,156,92,133/90,94,86,10-07-2023,10/15/2023
+763,Rahul Singh,61,Female,Diabetes,AB+,9558793858,House No 36,Guntur,Andhra Pradesh,Dr. Suresh,140,63,101/88,193,109,11/26/2024,12-01-2024
+764,Lakshmi Gupta,19,Male,Cancer,O-,9060274954,House No 467,Hyderabad,Andhra Pradesh,Dr. Kavitha,175,94,137/73,93,112,1/25/2024,02-03-2024
+765,Neha Iyer,62,Male,Diabetes,B-,9446592465,House No 9,Hyderabad,Andhra Pradesh,Dr. Ramesh,182,72,117/85,100,99,3/27/2025,04-02-2025
+766,Priya Naidu,51,Male,Heart Disease,O-,9667225826,House No 121,Nellore,Telangana,Dr. Meena,157,70,136/81,91,69,7/24/2024,7/29/2024
+767,Amit Gupta,42,Male,Flu,A-,9584418330,House No 164,Guntur,Telangana,Dr. Ramesh,176,71,123/81,97,116,4/20/2023,4/29/2023
+768,Kiran Singh,9,Male,Flu,O+,9213507287,House No 12,Hyderabad,Andhra Pradesh,Dr. Suresh,178,96,113/74,122,114,7/30/2024,08-07-2024
+769,Rahul Das,44,Female,COVID-19,AB+,9291634714,House No 251,Vijayawada,Telangana,Dr. Suresh,148,56,130/70,84,74,07-07-2025,07-08-2025
+770,Priya Rao,58,Male,Asthma,AB-,9942590601,House No 5,Visakhapatnam,Andhra Pradesh,Dr. Suresh,159,85,119/88,178,103,01-11-2025,1/19/2025
+771,Kiran Naidu,26,Female,Hypertension,O+,9367728379,House No 315,Nellore,Telangana,Dr. Anil,161,76,123/76,185,67,04-08-2023,4/15/2023
+772,Lakshmi Sharma,65,Male,COVID-19,AB+,9280006276,House No 346,Guntur,Telangana,Dr. Kavitha,171,100,100/90,155,73,07-11-2024,07-12-2024
+773,Priya Singh,21,Female,Heart Disease,AB-,9674640509,House No 63,Nellore,Andhra Pradesh,Dr. Anil,176,70,105/74,158,68,02-11-2023,2/18/2023
+774,Neha Reddy,24,Female,Heart Disease,A-,9943512846,House No 185,Hyderabad,Telangana,Dr. Meena,154,60,128/70,192,66,07-11-2024,7/21/2024
+775,Kiran Sharma,3,Female,Diabetes,B-,9536337696,House No 318,Visakhapatnam,Telangana,Dr. Ramesh,147,72,106/83,98,109,11-11-2025,11/19/2025
+776,Lakshmi Das,89,Female,Cancer,B+,9533219055,House No 432,Hyderabad,Andhra Pradesh,Dr. Anil,153,58,123/88,90,100,01-11-2025,1/14/2025
+777,Ravi Iyer,21,Male,Heart Disease,O-,9028214779,House No 24,Nellore,Andhra Pradesh,Dr. Kavitha,179,51,109/87,193,120,10/21/2025,10/30/2025
+778,Sita Singh,5,Female,Diabetes,B-,9483069688,House No 355,Nellore,Andhra Pradesh,Dr. Meena,175,99,129/71,116,78,10-07-2024,10-11-2024
+779,Sita Kumar,37,Female,COVID-19,A+,9190711616,House No 76,Nellore,Telangana,Dr. Kavitha,146,55,112/74,178,98,01-01-2024,01-11-2024
+780,Rahul Naidu,4,Female,Cancer,B+,9983427161,House No 334,Vijayawada,Andhra Pradesh,Dr. Anil,190,53,140/70,118,96,2/29/2024,03-05-2024
+781,Ravi Singh,50,Male,Cancer,B-,9244023925,House No 116,Hyderabad,Telangana,Dr. Kavitha,172,62,133/75,119,100,11/21/2024,12-01-2024
+782,Neha Sharma,17,Male,COVID-19,AB+,9465902678,House No 449,Hyderabad,Telangana,Dr. Meena,161,60,127/72,96,61,1/23/2024,02-02-2024
+783,Neha Patel,47,Male,Flu,O-,9760559302,House No 419,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,189,42,112/85,150,74,10-03-2023,10-11-2023
+784,Kiran Gupta,36,Male,Diabetes,A+,9685156664,House No 24,Guntur,Andhra Pradesh,Dr. Anil,176,49,131/85,143,115,11/17/2023,11/22/2023
+785,Vijay Iyer,81,Male,Asthma,AB+,9690635161,House No 82,Vijayawada,Andhra Pradesh,Dr. Suresh,180,78,113/84,161,73,12/29/2025,12/30/2025
+786,Lakshmi Reddy,73,Male,Kidney Disease,O-,9693889962,House No 317,Vijayawada,Telangana,Dr. Meena,167,89,113/86,128,68,1/20/2025,1/25/2025
+787,Priya Iyer,61,Male,Cancer,B-,9010431387,House No 406,Hyderabad,Telangana,Dr. Suresh,158,77,107/76,183,61,11-09-2023,11/19/2023
+788,Rahul Naidu,86,Male,Cancer,O-,9530488499,House No 290,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,165,64,140/87,97,71,12-09-2024,12/14/2024
+789,Sita Iyer,58,Female,Asthma,AB-,9597642579,House No 11,Guntur,Andhra Pradesh,Dr. Meena,149,98,139/84,138,84,09-05-2023,09-06-2023
+790,Rahul Naidu,81,Female,Cancer,B-,9968265100,House No 16,Vijayawada,Telangana,Dr. Kavitha,185,80,107/80,131,120,09-10-2025,9/17/2025
+791,Kiran Patel,11,Male,Kidney Disease,AB-,9033538913,House No 140,Hyderabad,Andhra Pradesh,Dr. Kavitha,177,68,112/79,168,94,10/13/2023,10/18/2023
+792,Kiran Iyer,16,Female,Cancer,B+,9221072798,House No 482,Nellore,Telangana,Dr. Meena,182,92,140/75,151,118,6/19/2024,6/26/2024
+793,Ravi Reddy,33,Female,Asthma,O+,9879353137,House No 142,Hyderabad,Telangana,Dr. Anil,146,86,126/77,133,65,2/27/2024,03-07-2024
+794,Kiran Patel,40,Female,Flu,AB-,9920308414,House No 183,Vijayawada,Telangana,Dr. Meena,186,48,131/88,200,76,10-04-2025,10-07-2025
+795,Amit Reddy,17,Female,Diabetes,O+,9205887873,House No 228,Nellore,Telangana,Dr. Ramesh,187,67,124/76,194,84,11-09-2024,11/14/2024
+796,Rahul Patel,85,Male,Hypertension,A-,9006258268,House No 107,Visakhapatnam,Telangana,Dr. Anil,169,45,134/90,126,90,08-11-2025,8/21/2025
+797,Sita Gupta,50,Male,Asthma,A-,9187779687,House No 216,Guntur,Telangana,Dr. Anil,143,71,133/84,84,99,3/25/2024,04-04-2024
+798,Kiran Naidu,66,Male,Asthma,O-,9277776791,House No 28,Guntur,Andhra Pradesh,Dr. Anil,183,74,102/90,108,114,10/26/2024,10/30/2024
+799,Priya Singh,36,Female,Cancer,AB-,9484782796,House No 237,Hyderabad,Andhra Pradesh,Dr. Ramesh,148,83,124/77,130,87,1/15/2024,1/21/2024
+800,Sita Rao,46,Male,Flu,AB-,9651729534,House No 354,Vijayawada,Telangana,Dr. Ramesh,142,73,122/71,171,77,8/24/2025,8/30/2025
+801,Sita Rao,74,Female,Hypertension,O-,9922622922,House No 125,Vijayawada,Telangana,Dr. Ramesh,166,95,124/90,164,105,1/16/2023,1/24/2023
+802,Ravi Reddy,26,Male,Heart Disease,O-,9999768883,House No 376,Hyderabad,Andhra Pradesh,Dr. Kavitha,183,54,114/76,180,101,6/23/2024,07-03-2024
+803,Vijay Kumar,43,Female,Hypertension,AB-,9206896757,House No 345,Vijayawada,Telangana,Dr. Anil,161,62,127/70,142,93,06-04-2025,06-06-2025
+804,Priya Naidu,34,Male,Cancer,AB-,9278140573,House No 457,Guntur,Telangana,Dr. Meena,164,58,122/71,145,78,11-06-2023,11-09-2023
+805,Lakshmi Gupta,63,Female,Asthma,B+,9189947230,House No 339,Nellore,Andhra Pradesh,Dr. Ramesh,178,45,107/82,119,96,1/15/2025,1/23/2025
+806,Anita Rao,55,Male,Kidney Disease,A-,9584474459,House No 193,Guntur,Telangana,Dr. Suresh,161,76,111/89,162,94,12/24/2025,12/31/2025
+807,Vijay Gupta,78,Male,Heart Disease,A+,9566406664,House No 212,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,149,93,131/71,84,62,05-09-2023,5/17/2023
+808,Amit Kumar,53,Female,Kidney Disease,O+,9142221927,House No 426,Guntur,Telangana,Dr. Suresh,146,84,127/89,116,101,02-02-2025,02-12-2025
+809,Amit Patel,53,Male,Heart Disease,O+,9951109532,House No 345,Nellore,Andhra Pradesh,Dr. Suresh,156,84,140/73,184,106,5/16/2025,5/17/2025
+810,Neha Iyer,49,Female,Diabetes,A-,9394708061,House No 377,Nellore,Andhra Pradesh,Dr. Ramesh,176,65,110/72,145,68,5/14/2024,5/19/2024
+811,Sita Iyer,27,Male,Hypertension,A-,9349432394,House No 303,Guntur,Telangana,Dr. Ramesh,189,57,108/87,178,97,3/31/2024,04-03-2024
+812,Ravi Sharma,90,Male,Asthma,AB-,9079815293,House No 176,Guntur,Andhra Pradesh,Dr. Ramesh,173,76,134/74,82,116,9/15/2023,9/22/2023
+813,Vijay Iyer,1,Male,Cancer,B-,9014828200,House No 242,Visakhapatnam,Telangana,Dr. Meena,145,52,104/82,169,82,05-12-2025,5/22/2025
+814,Vijay Das,17,Male,Flu,A+,9781065733,House No 37,Visakhapatnam,Andhra Pradesh,Dr. Anil,168,47,130/89,153,110,4/15/2023,4/23/2023
+815,Neha Das,68,Female,Diabetes,A-,9811446188,House No 84,Hyderabad,Telangana,Dr. Suresh,175,68,106/82,113,99,10-10-2024,10/17/2024
+816,Kiran Rao,21,Male,Asthma,B+,9068528367,House No 391,Vijayawada,Andhra Pradesh,Dr. Anil,155,67,109/76,91,68,3/20/2023,3/22/2023
+817,Rahul Naidu,82,Male,Hypertension,B+,9171431657,House No 380,Nellore,Andhra Pradesh,Dr. Meena,189,80,114/80,136,92,10/21/2024,10/23/2024
+818,Priya Sharma,56,Female,Hypertension,B+,9707750928,House No 425,Hyderabad,Telangana,Dr. Meena,141,45,138/79,96,96,06-09-2025,6/16/2025
+819,Kiran Patel,71,Female,Flu,O+,9199497111,House No 344,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,187,97,103/83,129,90,7/26/2023,7/27/2023
+820,Rahul Sharma,31,Male,Cancer,O+,9674422982,House No 324,Vijayawada,Andhra Pradesh,Dr. Kavitha,151,62,117/80,125,108,5/29/2025,06-02-2025
+821,Priya Kumar,43,Male,Kidney Disease,B-,9511124652,House No 163,Nellore,Telangana,Dr. Anil,157,48,103/70,195,107,5/22/2024,5/31/2024
+822,Vijay Das,1,Female,Heart Disease,A+,9478637636,House No 103,Hyderabad,Andhra Pradesh,Dr. Anil,143,88,138/73,91,72,6/30/2024,07-02-2024
+823,Ravi Iyer,58,Female,Asthma,AB+,9953000168,House No 435,Nellore,Andhra Pradesh,Dr. Anil,171,58,118/77,152,71,7/23/2024,7/27/2024
+824,Lakshmi Singh,90,Male,Heart Disease,B-,9723797282,House No 48,Guntur,Telangana,Dr. Anil,180,66,110/80,107,99,06-03-2024,06-05-2024
+825,Sita Das,65,Female,Hypertension,A+,9596030440,House No 383,Visakhapatnam,Andhra Pradesh,Dr. Kavitha,141,88,115/70,164,81,4/25/2024,05-03-2024
+826,Anita Gupta,43,Male,Kidney Disease,A-,9449307082,House No 4,Visakhapatnam,Telangana,Dr. Kavitha,161,73,133/73,151,97,4/21/2024,4/27/2024
+827,Sita Singh,8,Male,Heart Disease,AB-,9319681178,House No 348,Nellore,Andhra Pradesh,Dr. Suresh,162,41,137/84,158,91,2/20/2023,2/28/2023
+828,Amit Gupta,65,Female,Flu,AB+,9808384304,House No 23,Nellore,Andhra Pradesh,Dr. Anil,183,54,100/85,193,78,05-06-2024,05-10-2024
+829,Kiran Sharma,60,Female,Diabetes,B+,9323983959,House No 425,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,187,59,106/88,147,60,11-11-2024,11-12-2024
+830,Anita Gupta,63,Male,Cancer,O-,9772596291,House No 143,Nellore,Telangana,Dr. Anil,175,69,127/76,153,112,9/27/2024,10-04-2024
+831,Vijay Das,42,Male,Hypertension,A+,9607002924,House No 459,Vijayawada,Andhra Pradesh,Dr. Suresh,169,50,138/85,140,93,12/19/2025,12/21/2025
+832,Amit Patel,5,Female,Heart Disease,O-,9222149554,House No 174,Visakhapatnam,Andhra Pradesh,Dr. Meena,154,55,106/86,200,111,04-09-2024,04-11-2024
+833,Ravi Gupta,33,Male,Flu,O+,9713803124,House No 359,Guntur,Telangana,Dr. Ramesh,145,84,138/86,131,108,12/14/2025,12/23/2025
+834,Lakshmi Sharma,46,Male,Kidney Disease,AB-,9210454098,House No 98,Vijayawada,Telangana,Dr. Anil,180,99,119/79,199,91,04-09-2023,4/14/2023
+835,Priya Gupta,23,Female,Flu,B+,9849180347,House No 214,Hyderabad,Telangana,Dr. Suresh,155,79,103/84,146,114,11-01-2024,11-08-2024
+836,Neha Rao,47,Female,Kidney Disease,O-,9864001595,House No 455,Hyderabad,Andhra Pradesh,Dr. Ramesh,170,96,116/80,100,117,11-05-2024,11-10-2024
+837,Lakshmi Kumar,13,Female,Hypertension,A-,9075045476,House No 6,Vijayawada,Telangana,Dr. Suresh,167,90,125/76,166,120,10-08-2025,10/17/2025
+838,Vijay Singh,73,Female,Hypertension,B-,9642148630,House No 480,Nellore,Telangana,Dr. Ramesh,157,74,129/79,134,64,8/14/2024,8/20/2024
+839,Sita Patel,8,Male,Flu,A-,9212886278,House No 424,Vijayawada,Andhra Pradesh,Dr. Meena,169,98,107/86,131,119,04-03-2024,04-05-2024
+840,Sita Iyer,49,Female,Flu,B-,9636697496,House No 59,Guntur,Andhra Pradesh,Dr. Meena,170,89,102/87,166,92,11/29/2025,12-01-2025
+841,Amit Sharma,52,Female,Cancer,B-,9738721591,House No 288,Hyderabad,Andhra Pradesh,Dr. Suresh,183,48,127/75,140,75,07-08-2025,7/18/2025
+842,Priya Rao,54,Female,Cancer,B-,9147470400,House No 336,Hyderabad,Andhra Pradesh,Dr. Anil,147,72,112/84,200,102,1/25/2025,02-01-2025
+843,Kiran Rao,49,Female,Diabetes,O+,9696237674,House No 304,Visakhapatnam,Andhra Pradesh,Dr. Suresh,158,95,101/75,114,70,10-06-2025,10/15/2025
+844,Rahul Iyer,64,Female,Diabetes,B+,9015276023,House No 68,Vijayawada,Andhra Pradesh,Dr. Suresh,186,87,106/83,171,70,3/29/2024,04-01-2024
+845,Ravi Singh,10,Male,Hypertension,A-,9048463346,House No 468,Guntur,Andhra Pradesh,Dr. Suresh,171,51,135/73,156,83,01-10-2024,1/19/2024
+846,Rahul Patel,56,Female,Asthma,A-,9489750416,House No 421,Visakhapatnam,Andhra Pradesh,Dr. Suresh,156,58,137/81,119,107,02-06-2023,2/14/2023
+847,Lakshmi Das,18,Female,Kidney Disease,A-,9675529507,House No 383,Visakhapatnam,Telangana,Dr. Meena,175,76,125/88,197,78,5/31/2023,06-01-2023
+848,Lakshmi Kumar,84,Female,COVID-19,O-,9711513681,House No 498,Nellore,Andhra Pradesh,Dr. Suresh,174,52,119/77,134,85,9/19/2023,9/26/2023
+849,Kiran Gupta,83,Female,Kidney Disease,O+,9869768938,House No 369,Nellore,Telangana,Dr. Suresh,169,76,133/84,81,65,8/15/2024,8/24/2024
+850,Rahul Rao,11,Male,Kidney Disease,A+,9362890281,House No 208,Hyderabad,Telangana,Dr. Suresh,187,94,131/76,86,110,6/27/2023,6/30/2023
+851,Lakshmi Iyer,69,Male,COVID-19,B-,9538287241,House No 279,Vijayawada,Andhra Pradesh,Dr. Anil,183,41,100/70,193,77,10/25/2025,10/27/2025
+852,Amit Naidu,55,Male,Heart Disease,A+,9183486668,House No 414,Vijayawada,Telangana,Dr. Kavitha,145,52,118/79,197,103,7/24/2024,7/25/2024
+853,Kiran Sharma,12,Female,Asthma,O+,9879891973,House No 387,Visakhapatnam,Telangana,Dr. Anil,162,51,119/86,175,112,3/25/2024,04-01-2024
+854,Neha Kumar,42,Female,Hypertension,AB+,9199883992,House No 264,Vijayawada,Telangana,Dr. Ramesh,169,71,119/80,167,64,05-11-2025,5/19/2025
+855,Amit Singh,17,Male,Heart Disease,A+,9262912208,House No 25,Vijayawada,Telangana,Dr. Meena,166,50,125/71,156,74,01-04-2023,01-11-2023
+856,Lakshmi Kumar,52,Female,Hypertension,B-,9199526644,House No 18,Guntur,Telangana,Dr. Ramesh,154,65,120/70,160,73,4/17/2024,4/20/2024
+857,Anita Singh,69,Male,Hypertension,O+,9240407670,House No 445,Vijayawada,Andhra Pradesh,Dr. Suresh,180,55,136/88,167,92,11-05-2025,11/14/2025
+858,Priya Gupta,73,Male,COVID-19,A+,9108502490,House No 95,Hyderabad,Andhra Pradesh,Dr. Anil,167,83,114/85,146,118,8/31/2025,09-09-2025
+859,Sita Patel,39,Male,Flu,B-,9542919587,House No 338,Hyderabad,Telangana,Dr. Anil,141,64,121/79,111,86,11/21/2023,11/25/2023
+860,Anita Das,82,Male,Diabetes,O+,9562771797,House No 78,Hyderabad,Telangana,Dr. Meena,183,78,111/84,151,119,04-08-2024,04-10-2024
+861,Sita Rao,11,Female,Diabetes,A+,9420631260,House No 351,Vijayawada,Telangana,Dr. Kavitha,146,90,140/87,159,89,2/15/2023,2/16/2023
+862,Anita Rao,78,Male,Hypertension,AB+,9709401195,House No 158,Vijayawada,Telangana,Dr. Ramesh,148,95,133/80,175,119,10/18/2025,10/21/2025
+863,Neha Patel,51,Male,Diabetes,B-,9984123074,House No 180,Visakhapatnam,Andhra Pradesh,Dr. Meena,190,78,112/76,89,81,11/26/2024,12-06-2024
+864,Priya Rao,37,Female,Cancer,A-,9444003691,House No 399,Visakhapatnam,Telangana,Dr. Ramesh,186,80,100/89,164,94,12-12-2025,12/22/2025
+865,Sita Iyer,90,Female,Hypertension,AB-,9578321742,House No 85,Visakhapatnam,Andhra Pradesh,Dr. Ramesh,141,81,128/84,144,64,11-06-2024,11-11-2024
+866,Priya Patel,2,Female,Heart Disease,O+,9730744962,House No 464,Nellore,Andhra Pradesh,Dr. Meena,166,62,113/83,109,81,11-11-2024,11/16/2024
+867,Lakshmi Iyer,49,Female,Diabetes,AB-,9921124581,House No 39,Visakhapatnam,Andhra Pradesh,Dr. Meena,180,80,118/87,162,64,2/21/2025,03-01-2025
+868,Rahul Naidu,17,Female,Asthma,A-,9021236778,House No 81,Hyderabad,Telangana,Dr. Meena,174,78,111/77,90,110,10/24/2024,10/27/2024
+869,Anita Das,83,Female,Asthma,A-,9726810092,House No 455,Visakhapatnam,Telangana,Dr. Anil,155,75,116/85,187,74,09-11-2024,9/15/2024
+870,Neha Naidu,77,Male,Kidney Disease,O+,9282895955,House No 237,Vijayawada,Andhra Pradesh,Dr. Kavitha,180,69,131/78,84,68,2/14/2023,2/19/2023
+871,Amit Das,86,Female,Hypertension,AB-,9782104687,House No 211,Vijayawada,Andhra Pradesh,Dr. Suresh,141,67,111/70,136,100,10/13/2025,10/17/2025
+872,Sita Das,39,Male,Diabetes,AB+,9193582769,House No 159,Vijayawada,Telangana,Dr. Anil,180,89,135/71,118,64,07-12-2023,7/13/2023
+873,Anita Gupta,42,Female,Diabetes,AB-,9238331809,House No 252,Guntur,Telangana,Dr. Anil,157,51,113/73,90,91,08-08-2023,8/18/2023
+874,Anita Reddy,9,Male,Heart Disease,AB-,9450481127,House No 83,Vijayawada,Telangana,Dr. Meena,150,89,134/76,196,112,11-09-2025,11/19/2025
+875,Ravi Sharma,58,Female,COVID-19,AB+,9460508318,House No 410,Hyderabad,Andhra Pradesh,Dr. Ramesh,186,86,137/86,132,113,03-12-2025,3/20/2025
+876,Kiran Kumar,59,Male,Flu,A+,9294601354,House No 38,Vijayawada,Telangana,Dr. Ramesh,165,61,119/81,140,91,9/24/2024,10-02-2024
+877,Priya Rao,77,Male,Hypertension,AB-,9021070681,House No 351,Guntur,Telangana,Dr. Kavitha,190,57,107/78,195,79,11/21/2023,12-01-2023
+878,Rahul Gupta,53,Male,Asthma,B+,9517847015,House No 118,Visakhapatnam,Andhra Pradesh,Dr. Anil,179,81,117/79,174,75,12-02-2024,12-11-2024
+879,Lakshmi Reddy,3,Female,Hypertension,AB+,9747691170,House No 488,Visakhapatnam,Telangana,Dr. Suresh,160,58,106/85,163,78,11-01-2024,11-05-2024
+880,Vijay Gupta,40,Male,Flu,A+,9103536980,House No 321,Hyderabad,Telangana,Dr. Suresh,164,80,134/89,131,101,3/17/2024,3/19/2024
+881,Vijay Rao,39,Male,Kidney Disease,O+,9027246582,House No 426,Guntur,Andhra Pradesh,Dr. Kavitha,156,89,128/77,98,64,11-01-2023,11-04-2023
+882,Vijay Naidu,44,Male,Cancer,O-,9450216938,House No 273,Nellore,Telangana,Dr. Kavitha,158,40,120/84,180,83,03-08-2024,3/14/2024
+883,Lakshmi Iyer,16,Male,Heart Disease,B-,9918347042,House No 456,Vijayawada,Telangana,Dr. Kavitha,189,99,129/79,92,89,4/30/2023,05-08-2023
+884,Ravi Gupta,49,Female,Heart Disease,B-,9892225151,House No 358,Guntur,Andhra Pradesh,Dr. Meena,147,51,122/72,197,68,01-04-2023,01-06-2023
+885,Anita Gupta,12,Female,Heart Disease,A-,9565646315,House No 357,Nellore,Telangana,Dr. Suresh,150,82,118/83,169,81,9/25/2024,9/27/2024
+886,Rahul Das,61,Female,Cancer,B-,9250555218,House No 30,Visakhapatnam,Telangana,Dr. Meena,171,94,132/82,145,99,5/27/2024,5/31/2024
+887,Rahul Reddy,60,Female,COVID-19,AB-,9618649917,House No 415,Nellore,Telangana,Dr. Meena,147,65,124/87,168,111,06-11-2024,6/14/2024
+888,Kiran Gupta,17,Female,Asthma,A+,9418506061,House No 53,Vijayawada,Andhra Pradesh,Dr. Suresh,169,87,112/77,191,103,06-03-2023,06-08-2023
+889,Vijay Sharma,7,Male,Diabetes,B+,9695202705,House No 303,Hyderabad,Andhra Pradesh,Dr. Kavitha,171,71,107/90,186,86,6/13/2023,6/21/2023
+890,Amit Singh,66,Female,Diabetes,O-,9638969302,House No 312,Nellore,Telangana,Dr. Suresh,164,60,103/85,198,106,03-04-2023,3/14/2023
+891,Neha Das,59,Female,Heart Disease,A-,9710876675,House No 292,Guntur,Telangana,Dr. Suresh,167,75,136/78,157,89,12/16/2024,12/22/2024
+892,Vijay Das,22,Female,Heart Disease,A+,9940913568,House No 446,Visakhapatnam,Andhra Pradesh,Dr. Suresh,154,48,100/84,164,70,11/26/2024,11/30/2024
+893,Vijay Rao,75,Female,COVID-19,O-,9306061215,House No 120,Vijayawada,Telangana,Dr. Suresh,142,62,139/76,120,80,4/27/2025,05-03-2025
+894,Sita Singh,60,Female,Cancer,AB+,9571440043,House No 359,Vijayawada,Telangana,Dr. Meena,166,94,125/72,185,76,9/22/2024,10-02-2024
+895,Ravi Rao,25,Male,Flu,O-,9437197836,House No 265,Hyderabad,Andhra Pradesh,Dr. Ramesh,168,65,101/75,179,108,01-02-2024,01-12-2024
+896,Vijay Kumar,69,Female,Kidney Disease,O+,9558079744,House No 326,Guntur,Telangana,Dr. Suresh,155,80,133/70,132,115,6/27/2024,6/28/2024
+897,Sita Naidu,36,Male,Kidney Disease,O+,9956224221,House No 311,Guntur,Telangana,Dr. Kavitha,172,58,129/71,142,98,5/18/2023,5/28/2023
+898,Lakshmi Das,47,Male,Asthma,O+,9958688640,House No 227,Visakhapatnam,Telangana,Dr. Meena,141,52,119/82,149,62,11-08-2023,11/18/2023
+899,Lakshmi Das,71,Male,COVID-19,AB+,9414286912,House No 109,Nellore,Telangana,Dr. Ramesh,153,80,100/74,190,103,2/13/2023,2/23/2023
+900,Neha Iyer,45,Male,Heart Disease,A-,9848222433,House No 184,Guntur,Andhra Pradesh,Dr. Anil,148,86,127/73,115,66,11/16/2023,11/18/2023
+901,Sita Iyer,76,Female,Asthma,A+,9103526940,House No 399,Guntur,Andhra Pradesh,Dr. Ramesh,152,60,102/81,172,112,6/21/2023,6/22/2023
+902,Sita Patel,25,Male,Cancer,AB-,9114525720,House No 494,Visakhapatnam,Telangana,Dr. Meena,159,100,114/75,111,96,9/26/2025,10-03-2025
+903,Sita Reddy,68,Female,Hypertension,B-,9741126000,House No 363,Hyderabad,Andhra Pradesh,Dr. Meena,169,98,124/70,116,67,12/28/2025,01-03-2026
+904,Ravi Sharma,11,Male,Flu,B+,9305690092,House No 69,Guntur,Telangana,Dr. Meena,185,48,123/88,180,118,02-02-2025,02-10-2025
+905,Kiran Patel,58,Female,Flu,O+,9340057346,House No 298,Visakhapatnam,Andhra Pradesh,Dr. Suresh,150,83,126/85,195,73,5/27/2024,5/29/2024
+906,Sita Singh,62,Male,Asthma,O-,9023879185,House No 483,Hyderabad,Telangana,Dr. Suresh,140,94,134/90,120,114,10/13/2024,10/15/2024
+907,Kiran Kumar,19,Male,Kidney Disease,O-,9934210149,House No 116,Vijayawada,Andhra Pradesh,Dr. Meena,142,48,123/76,135,75,8/15/2023,8/23/2023
+908,Sita Singh,30,Male,Hypertension,B+,9666857706,House No 206,Nellore,Telangana,Dr. Ramesh,177,48,131/86,111,99,6/20/2023,6/21/2023
+909,Rahul Naidu,85,Female,Heart Disease,AB+,9269945986,House No 112,Guntur,Telangana,Dr. Ramesh,141,84,122/85,82,91,02-06-2023,02-09-2023
+910,Amit Singh,74,Male,COVID-19,O-,9169283894,House No 7,Nellore,Telangana,Dr. Suresh,188,48,139/86,83,109,04-04-2025,04-12-2025
+911,Rahul Das,25,Female,Cancer,O-,9702606424,House No 290,Visakhapatnam,Telangana,Dr. Ramesh,172,56,129/85,192,117,09-04-2024,09-05-2024
+912,Neha Gupta,41,Male,Diabetes,O+,9029562638,House No 227,Vijayawada,Telangana,Dr. Kavitha,174,60,100/87,197,82,2/16/2024,2/25/2024
+913,Anita Gupta,35,Male,Asthma,O+,9441677202,House No 381,Vijayawada,Andhra Pradesh,Dr. Suresh,141,78,138/79,153,112,12/19/2025,12/27/2025
+914,Neha Kumar,60,Female,Heart Disease,B-,9762430421,House No 80,Hyderabad,Telangana,Dr. Kavitha,190,97,133/81,131,102,02-07-2025,02-11-2025
+915,Ravi Kumar,89,Female,Kidney Disease,AB-,9759974801,House No 337,Hyderabad,Telangana,Dr. Meena,164,98,105/87,106,60,8/14/2023,8/16/2023
+916,Lakshmi Iyer,25,Female,Diabetes,B+,9734462912,House No 290,Hyderabad,Andhra Pradesh,Dr. Anil,158,95,101/74,184,107,03-10-2024,3/20/2024
+917,Amit Patel,15,Female,Kidney Disease,AB-,9461700832,House No 383,Vijayawada,Telangana,Dr. Meena,141,72,140/74,94,120,11/18/2024,11/22/2024
+918,Amit Gupta,84,Female,Flu,A-,9352152285,House No 228,Nellore,Telangana,Dr. Kavitha,165,88,113/72,106,109,8/27/2025,8/30/2025
+919,Anita Sharma,81,Female,Flu,B-,9869992849,House No 165,Visakhapatnam,Andhra Pradesh,Dr. Meena,180,46,107/73,115,72,6/15/2025,6/19/2025
+920,Ravi Patel,7,Male,Kidney Disease,AB+,9064486601,House No 127,Hyderabad,Telangana,Dr. Suresh,180,44,131/74,144,71,02-08-2025,2/15/2025
+921,Priya Rao,76,Female,Hypertension,B+,9392151754,House No 53,Visakhapatnam,Telangana,Dr. Suresh,161,86,113/78,104,71,3/25/2023,3/26/2023
+922,Priya Kumar,53,Female,COVID-19,AB+,9884121764,House No 267,Vijayawada,Andhra Pradesh,Dr. Kavitha,165,41,128/81,101,69,04-12-2023,4/20/2023
+923,Rahul Gupta,48,Female,Kidney Disease,AB-,9320977933,House No 355,Vijayawada,Andhra Pradesh,Dr. Kavitha,177,68,136/72,164,76,7/30/2024,08-04-2024
+924,Vijay Patel,19,Female,Kidney Disease,O-,9731253124,House No 409,Nellore,Andhra Pradesh,Dr. Meena,143,95,103/88,137,70,09-08-2024,9/15/2024
+925,Neha Gupta,57,Male,COVID-19,AB+,9481842494,House No 342,Hyderabad,Telangana,Dr. Kavitha,171,86,115/89,138,117,12-08-2025,12/13/2025
+926,Kiran Das,20,Female,Kidney Disease,AB+,9387977658,House No 290,Nellore,Telangana,Dr. Kavitha,146,49,101/77,119,90,10/30/2023,11-07-2023
+927,Vijay Rao,75,Male,Asthma,A+,9238239990,House No 186,Visakhapatnam,Andhra Pradesh,Dr. Meena,187,78,127/73,185,74,5/27/2023,5/28/2023
+928,Neha Reddy,18,Male,COVID-19,A-,9844325875,House No 150,Guntur,Telangana,Dr. Anil,171,98,117/71,155,104,3/25/2024,04-03-2024
+929,Amit Das,17,Female,Flu,B-,9133619433,House No 113,Vijayawada,Andhra Pradesh,Dr. Suresh,174,43,132/75,182,65,12/20/2024,12/25/2024
+930,Anita Kumar,13,Female,Heart Disease,AB+,9279474756,House No 407,Vijayawada,Telangana,Dr. Kavitha,166,52,136/72,189,84,8/27/2025,8/29/2025
+931,Neha Gupta,54,Female,Flu,B-,9716009071,House No 438,Visakhapatnam,Telangana,Dr. Anil,179,80,127/90,170,114,1/28/2025,1/31/2025
+932,Priya Singh,79,Female,Asthma,O-,9205093667,House No 78,Guntur,Andhra Pradesh,Dr. Ramesh,184,61,121/87,86,99,12-10-2024,12-12-2024
+933,Vijay Gupta,46,Male,Heart Disease,AB-,9418014502,House No 329,Hyderabad,Andhra Pradesh,Dr. Meena,158,57,139/85,100,71,2/18/2025,2/26/2025
+934,Kiran Gupta,8,Female,Heart Disease,O-,9449042018,House No 468,Vijayawada,Andhra Pradesh,Dr. Anil,174,40,102/82,171,113,7/25/2024,08-02-2024
+935,Anita Rao,19,Male,Hypertension,B+,9451072092,House No 22,Nellore,Telangana,Dr. Kavitha,178,67,124/76,157,66,01-11-2025,1/21/2025
+936,Anita Rao,25,Female,Heart Disease,B-,9476103266,House No 302,Hyderabad,Telangana,Dr. Ramesh,155,68,121/85,190,83,06-03-2024,06-06-2024
+937,Lakshmi Sharma,60,Male,Flu,A-,9918790216,House No 87,Visakhapatnam,Telangana,Dr. Meena,149,97,109/76,82,63,08-07-2023,08-09-2023
+938,Kiran Sharma,53,Female,Hypertension,AB+,9254770727,House No 442,Hyderabad,Telangana,Dr. Meena,157,77,124/81,103,61,05-08-2025,5/14/2025
+939,Kiran Kumar,70,Male,Asthma,AB+,9432750363,House No 379,Vijayawada,Andhra Pradesh,Dr. Anil,187,57,122/77,125,80,7/14/2025,7/24/2025
+940,Anita Gupta,25,Male,Flu,AB+,9114995722,House No 419,Nellore,Telangana,Dr. Ramesh,160,83,111/72,110,61,02-03-2023,02-05-2023
+941,Vijay Das,6,Male,COVID-19,O+,9797343094,House No 15,Hyderabad,Telangana,Dr. Anil,153,50,134/84,138,118,5/19/2025,5/21/2025
+942,Lakshmi Rao,58,Female,COVID-19,O-,9874441976,House No 173,Visakhapatnam,Telangana,Dr. Anil,173,50,127/82,162,78,8/31/2025,09-08-2025
+943,Lakshmi Sharma,69,Female,Hypertension,AB+,9370440449,House No 343,Nellore,Telangana,Dr. Kavitha,176,79,116/81,179,116,7/23/2024,7/30/2024
+944,Sita Naidu,75,Male,Hypertension,B-,9067312288,House No 95,Visakhapatnam,Telangana,Dr. Ramesh,147,77,115/79,155,106,06-07-2024,6/14/2024
+945,Vijay Naidu,66,Female,Cancer,AB+,9909459118,House No 96,Vijayawada,Telangana,Dr. Kavitha,172,97,126/88,136,110,10-02-2023,10-08-2023
+946,Sita Patel,60,Female,Kidney Disease,AB-,9527298109,House No 387,Vijayawada,Telangana,Dr. Suresh,157,75,101/82,139,99,1/16/2023,1/23/2023
+947,Ravi Sharma,22,Male,Kidney Disease,O+,9271066607,House No 77,Hyderabad,Andhra Pradesh,Dr. Kavitha,143,73,115/83,82,113,2/16/2024,2/23/2024
+948,Priya Naidu,49,Female,Heart Disease,B-,9891047507,House No 454,Guntur,Andhra Pradesh,Dr. Ramesh,153,91,135/84,192,72,08-12-2023,8/18/2023
+949,Lakshmi Reddy,42,Female,COVID-19,A+,9365481900,House No 311,Guntur,Telangana,Dr. Kavitha,149,53,139/73,162,78,02-08-2023,02-09-2023
+950,Ravi Patel,37,Female,Asthma,B-,9144542229,House No 459,Hyderabad,Telangana,Dr. Suresh,159,48,108/73,124,111,10-07-2023,10-12-2023
+951,Kiran Iyer,85,Female,Cancer,O-,9553557169,House No 88,Visakhapatnam,Telangana,Dr. Ramesh,180,47,136/83,143,77,5/23/2025,5/27/2025
+952,Sita Singh,45,Male,Heart Disease,O+,9652639901,House No 97,Nellore,Telangana,Dr. Meena,172,83,134/87,110,116,07-04-2025,07-05-2025
+953,Rahul Patel,80,Female,Diabetes,AB-,9544684592,House No 300,Vijayawada,Telangana,Dr. Anil,178,55,103/73,113,70,9/27/2024,10-01-2024
+954,Sita Sharma,79,Female,Flu,B+,9542767366,House No 266,Hyderabad,Telangana,Dr. Ramesh,167,54,120/82,160,96,7/23/2024,08-01-2024
+955,Lakshmi Kumar,2,Female,Heart Disease,O+,9824498249,House No 445,Vijayawada,Andhra Pradesh,Dr. Ramesh,161,46,133/84,152,115,12/15/2024,12/18/2024
+956,Lakshmi Iyer,8,Male,Asthma,AB-,9830666741,House No 338,Vijayawada,Telangana,Dr. Ramesh,140,72,128/73,153,73,2/24/2024,2/29/2024
+957,Vijay Gupta,82,Female,Cancer,AB-,9817436989,House No 466,Vijayawada,Telangana,Dr. Suresh,181,73,135/90,159,102,3/23/2024,3/30/2024
+958,Amit Gupta,74,Female,Diabetes,AB-,9370060456,House No 164,Vijayawada,Telangana,Dr. Kavitha,188,43,140/74,145,86,5/19/2023,5/24/2023
+959,Amit Naidu,67,Female,Asthma,B+,9527508876,House No 48,Vijayawada,Telangana,Dr. Kavitha,160,55,116/76,104,120,01-09-2023,1/13/2023
+960,Ravi Das,50,Female,Diabetes,B+,9351229797,House No 157,Hyderabad,Andhra Pradesh,Dr. Suresh,188,51,136/81,111,77,5/24/2025,5/26/2025
+961,Ravi Iyer,68,Male,Diabetes,AB-,9595664210,House No 417,Guntur,Telangana,Dr. Suresh,172,73,115/70,88,97,9/26/2024,10-04-2024
+962,Lakshmi Naidu,35,Male,Diabetes,A+,9398815268,House No 204,Visakhapatnam,Telangana,Dr. Ramesh,143,68,136/82,122,60,12/14/2023,12/21/2023
+963,Lakshmi Gupta,54,Male,Heart Disease,A-,9076996506,House No 417,Hyderabad,Andhra Pradesh,Dr. Meena,181,61,115/77,166,88,3/16/2024,3/21/2024
+964,Lakshmi Singh,19,Female,Cancer,O+,9445170454,House No 307,Vijayawada,Telangana,Dr. Suresh,173,94,126/83,196,105,5/20/2023,5/25/2023
+965,Ravi Naidu,55,Female,Cancer,AB-,9921657881,House No 240,Nellore,Telangana,Dr. Ramesh,168,57,101/88,141,72,8/18/2024,8/26/2024
+966,Rahul Patel,72,Female,Diabetes,A-,9660752728,House No 386,Vijayawada,Telangana,Dr. Suresh,160,44,106/89,155,81,9/13/2024,9/15/2024
+967,Lakshmi Gupta,21,Female,Flu,AB+,9482701539,House No 72,Visakhapatnam,Telangana,Dr. Meena,175,99,119/77,147,90,11/23/2025,11/30/2025
+968,Lakshmi Iyer,89,Female,Flu,AB-,9354705725,House No 459,Nellore,Andhra Pradesh,Dr. Suresh,160,87,139/90,195,113,6/20/2023,6/29/2023
+969,Anita Singh,50,Female,COVID-19,AB+,9226646848,House No 363,Guntur,Andhra Pradesh,Dr. Kavitha,186,41,100/75,100,105,5/17/2023,5/20/2023
+970,Vijay Kumar,66,Male,Flu,A-,9525909909,House No 219,Nellore,Telangana,Dr. Meena,169,100,112/70,95,115,10/16/2023,10/23/2023
+971,Sita Iyer,34,Male,Hypertension,AB-,9211803996,House No 189,Nellore,Telangana,Dr. Suresh,153,76,122/79,123,99,01-05-2023,1/15/2023
+972,Kiran Das,77,Male,Flu,A-,9915263728,House No 290,Visakhapatnam,Telangana,Dr. Suresh,146,86,100/79,174,118,5/16/2024,5/25/2024
+973,Sita Naidu,31,Female,Asthma,AB-,9170011882,House No 408,Hyderabad,Andhra Pradesh,Dr. Meena,163,89,117/71,186,105,3/24/2024,04-02-2024
+974,Rahul Sharma,42,Female,Hypertension,B-,9387976600,House No 412,Nellore,Andhra Pradesh,Dr. Anil,182,66,111/89,113,119,1/22/2023,1/28/2023
+975,Sita Reddy,28,Male,Kidney Disease,B+,9649920164,House No 181,Nellore,Telangana,Dr. Anil,178,41,116/81,90,103,02-07-2024,02-08-2024
+976,Kiran Naidu,53,Male,Flu,AB+,9272484239,House No 154,Guntur,Telangana,Dr. Kavitha,142,60,122/73,156,88,6/26/2024,07-01-2024
+977,Ravi Gupta,81,Male,Hypertension,A-,9528047200,House No 484,Guntur,Andhra Pradesh,Dr. Kavitha,172,54,139/83,149,77,5/29/2023,5/31/2023
+978,Sita Iyer,76,Female,Cancer,O+,9740815509,House No 273,Vijayawada,Telangana,Dr. Anil,165,77,135/90,93,61,03-08-2024,3/16/2024
+979,Ravi Das,43,Male,Asthma,O+,9684898994,House No 321,Nellore,Telangana,Dr. Meena,175,43,110/75,126,88,1/26/2024,02-05-2024
+980,Neha Gupta,35,Male,Diabetes,O+,9659004804,House No 316,Hyderabad,Telangana,Dr. Kavitha,182,44,117/73,189,111,05-11-2025,5/20/2025
+981,Neha Das,75,Male,Diabetes,O+,9754394159,House No 404,Hyderabad,Andhra Pradesh,Dr. Suresh,160,76,100/71,133,94,10/15/2024,10/16/2024
+982,Ravi Singh,66,Female,COVID-19,O-,9689803403,House No 246,Nellore,Andhra Pradesh,Dr. Meena,151,96,127/77,112,95,11/26/2023,11/29/2023
+983,Priya Gupta,14,Female,Kidney Disease,O-,9637922365,House No 160,Guntur,Andhra Pradesh,Dr. Suresh,176,88,134/71,86,120,1/15/2024,1/23/2024
+984,Kiran Kumar,69,Female,Asthma,B+,9647485984,House No 115,Nellore,Andhra Pradesh,Dr. Anil,161,80,107/75,89,81,10-09-2023,10/13/2023
+985,Lakshmi Sharma,83,Male,Asthma,O+,9650438303,House No 34,Nellore,Telangana,Dr. Meena,186,69,125/88,200,60,12-06-2025,12-10-2025
+986,Rahul Naidu,15,Male,Cancer,AB+,9951700208,House No 163,Vijayawada,Telangana,Dr. Suresh,145,91,133/71,183,81,9/24/2025,9/30/2025
+987,Vijay Patel,41,Female,COVID-19,AB-,9524714587,House No 466,Nellore,Telangana,Dr. Anil,164,42,117/76,122,119,07-02-2023,07-10-2023
+988,Sita Singh,36,Male,Cancer,B+,9570093865,House No 317,Visakhapatnam,Telangana,Dr. Suresh,163,93,127/75,138,68,06-05-2024,6/15/2024
+989,Ravi Singh,22,Male,COVID-19,O-,9393748004,House No 141,Hyderabad,Telangana,Dr. Suresh,167,54,127/90,158,84,03-03-2023,03-04-2023
+990,Rahul Das,11,Female,Heart Disease,A-,9386461026,House No 285,Nellore,Andhra Pradesh,Dr. Ramesh,160,98,132/84,135,120,06-07-2024,06-11-2024
+991,Ravi Patel,85,Male,Diabetes,A-,9604466681,House No 56,Nellore,Andhra Pradesh,Dr. Ramesh,178,43,132/81,162,71,12/28/2024,12/29/2024
+992,Neha Rao,77,Female,Asthma,AB+,9812726559,House No 127,Hyderabad,Telangana,Dr. Suresh,175,46,103/82,200,110,1/28/2024,02-04-2024
+993,Ravi Singh,70,Female,Hypertension,AB+,9848990391,House No 234,Guntur,Telangana,Dr. Anil,183,97,100/74,149,98,11/17/2024,11/27/2024
+994,Rahul Gupta,18,Female,Asthma,A+,9831874032,House No 372,Vijayawada,Andhra Pradesh,Dr. Kavitha,173,53,127/73,177,71,11-04-2024,11-05-2024
+995,Ravi Iyer,17,Male,Kidney Disease,A+,9189773519,House No 285,Nellore,Andhra Pradesh,Dr. Ramesh,154,89,139/80,102,109,10/27/2023,11-02-2023
+996,Vijay Sharma,40,Female,COVID-19,A+,9421078418,House No 129,Guntur,Andhra Pradesh,Dr. Suresh,140,91,136/77,136,97,7/15/2023,7/17/2023
+997,Anita Iyer,72,Female,COVID-19,B-,9688741941,House No 413,Visakhapatnam,Telangana,Dr. Suresh,163,45,107/77,89,102,01-06-2025,1/14/2025
+998,Rahul Gupta,7,Male,Flu,A-,9749382202,House No 493,Nellore,Andhra Pradesh,Dr. Suresh,147,68,116/78,148,81,6/27/2023,07-05-2023
+999,Kiran Reddy,81,Male,Heart Disease,AB+,9814010529,House No 33,Nellore,Andhra Pradesh,Dr. Kavitha,183,43,114/70,149,104,12/23/2024,12/29/2024
+1000,Priya Reddy,64,Female,COVID-19,O+,9322240977,House No 142,Guntur,Telangana,Dr. Meena,147,79,133/82,124,65,08-10-2023,8/15/2023
+1001,shivanhsu satyajeet,20,Unknown,Magrain,Unknown,Unknown,Unknown,Unknown,Unknown,Dr. Satya Vikash kumar,0,0,Unknown,0,0,Unknown,Unknown
